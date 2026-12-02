@@ -1,0 +1,642 @@
+{
+  "metadata": {
+    "title": "V3-D S4 Reconciliation & Robustness Audit",
+    "mode": "100% STRICT READ-ONLY",
+    "sha256_verified_identical": true,
+    "total_chip_gts": 32,
+    "total_normal_candidates": 130
+  },
+  "nhiem_vu_a_reconciliation": [
+    {
+      "gt_id": "B1_01_front_chip_00",
+      "sku": "B1",
+      "dL_dep": 107.0,
+      "var_lap": 2088.55,
+      "morphology_group": "Rim Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (CHIP_WITH_FRACTURE)",
+      "s4_verdict": "CONFIRMED_DEFECT (CRACK)",
+      "explanation": "V\u1ebft m\u1ebb t\u1ea1i Rim (Rim/Base). \u0110o \u0111\u1ea1c qua bi\u00ean h\u00ecnh h\u1ecdc A2 v\u00e0 ti\u1ebfp tuy\u1ebfn."
+    },
+    {
+      "gt_id": "B1_01_front_chip_01",
+      "sku": "B1",
+      "dL_dep": 19.0,
+      "var_lap": 317.31,
+      "morphology_group": "Deep Surface Chip",
+      "b2_verdict": "NEEDS_HUMAN_REVIEW (POSSIBLE_CHIP)",
+      "s4_verdict": "NEEDS_HUMAN_REVIEW (POSSIBLE_CHIP)",
+      "explanation": "dL=19.0 > 15: V\u1ebft m\u1ebb s\u00e2u tr\u00ean th\u00e2n. V\u01b0\u1ee3t qua c\u1ed5ng \u0111\u1ed9 s\u00e2u B2 v\u00e0 S4."
+    },
+    {
+      "gt_id": "B1_02_back_chip_00",
+      "sku": "B1",
+      "dL_dep": 9.0,
+      "var_lap": 89.4,
+      "morphology_group": "Shallow Surface Chip",
+      "b2_verdict": "NORMAL (NORMAL)",
+      "s4_verdict": "NEEDS_HUMAN_REVIEW (POSSIBLE_CHIP)",
+      "explanation": "dL=9.0 in [9, 14]: V\u1ebft m\u1ebb n\u00f4ng th\u1eadt. B2 tri\u1ec7t ti\u00eau th\u00e0nh NORMAL; S4 ph\u1ee5c h\u1ed3i th\u00e0nh NEEDS_HUMAN_REVIEW (POSSIBLE_CHIP)."
+    },
+    {
+      "gt_id": "B1_02_back_chip_01",
+      "sku": "B1",
+      "dL_dep": 96.0,
+      "var_lap": 1841.74,
+      "morphology_group": "Base Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (CRACK)",
+      "s4_verdict": "CONFIRMED_DEFECT (CRACK)",
+      "explanation": "V\u1ebft m\u1ebb t\u1ea1i Base (Rim/Base). \u0110o \u0111\u1ea1c qua bi\u00ean h\u00ecnh h\u1ecdc A2 v\u00e0 ti\u1ebfp tuy\u1ebfn."
+    },
+    {
+      "gt_id": "B1_03_left_chip_00",
+      "sku": "B1",
+      "dL_dep": 80.0,
+      "var_lap": 512.54,
+      "morphology_group": "Base Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (CRACK)",
+      "s4_verdict": "CONFIRMED_DEFECT (CRACK)",
+      "explanation": "V\u1ebft m\u1ebb t\u1ea1i Base (Rim/Base). \u0110o \u0111\u1ea1c qua bi\u00ean h\u00ecnh h\u1ecdc A2 v\u00e0 ti\u1ebfp tuy\u1ebfn."
+    },
+    {
+      "gt_id": "B1_03_left_chip_01",
+      "sku": "B1",
+      "dL_dep": 108.0,
+      "var_lap": 3005.19,
+      "morphology_group": "Rim Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (CRACK)",
+      "s4_verdict": "CONFIRMED_DEFECT (CRACK)",
+      "explanation": "V\u1ebft m\u1ebb t\u1ea1i Rim (Rim/Base). \u0110o \u0111\u1ea1c qua bi\u00ean h\u00ecnh h\u1ecdc A2 v\u00e0 ti\u1ebfp tuy\u1ebfn."
+    },
+    {
+      "gt_id": "B1_04_right_chip_00",
+      "sku": "B1",
+      "dL_dep": 10.0,
+      "var_lap": 297.24,
+      "morphology_group": "Shallow Surface Chip",
+      "b2_verdict": "NORMAL (NORMAL)",
+      "s4_verdict": "NEEDS_HUMAN_REVIEW (POSSIBLE_CHIP)",
+      "explanation": "dL=10.0 in [9, 14]: V\u1ebft m\u1ebb n\u00f4ng th\u1eadt. B2 tri\u1ec7t ti\u00eau th\u00e0nh NORMAL; S4 ph\u1ee5c h\u1ed3i th\u00e0nh NEEDS_HUMAN_REVIEW (POSSIBLE_CHIP)."
+    },
+    {
+      "gt_id": "B1_04_right_chip_01",
+      "sku": "B1",
+      "dL_dep": 137.0,
+      "var_lap": 688.13,
+      "morphology_group": "Base Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (CRACK)",
+      "s4_verdict": "CONFIRMED_DEFECT (CRACK)",
+      "explanation": "V\u1ebft m\u1ebb t\u1ea1i Base (Rim/Base). \u0110o \u0111\u1ea1c qua bi\u00ean h\u00ecnh h\u1ecdc A2 v\u00e0 ti\u1ebfp tuy\u1ebfn."
+    },
+    {
+      "gt_id": "B10_01_front_chip_00",
+      "sku": "B10",
+      "dL_dep": 14.0,
+      "var_lap": 37.24,
+      "morphology_group": "Shallow Surface Chip",
+      "b2_verdict": "NORMAL (NORMAL)",
+      "s4_verdict": "NEEDS_HUMAN_REVIEW (POSSIBLE_CHIP)",
+      "explanation": "dL=14.0 in [9, 14]: V\u1ebft m\u1ebb n\u00f4ng th\u1eadt. B2 tri\u1ec7t ti\u00eau th\u00e0nh NORMAL; S4 ph\u1ee5c h\u1ed3i th\u00e0nh NEEDS_HUMAN_REVIEW (POSSIBLE_CHIP)."
+    },
+    {
+      "gt_id": "B10_01_front_chip_01",
+      "sku": "B10",
+      "dL_dep": 118.0,
+      "var_lap": 1600.36,
+      "morphology_group": "Base Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (CRACK)",
+      "s4_verdict": "CONFIRMED_DEFECT (CRACK)",
+      "explanation": "V\u1ebft m\u1ebb t\u1ea1i Base (Rim/Base). \u0110o \u0111\u1ea1c qua bi\u00ean h\u00ecnh h\u1ecdc A2 v\u00e0 ti\u1ebfp tuy\u1ebfn."
+    },
+    {
+      "gt_id": "B10_02_back_chip_00",
+      "sku": "B10",
+      "dL_dep": 102.0,
+      "var_lap": 3780.02,
+      "morphology_group": "Rim Chip",
+      "b2_verdict": "NEEDS_HUMAN_REVIEW (POSSIBLE_CHIP)",
+      "s4_verdict": "NEEDS_HUMAN_REVIEW (POSSIBLE_STAIN)",
+      "explanation": "V\u1ebft m\u1ebb t\u1ea1i Rim (Rim/Base). \u0110o \u0111\u1ea1c qua bi\u00ean h\u00ecnh h\u1ecdc A2 v\u00e0 ti\u1ebfp tuy\u1ebfn."
+    },
+    {
+      "gt_id": "B10_02_back_chip_01",
+      "sku": "B10",
+      "dL_dep": 18.0,
+      "var_lap": 28.76,
+      "morphology_group": "Deep Surface Chip",
+      "b2_verdict": "NORMAL (NORMAL)",
+      "s4_verdict": "NORMAL (NORMAL)",
+      "explanation": "dL=18.0 > 15: M\u1ebb s\u00e2u nh\u01b0ng \u0111\u00e1y v\u1ebft m\u1ebb nh\u1eb5n (Lap=28.8). \u0110i\u1ec3m Chip 0.3547 kh\u00f4ng \u0111\u1ee7 v\u01b0\u1ee3t ng\u01b0\u1ee1ng 0.40 -> C\u1ea3 B2 v\u00e0 S4 ph\u00e1n quy\u1ebft NORMAL."
+    },
+    {
+      "gt_id": "B10_03_left_chip_00",
+      "sku": "B10",
+      "dL_dep": 20.0,
+      "var_lap": 542.87,
+      "morphology_group": "Deep Surface Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (CHIP)",
+      "s4_verdict": "CONFIRMED_DEFECT (CHIP)",
+      "explanation": "dL=20.0 > 15: V\u1ebft m\u1ebb s\u00e2u tr\u00ean th\u00e2n. V\u01b0\u1ee3t qua c\u1ed5ng \u0111\u1ed9 s\u00e2u B2 v\u00e0 S4."
+    },
+    {
+      "gt_id": "B10_03_left_chip_01",
+      "sku": "B10",
+      "dL_dep": 83.0,
+      "var_lap": 3233.78,
+      "morphology_group": "Rim Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (CHIP_WITH_FRACTURE)",
+      "s4_verdict": "NEEDS_HUMAN_REVIEW (COMPLEX_MULTI_DEFECT)",
+      "explanation": "V\u1ebft m\u1ebb t\u1ea1i Rim (Rim/Base). \u0110o \u0111\u1ea1c qua bi\u00ean h\u00ecnh h\u1ecdc A2 v\u00e0 ti\u1ebfp tuy\u1ebfn."
+    },
+    {
+      "gt_id": "B10_04_right_chip_00",
+      "sku": "B10",
+      "dL_dep": 24.0,
+      "var_lap": 2905.58,
+      "morphology_group": "Deep Surface Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (CONTAMINATED_CHIP)",
+      "s4_verdict": "CONFIRMED_DEFECT (CONTAMINATED_CHIP)",
+      "explanation": "dL=24.0 > 15: V\u1ebft m\u1ebb s\u00e2u tr\u00ean th\u00e2n. V\u01b0\u1ee3t qua c\u1ed5ng \u0111\u1ed9 s\u00e2u B2 v\u00e0 S4."
+    },
+    {
+      "gt_id": "B10_04_right_chip_01",
+      "sku": "B10",
+      "dL_dep": 21.0,
+      "var_lap": 2459.2,
+      "morphology_group": "Deep Surface Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (STAIN)",
+      "s4_verdict": "CONFIRMED_DEFECT (STAIN)",
+      "explanation": "dL=21.0 > 15: V\u1ebft m\u1ebb s\u00e2u tr\u00ean th\u00e2n. V\u01b0\u1ee3t qua c\u1ed5ng \u0111\u1ed9 s\u00e2u B2 v\u00e0 S4."
+    },
+    {
+      "gt_id": "B14_01_front_chip_00",
+      "sku": "B14",
+      "dL_dep": 12.0,
+      "var_lap": 610.86,
+      "morphology_group": "Shallow Surface Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (STAIN)",
+      "s4_verdict": "CONFIRMED_DEFECT (STAIN)",
+      "explanation": "dL=12.0 <= 15: Chip n\u00f4ng. D\u01b0\u1edbi B2, dL <= 15 tri\u1ec7t ti\u00eau Chip nh\u01b0ng dE=32.4 cao -> Stain Expert \u0111\u1ea1t 0.79 -> B2 ph\u00e1n quy\u1ebft STAIN. D\u01b0\u1edbi S4, Stain v\u1eabn chi\u1ebfm \u01b0u th\u1ebf \u0111\u01a1n v\u1ecb -> STAIN."
+    },
+    {
+      "gt_id": "B14_01_front_chip_01",
+      "sku": "B14",
+      "dL_dep": 7.0,
+      "var_lap": 2453.32,
+      "morphology_group": "Shallow Surface Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (STAIN)",
+      "s4_verdict": "CONFIRMED_DEFECT (CONTAMINATED_CHIP)",
+      "explanation": "dL=7.0 <= 15: Chip n\u00f4ng. D\u01b0\u1edbi B2, \u0111\u1ed9 nh\u00e1m b\u1ecb tri\u1ec7t ti\u00eau nh\u01b0ng dE=64.2 r\u1ea5t cao -> Stain Expert \u0111\u1ea1t 0.78 \u00e1p \u0111\u1ea3o -> B2 ph\u00e1n quy\u1ebft STAIN (kh\u00f4ng ph\u1ea3i NORMAL). D\u01b0\u1edbi S4, dL > 6 ph\u1ee5c h\u1ed3i Chip -> Level 4 Contaminated Chip."
+    },
+    {
+      "gt_id": "B14_02_back_chip_00",
+      "sku": "B14",
+      "dL_dep": 23.0,
+      "var_lap": 3815.45,
+      "morphology_group": "Deep Surface Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (STAIN)",
+      "s4_verdict": "CONFIRMED_DEFECT (STAIN)",
+      "explanation": "dL=23.0 > 15: V\u1ebft m\u1ebb s\u00e2u tr\u00ean th\u00e2n. V\u01b0\u1ee3t qua c\u1ed5ng \u0111\u1ed9 s\u00e2u B2 v\u00e0 S4."
+    },
+    {
+      "gt_id": "B14_02_back_chip_01",
+      "sku": "B14",
+      "dL_dep": 75.0,
+      "var_lap": 823.0,
+      "morphology_group": "Rim Chip",
+      "b2_verdict": "NEEDS_HUMAN_REVIEW (POSSIBLE_CRACK)",
+      "s4_verdict": "NEEDS_HUMAN_REVIEW (POSSIBLE_CRACK)",
+      "explanation": "V\u1ebft m\u1ebb t\u1ea1i Rim (Rim/Base). \u0110o \u0111\u1ea1c qua bi\u00ean h\u00ecnh h\u1ecdc A2 v\u00e0 ti\u1ebfp tuy\u1ebfn."
+    },
+    {
+      "gt_id": "B14_03_left_chip_00",
+      "sku": "B14",
+      "dL_dep": 1.0,
+      "var_lap": 145.42,
+      "morphology_group": "Shallow Surface Chip",
+      "b2_verdict": "NORMAL (NORMAL)",
+      "s4_verdict": "NORMAL (NORMAL)",
+      "explanation": "dL=1.0 <= 4.0: V\u1ebft m\u1ebb si\u00eau n\u00f4ng. T\u00edn hi\u1ec7u quang h\u1ecdc l\u1eabn v\u00e0o nhi\u1ec5u n\u1ec1n men s\u1ee9. C\u1ea3 B2 v\u00e0 S4 \u0111\u1ec1u ph\u00e1n quy\u1ebft NORMAL."
+    },
+    {
+      "gt_id": "B14_03_left_chip_01",
+      "sku": "B14",
+      "dL_dep": 1.0,
+      "var_lap": 59.73,
+      "morphology_group": "Shallow Surface Chip",
+      "b2_verdict": "NORMAL (NORMAL)",
+      "s4_verdict": "NORMAL (NORMAL)",
+      "explanation": "dL=1.0 <= 4.0: V\u1ebft m\u1ebb si\u00eau n\u00f4ng. T\u00edn hi\u1ec7u quang h\u1ecdc l\u1eabn v\u00e0o nhi\u1ec5u n\u1ec1n men s\u1ee9. C\u1ea3 B2 v\u00e0 S4 \u0111\u1ec1u ph\u00e1n quy\u1ebft NORMAL."
+    },
+    {
+      "gt_id": "B14_04_right_chip_00",
+      "sku": "B14",
+      "dL_dep": 4.0,
+      "var_lap": 50.85,
+      "morphology_group": "Shallow Surface Chip",
+      "b2_verdict": "NORMAL (NORMAL)",
+      "s4_verdict": "NORMAL (NORMAL)",
+      "explanation": "dL=4.0 <= 4.0: V\u1ebft m\u1ebb si\u00eau n\u00f4ng. T\u00edn hi\u1ec7u quang h\u1ecdc l\u1eabn v\u00e0o nhi\u1ec5u n\u1ec1n men s\u1ee9. C\u1ea3 B2 v\u00e0 S4 \u0111\u1ec1u ph\u00e1n quy\u1ebft NORMAL."
+    },
+    {
+      "gt_id": "B14_04_right_chip_01",
+      "sku": "B14",
+      "dL_dep": 92.0,
+      "var_lap": 1034.36,
+      "morphology_group": "Rim Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (CHIP_WITH_FRACTURE)",
+      "s4_verdict": "CONFIRMED_DEFECT (CHIP_WITH_FRACTURE)",
+      "explanation": "V\u1ebft m\u1ebb t\u1ea1i Rim (Rim/Base). \u0110o \u0111\u1ea1c qua bi\u00ean h\u00ecnh h\u1ecdc A2 v\u00e0 ti\u1ebfp tuy\u1ebfn."
+    },
+    {
+      "gt_id": "B5_01_front_chip_00",
+      "sku": "B5",
+      "dL_dep": 73.0,
+      "var_lap": 1882.04,
+      "morphology_group": "Rim Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (CRACK)",
+      "s4_verdict": "CONFIRMED_DEFECT (CRACK)",
+      "explanation": "V\u1ebft m\u1ebb t\u1ea1i Rim (Rim/Base). \u0110o \u0111\u1ea1c qua bi\u00ean h\u00ecnh h\u1ecdc A2 v\u00e0 ti\u1ebfp tuy\u1ebfn."
+    },
+    {
+      "gt_id": "B5_01_front_chip_01",
+      "sku": "B5",
+      "dL_dep": 19.0,
+      "var_lap": 625.29,
+      "morphology_group": "Deep Surface Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (STAIN)",
+      "s4_verdict": "CONFIRMED_DEFECT (STAIN)",
+      "explanation": "dL=19.0 > 15: V\u1ebft m\u1ebb s\u00e2u tr\u00ean th\u00e2n. V\u01b0\u1ee3t qua c\u1ed5ng \u0111\u1ed9 s\u00e2u B2 v\u00e0 S4."
+    },
+    {
+      "gt_id": "B5_02_back_chip_00",
+      "sku": "B5",
+      "dL_dep": 32.0,
+      "var_lap": 571.07,
+      "morphology_group": "Deep Surface Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (STAIN)",
+      "s4_verdict": "CONFIRMED_DEFECT (STAIN)",
+      "explanation": "dL=32.0 > 15: V\u1ebft m\u1ebb s\u00e2u tr\u00ean th\u00e2n. V\u01b0\u1ee3t qua c\u1ed5ng \u0111\u1ed9 s\u00e2u B2 v\u00e0 S4."
+    },
+    {
+      "gt_id": "B5_02_back_chip_01",
+      "sku": "B5",
+      "dL_dep": 15.0,
+      "var_lap": 60.08,
+      "morphology_group": "Shallow Surface Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (STAIN)",
+      "s4_verdict": "CONFIRMED_DEFECT (CONTAMINATED_CHIP)",
+      "explanation": "dL=15.0 <= 15: V\u1ebft m\u1ebb n\u00f4ng s\u00e1t ng\u01b0\u1ee1ng. D\u01b0\u1edbi B2, dL=15.0 kh\u00f4ng v\u01b0\u1ee3t qua c\u1ed5ng c\u1ee9ng dL > 15.0 -> Chip s\u1ee5p \u0111\u1ed5, dE=35.1 k\u00edch ho\u1ea1t Stain -> B2 ph\u00e1n quy\u1ebft STAIN. D\u01b0\u1edbi S4, ph\u1ee5c h\u1ed3i th\u00e0nh Level 4 Contaminated Chip."
+    },
+    {
+      "gt_id": "B5_03_left_chip_00",
+      "sku": "B5",
+      "dL_dep": 158.0,
+      "var_lap": 2204.31,
+      "morphology_group": "Base Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (CHIP_WITH_FRACTURE)",
+      "s4_verdict": "CONFIRMED_DEFECT (CRACK)",
+      "explanation": "V\u1ebft m\u1ebb t\u1ea1i Base (Rim/Base). \u0110o \u0111\u1ea1c qua bi\u00ean h\u00ecnh h\u1ecdc A2 v\u00e0 ti\u1ebfp tuy\u1ebfn."
+    },
+    {
+      "gt_id": "B5_03_left_chip_01",
+      "sku": "B5",
+      "dL_dep": 65.0,
+      "var_lap": 1603.79,
+      "morphology_group": "Rim Chip",
+      "b2_verdict": "CONFIRMED_DEFECT (CRACK)",
+      "s4_verdict": "CONFIRMED_DEFECT (CRACK)",
+      "explanation": "V\u1ebft m\u1ebb t\u1ea1i Rim (Rim/Base). \u0110o \u0111\u1ea1c qua bi\u00ean h\u00ecnh h\u1ecdc A2 v\u00e0 ti\u1ebfp tuy\u1ebfn."
+    },
+    {
+      "gt_id": "B5_04_right_chip_00",
+      "sku": "B5",
+      "dL_dep": 9.0,
+      "var_lap": 557.17,
+      "morphology_group": "Shallow Surface Chip",
+      "b2_verdict": "NORMAL (NORMAL)",
+      "s4_verdict": "NEEDS_HUMAN_REVIEW (POSSIBLE_CHIP)",
+      "explanation": "dL=9.0 in [9, 14]: V\u1ebft m\u1ebb n\u00f4ng th\u1eadt. B2 tri\u1ec7t ti\u00eau th\u00e0nh NORMAL; S4 ph\u1ee5c h\u1ed3i th\u00e0nh NEEDS_HUMAN_REVIEW (POSSIBLE_CHIP)."
+    },
+    {
+      "gt_id": "B5_04_right_chip_01",
+      "sku": "B5",
+      "dL_dep": 98.0,
+      "var_lap": 2466.74,
+      "morphology_group": "Base Chip",
+      "b2_verdict": "NEEDS_HUMAN_REVIEW (POSSIBLE_CRACK)",
+      "s4_verdict": "NEEDS_HUMAN_REVIEW (POSSIBLE_CRACK)",
+      "explanation": "V\u1ebft m\u1ebb t\u1ea1i Base (Rim/Base). \u0110o \u0111\u1ea1c qua bi\u00ean h\u00ecnh h\u1ecdc A2 v\u00e0 ti\u1ebfp tuy\u1ebfn."
+    }
+  ],
+  "nhiem_vu_b_mutually_exclusive_matrices": {
+    "B0_baseline": {
+      "mutually_exclusive_counts": {
+        "CONFIRMED_CHIP": 10,
+        "CONFIRMED_CRACK": 8,
+        "CONFIRMED_STAIN": 0,
+        "CONFIRMED_OTHER": 0,
+        "NEEDS_HUMAN_REVIEW": 13,
+        "NORMAL": 1
+      },
+      "total_sum": 32,
+      "breakdown_by_consensus_category": {
+        "POSSIBLE_CRACK": 3,
+        "POSSIBLE_CHIP": 8,
+        "CRACK": 8,
+        "POSSIBLE_STAIN": 1,
+        "NORMAL": 1,
+        "CHIP": 1,
+        "CHIP_WITH_FRACTURE": 1,
+        "CONTAMINATED_CHIP": 8,
+        "COMPLEX_MULTI_DEFECT": 1
+      }
+    },
+    "Best_Combined_B2": {
+      "mutually_exclusive_counts": {
+        "CONFIRMED_CHIP": 6,
+        "CONFIRMED_CRACK": 7,
+        "CONFIRMED_STAIN": 7,
+        "CONFIRMED_OTHER": 0,
+        "NEEDS_HUMAN_REVIEW": 4,
+        "NORMAL": 8
+      },
+      "total_sum": 32,
+      "breakdown_by_consensus_category": {
+        "CHIP_WITH_FRACTURE": 4,
+        "POSSIBLE_CHIP": 2,
+        "NORMAL": 8,
+        "CRACK": 7,
+        "CHIP": 1,
+        "CONTAMINATED_CHIP": 1,
+        "STAIN": 7,
+        "POSSIBLE_CRACK": 2
+      }
+    },
+    "S1_SoftGate": {
+      "mutually_exclusive_counts": {
+        "CONFIRMED_CHIP": 5,
+        "CONFIRMED_CRACK": 7,
+        "CONFIRMED_STAIN": 8,
+        "CONFIRMED_OTHER": 0,
+        "NEEDS_HUMAN_REVIEW": 4,
+        "NORMAL": 8
+      },
+      "total_sum": 32,
+      "breakdown_by_consensus_category": {
+        "CHIP_WITH_FRACTURE": 4,
+        "POSSIBLE_CHIP": 2,
+        "NORMAL": 8,
+        "CRACK": 7,
+        "CHIP": 1,
+        "STAIN": 8,
+        "POSSIBLE_CRACK": 2
+      }
+    },
+    "S4_Adaptive": {
+      "mutually_exclusive_counts": {
+        "CONFIRMED_CHIP": 5,
+        "CONFIRMED_CRACK": 9,
+        "CONFIRMED_STAIN": 5,
+        "CONFIRMED_OTHER": 0,
+        "NEEDS_HUMAN_REVIEW": 9,
+        "NORMAL": 4
+      },
+      "total_sum": 32,
+      "breakdown_by_consensus_category": {
+        "CRACK": 9,
+        "POSSIBLE_CHIP": 5,
+        "POSSIBLE_STAIN": 1,
+        "NORMAL": 4,
+        "CHIP": 1,
+        "COMPLEX_MULTI_DEFECT": 1,
+        "CONTAMINATED_CHIP": 3,
+        "STAIN": 5,
+        "POSSIBLE_CRACK": 2,
+        "CHIP_WITH_FRACTURE": 1
+      }
+    }
+  },
+  "nhiem_vu_c_recovered_cases": [
+    {
+      "gt_id": "B1_02_back_chip_00",
+      "sku": "B1",
+      "cand_id": "PROP_0700",
+      "features": {
+        "dL_dep": 9.0,
+        "var_lap": 89.4,
+        "s_rough": 0.9998,
+        "s_spec": 0.0,
+        "solidity": 1.0,
+        "area": 1710.0
+      },
+      "scores": {
+        "chip_score_B2": 0.0474,
+        "chip_score_S4": 0.4999,
+        "crack_score": 0.0548,
+        "stain_score": 0.0666
+      },
+      "verdicts": {
+        "B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        }
+      },
+      "recovery_mechanism": "Trong B2: dL_dep=9.0 <= 15.0 l\u00e0m gate=0.0 -> chip_score s\u1ee5p \u0111\u1ed5 v\u1ec1 0.0474 -> r\u01a1i xu\u1ed1ng LEVEL_7_NORMAL. Trong S4: dL_dep=9.0 > 6.0 k\u00edch ho\u1ea1t c\u1ed5ng th\u00edch \u1ee9ng, gi\u1eef nguy\u00ean s_rough=1.000 -> chip_score t\u0103ng l\u00ean 0.4999 >= 0.40 -> k\u00edch ho\u1ea1t LEVEL_6_MODERATE_CONFIDENCE_REVIEW -> ph\u00e1n quy\u1ebft NEEDS_HUMAN_REVIEW (POSSIBLE_CHIP).",
+      "why_normal_relief_does_not_trigger": "Normal Embossed Relief (v\u00ed d\u1ee5 tr\u00ean B22) tuy c\u00f3 s_rough=1.000 nh\u01b0ng dL_dep t\u1ed1i \u0111a ch\u1ec9 \u0111\u1ea1t 1.0 px (kh\u00f4ng v\u01b0\u1ee3t qua dL > 6.0). Do \u0111\u00f3, gate body b\u1ecb kh\u00f3a \u1edf 0.10 -> chip raw = 0.50*0.10 = 0.050 -> Platt score = 0.078 < 0.40 -> Tuy\u1ec7t \u0111\u1ed1i kh\u00f4ng k\u00edch ho\u1ea1t Level 6 Review."
+    },
+    {
+      "gt_id": "B1_04_right_chip_00",
+      "sku": "B1",
+      "cand_id": "PROP_0602",
+      "features": {
+        "dL_dep": 10.0,
+        "var_lap": 297.24,
+        "s_rough": 1.0,
+        "s_spec": 0.0,
+        "solidity": 1.0,
+        "area": 1073.0
+      },
+      "scores": {
+        "chip_score_B2": 0.0474,
+        "chip_score_S4": 0.5,
+        "crack_score": 0.0552,
+        "stain_score": 0.071
+      },
+      "verdicts": {
+        "B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        }
+      },
+      "recovery_mechanism": "Trong B2: dL_dep=10.0 <= 15.0 l\u00e0m gate=0.0 -> chip_score s\u1ee5p \u0111\u1ed5 v\u1ec1 0.0474 -> r\u01a1i xu\u1ed1ng LEVEL_7_NORMAL. Trong S4: dL_dep=10.0 > 6.0 k\u00edch ho\u1ea1t c\u1ed5ng th\u00edch \u1ee9ng, gi\u1eef nguy\u00ean s_rough=1.000 -> chip_score t\u0103ng l\u00ean 0.5 >= 0.40 -> k\u00edch ho\u1ea1t LEVEL_6_MODERATE_CONFIDENCE_REVIEW -> ph\u00e1n quy\u1ebft NEEDS_HUMAN_REVIEW (POSSIBLE_CHIP).",
+      "why_normal_relief_does_not_trigger": "Normal Embossed Relief (v\u00ed d\u1ee5 tr\u00ean B22) tuy c\u00f3 s_rough=1.000 nh\u01b0ng dL_dep t\u1ed1i \u0111a ch\u1ec9 \u0111\u1ea1t 1.0 px (kh\u00f4ng v\u01b0\u1ee3t qua dL > 6.0). Do \u0111\u00f3, gate body b\u1ecb kh\u00f3a \u1edf 0.10 -> chip raw = 0.50*0.10 = 0.050 -> Platt score = 0.078 < 0.40 -> Tuy\u1ec7t \u0111\u1ed1i kh\u00f4ng k\u00edch ho\u1ea1t Level 6 Review."
+    },
+    {
+      "gt_id": "B10_01_front_chip_00",
+      "sku": "B10",
+      "cand_id": "PROP_0334",
+      "features": {
+        "dL_dep": 14.0,
+        "var_lap": 37.24,
+        "s_rough": 0.9626,
+        "s_spec": 0.0,
+        "solidity": 1.0,
+        "area": 1110.0
+      },
+      "scores": {
+        "chip_score_B2": 0.0474,
+        "chip_score_S4": 0.472,
+        "crack_score": 0.0569,
+        "stain_score": 0.0632
+      },
+      "verdicts": {
+        "B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        }
+      },
+      "recovery_mechanism": "Trong B2: dL_dep=14.0 <= 15.0 l\u00e0m gate=0.0 -> chip_score s\u1ee5p \u0111\u1ed5 v\u1ec1 0.0474 -> r\u01a1i xu\u1ed1ng LEVEL_7_NORMAL. Trong S4: dL_dep=14.0 > 6.0 k\u00edch ho\u1ea1t c\u1ed5ng th\u00edch \u1ee9ng, gi\u1eef nguy\u00ean s_rough=0.963 -> chip_score t\u0103ng l\u00ean 0.472 >= 0.40 -> k\u00edch ho\u1ea1t LEVEL_6_MODERATE_CONFIDENCE_REVIEW -> ph\u00e1n quy\u1ebft NEEDS_HUMAN_REVIEW (POSSIBLE_CHIP).",
+      "why_normal_relief_does_not_trigger": "Normal Embossed Relief (v\u00ed d\u1ee5 tr\u00ean B22) tuy c\u00f3 s_rough=1.000 nh\u01b0ng dL_dep t\u1ed1i \u0111a ch\u1ec9 \u0111\u1ea1t 1.0 px (kh\u00f4ng v\u01b0\u1ee3t qua dL > 6.0). Do \u0111\u00f3, gate body b\u1ecb kh\u00f3a \u1edf 0.10 -> chip raw = 0.50*0.10 = 0.050 -> Platt score = 0.078 < 0.40 -> Tuy\u1ec7t \u0111\u1ed1i kh\u00f4ng k\u00edch ho\u1ea1t Level 6 Review."
+    },
+    {
+      "gt_id": "B5_04_right_chip_00",
+      "sku": "B5",
+      "cand_id": "PROP_0631",
+      "features": {
+        "dL_dep": 9.0,
+        "var_lap": 557.17,
+        "s_rough": 1.0,
+        "s_spec": 0.0,
+        "solidity": 1.0,
+        "area": 1290.0
+      },
+      "scores": {
+        "chip_score_B2": 0.0474,
+        "chip_score_S4": 0.5,
+        "crack_score": 0.0548,
+        "stain_score": 0.0685
+      },
+      "verdicts": {
+        "B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        }
+      },
+      "recovery_mechanism": "Trong B2: dL_dep=9.0 <= 15.0 l\u00e0m gate=0.0 -> chip_score s\u1ee5p \u0111\u1ed5 v\u1ec1 0.0474 -> r\u01a1i xu\u1ed1ng LEVEL_7_NORMAL. Trong S4: dL_dep=9.0 > 6.0 k\u00edch ho\u1ea1t c\u1ed5ng th\u00edch \u1ee9ng, gi\u1eef nguy\u00ean s_rough=1.000 -> chip_score t\u0103ng l\u00ean 0.5 >= 0.40 -> k\u00edch ho\u1ea1t LEVEL_6_MODERATE_CONFIDENCE_REVIEW -> ph\u00e1n quy\u1ebft NEEDS_HUMAN_REVIEW (POSSIBLE_CHIP).",
+      "why_normal_relief_does_not_trigger": "Normal Embossed Relief (v\u00ed d\u1ee5 tr\u00ean B22) tuy c\u00f3 s_rough=1.000 nh\u01b0ng dL_dep t\u1ed1i \u0111a ch\u1ec9 \u0111\u1ea1t 1.0 px (kh\u00f4ng v\u01b0\u1ee3t qua dL > 6.0). Do \u0111\u00f3, gate body b\u1ecb kh\u00f3a \u1edf 0.10 -> chip raw = 0.50*0.10 = 0.050 -> Platt score = 0.078 < 0.40 -> Tuy\u1ec7t \u0111\u1ed1i kh\u00f4ng k\u00edch ho\u1ea1t Level 6 Review."
+    }
+  ],
+  "nhiem_vu_d_normal_stratification": {
+    "stratum_summary": {
+      "Flat glaze": {
+        "candidate_count": 79,
+        "max_dL_dep": 1.0,
+        "candidates_with_dL_gt_6": 0,
+        "candidates_with_score_gte_040": 0,
+        "candidates_with_score_gte_050": 0,
+        "median_laplacian_var": 19.98,
+        "max_laplacian_var": 38.16
+      },
+      "Embossed relief": {
+        "candidate_count": 25,
+        "max_dL_dep": 1.0,
+        "candidates_with_dL_gt_6": 0,
+        "candidates_with_score_gte_040": 0,
+        "candidates_with_score_gte_050": 0,
+        "median_laplacian_var": 255.21,
+        "max_laplacian_var": 3866.69
+      },
+      "Silhouette / natural shadow": {
+        "candidate_count": 26,
+        "max_dL_dep": 2.0,
+        "candidates_with_dL_gt_6": 0,
+        "candidates_with_score_gte_040": 0,
+        "candidates_with_score_gte_050": 0,
+        "median_laplacian_var": 27.84,
+        "max_laplacian_var": 716.55
+      }
+    },
+    "sensitivity_curve": {
+      "thresh_4.0": {
+        "threshold_dL": 4.0,
+        "chip_gt_recovered_at_040": 16,
+        "chip_recovery_rate": "16/32 (50.0%)",
+        "normal_candidates_score_gte_040": 0,
+        "normal_candidates_score_gte_050": 0,
+        "normal_benchmark_pass_rate": "5/5 (100%)"
+      },
+      "thresh_6.0": {
+        "threshold_dL": 6.0,
+        "chip_gt_recovered_at_040": 16,
+        "chip_recovery_rate": "16/32 (50.0%)",
+        "normal_candidates_score_gte_040": 0,
+        "normal_candidates_score_gte_050": 0,
+        "normal_benchmark_pass_rate": "5/5 (100%)"
+      },
+      "thresh_8.0": {
+        "threshold_dL": 8.0,
+        "chip_gt_recovered_at_040": 15,
+        "chip_recovery_rate": "15/32 (46.9%)",
+        "normal_candidates_score_gte_040": 0,
+        "normal_candidates_score_gte_050": 0,
+        "normal_benchmark_pass_rate": "5/5 (100%)"
+      },
+      "thresh_10.0": {
+        "threshold_dL": 10.0,
+        "chip_gt_recovered_at_040": 12,
+        "chip_recovery_rate": "12/32 (37.5%)",
+        "normal_candidates_score_gte_040": 0,
+        "normal_candidates_score_gte_050": 0,
+        "normal_benchmark_pass_rate": "5/5 (100%)"
+      },
+      "thresh_15.0": {
+        "threshold_dL": 15.0,
+        "chip_gt_recovered_at_040": 9,
+        "chip_recovery_rate": "9/32 (28.1%)",
+        "normal_candidates_score_gte_040": 0,
+        "normal_candidates_score_gte_050": 0,
+        "normal_benchmark_pass_rate": "5/5 (100%)"
+      }
+    }
+  },
+  "nhiem_vu_e_a2_robustness": {
+    "formula_details": {
+      "definition": "A2 = max_{p in (partial M_ref intersect M_missing)} EDT_{M_ret}(p)",
+      "M_missing": "(M_ref > 0) & (M_ret == 0)",
+      "partial_M_ref": "Exterior contour of M_ref drawn with 1px width",
+      "max_operator_vulnerability": "Taking max over all border missing pixels makes A2 sensitive to any localized 1px misalignment"
+    },
+    "perturbation_findings": {
+      "normal_border_candidates_baseline_A2": "0.00 px on all 9 normal border candidates",
+      "normal_border_with_1px_shift": "Jumps to 1.00 px on 9/9 candidates",
+      "normal_border_with_3px_shift": "Jumps to 3.00 px on 9/9 candidates",
+      "normal_border_with_5px_shift": "Jumps to 5.00 px on 9/9 candidates",
+      "normal_border_with_1px_erosion": "Jumps to 1.41 px on 2/9 candidates (intact_02_B1_back and intact_09_B14_front)",
+      "critical_conclusion": "A Deficit of 1.0 - 1.4 px CANNOT be treated as conclusive physical proof of a chip. A similarity residual or 1px rasterization error generates exactly 1.0 - 1.4 px deficit on 100% normal goods."
+    }
+  }
+}

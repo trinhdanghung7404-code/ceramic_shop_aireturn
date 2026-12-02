@@ -1,0 +1,28 @@
+{
+  "product_id": "B6_01_front",
+  "image_name": "intact_24_B6_front_raw.jpg",
+  "is_damaged": true,
+  "defect_count": 1,
+  "damage_percentage": 0.009,
+  "severity": "Có khuyết tật",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\eval_results\\B22_BENCHMARK_EVALUATION_2026_11_21\\visualizations\\B6_01_front_intact_24_B6_front_raw_result.jpg",
+  "vase_bbox": [
+    164,
+    48,
+    696,
+    928
+  ],
+  "defects": [
+    {
+      "category": "stain",
+      "label": "VET O (93%)",
+      "bbox": [
+        250,
+        389,
+        7,
+        17
+      ],
+      "area_pixels": 30.0
+    }
+  ]
+}

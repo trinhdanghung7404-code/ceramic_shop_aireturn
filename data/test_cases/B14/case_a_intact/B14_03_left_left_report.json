@@ -1,0 +1,16 @@
+{
+  "product_id": "B14_03_left",
+  "image_name": "left.png",
+  "is_damaged": false,
+  "defect_count": 0,
+  "damage_percentage": 0.0,
+  "severity": "INTACT",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\data\\test_cases\\B14\\case_a_intact\\B14_03_left_left_result.jpg",
+  "vase_bbox": [
+    146,
+    53,
+    722,
+    913
+  ],
+  "defects": []
+}

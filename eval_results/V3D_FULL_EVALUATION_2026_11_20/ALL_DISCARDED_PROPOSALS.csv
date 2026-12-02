@@ -1,0 +1,2 @@
+status,description
+RESERVE_POOL_TRUNCATED,Reserve pool proposals (> quota) are purged from active memory in production pipeline_v3:220 to prevent RAM saturation.

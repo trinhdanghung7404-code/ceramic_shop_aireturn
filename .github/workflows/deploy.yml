@@ -1,0 +1,16 @@
+name: Auto Deploy AI Return
+
+on:
+  push:
+    branches:
+      - ai-return
+
+jobs:
+  deploy:
+    runs-on: self-hosted
+    steps:
+      - name: Pull latest code and restart service
+        run: |
+          cd /home/h11ng/Module4_AIReturn
+          git pull origin ai-return
+          sudo systemctl restart module4

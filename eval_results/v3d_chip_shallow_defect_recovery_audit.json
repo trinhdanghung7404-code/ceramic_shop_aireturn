@@ -1,0 +1,3902 @@
+{
+  "metadata": {
+    "title": "V3-D Chip Shallow Defect Recovery Audit",
+    "mode": "100% READ-ONLY",
+    "sha256_verified_identical": true,
+    "total_chip_gts": 32,
+    "total_normal_candidates": 130,
+    "reconciliation_96th_gt": {
+      "gt_id": "B14_02_back_crack_01",
+      "vase_id": "B14",
+      "view_name": "02_back",
+      "defect_type": "crack",
+      "item_id": "B14_02_back_crack_01",
+      "reason_excluded_from_confusion_matrix": "Failed proposal matching gate (IoU >= 0.15 or Cov >= 0.50). Highest IoU achieved was 0.095 and Cov was 0.095 in Primary proposals.",
+      "gt_level_status": "PROPOSAL_MISS / SUB_THRESHOLD_MATCH",
+      "is_chip": false
+    }
+  },
+  "chip_gt_records": [
+    {
+      "gt_id": "B1_01_front_chip_00",
+      "sku": "B1",
+      "view_name": "01_front",
+      "location": "Rim",
+      "chip_subtype": "Rim Chip",
+      "matched_cand_id": "PROP_0003",
+      "iou": 0.756,
+      "coverage": 0.756,
+      "center_dist_px": 2.9,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 2088.55,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 1.0
+      },
+      "optical_shape": {
+        "max_dL_dep": 107.0,
+        "max_dE_chroma": 8.06,
+        "solidity": 0.6933,
+        "aspect_ratio": 3.3,
+        "compactness": 3.527,
+        "area_px": 56.5
+      },
+      "expert_scores": {
+        "crack": 0.5343,
+        "stain": 0.1026,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.519,
+            "platt": 0.5284
+          },
+          "B2_depth_gate": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S1_soft_gate": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S2_relief_decouple": {
+            "raw": 0.45,
+            "platt": 0.4256
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.4,
+            "platt": 0.3543
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CRACK",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CHIP_WITH_FRACTURE",
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CHIP_WITH_FRACTURE",
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      },
+      "failure_code": 0,
+      "failure_reason": "Correctly recognized as Chip with Fracture"
+    },
+    {
+      "gt_id": "B1_01_front_chip_01",
+      "sku": "B1",
+      "view_name": "01_front",
+      "location": "Body",
+      "chip_subtype": "Deep Surface Chip",
+      "matched_cand_id": "PROP_1371",
+      "iou": 0.846,
+      "coverage": 0.889,
+      "center_dist_px": 1.8,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 317.31,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 0.5903
+      },
+      "optical_shape": {
+        "max_dL_dep": 19.0,
+        "max_dE_chroma": 3.16,
+        "solidity": 0.3333,
+        "aspect_ratio": 1.25,
+        "compactness": 9.7537,
+        "area_px": 1.0
+      },
+      "expert_scores": {
+        "crack": 0.0595,
+        "stain": 0.0666,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "B2_depth_gate": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S1_soft_gate": {
+            "raw": 0.4875,
+            "platt": 0.4813
+          },
+          "S2_relief_decouple": {
+            "raw": 0.45,
+            "platt": 0.4256
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.5,
+            "platt": 0.5
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "S1_SoftGate": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "S4_Adaptive": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        }
+      },
+      "failure_code": 5,
+      "failure_reason": "Classified into Review category POSSIBLE_CHIP"
+    },
+    {
+      "gt_id": "B1_02_back_chip_00",
+      "sku": "B1",
+      "view_name": "02_back",
+      "location": "Body",
+      "chip_subtype": "Shallow Surface Chip",
+      "matched_cand_id": "PROP_0700",
+      "iou": 0.741,
+      "coverage": 0.956,
+      "center_dist_px": 2.5,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 89.4,
+        "s_rough_current": 0.9998,
+        "s_specular": 0.0,
+        "s_tangent": 0.5903
+      },
+      "optical_shape": {
+        "max_dL_dep": 9.0,
+        "max_dE_chroma": 3.16,
+        "solidity": 1.0,
+        "aspect_ratio": 1.1842,
+        "compactness": 1.2824,
+        "area_px": 1710.0
+      },
+      "expert_scores": {
+        "crack": 0.0548,
+        "stain": 0.0666,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.4999,
+            "platt": 0.4999
+          },
+          "B2_depth_gate": {
+            "raw": 0.0,
+            "platt": 0.0474
+          },
+          "S1_soft_gate": {
+            "raw": 0.2912,
+            "platt": 0.2222
+          },
+          "S2_relief_decouple": {
+            "raw": 0.4499,
+            "platt": 0.4254
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.175,
+            "platt": 0.1246
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.4999,
+            "platt": 0.4999
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S1_SoftGate": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4_Adaptive": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        }
+      },
+      "failure_code": 4,
+      "failure_reason": "B2 depth gate extinguished roughness signal (dL_dep <= 15 and spec <= 0.05), chip score collapsed to 0.0526"
+    },
+    {
+      "gt_id": "B1_02_back_chip_01",
+      "sku": "B1",
+      "view_name": "02_back",
+      "location": "Base",
+      "chip_subtype": "Base Chip",
+      "matched_cand_id": "PROP_1705",
+      "iou": 0.814,
+      "coverage": 0.857,
+      "center_dist_px": 2.7,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 1841.74,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 0.5903
+      },
+      "optical_shape": {
+        "max_dL_dep": 96.0,
+        "max_dE_chroma": 8.94,
+        "solidity": 0.8517,
+        "aspect_ratio": 2.098,
+        "compactness": 2.3395,
+        "area_px": 255.5
+      },
+      "expert_scores": {
+        "crack": 0.5178,
+        "stain": 0.1143,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.3961,
+            "platt": 0.3489
+          },
+          "B2_depth_gate": {
+            "raw": 0.3771,
+            "platt": 0.3236
+          },
+          "S1_soft_gate": {
+            "raw": 0.3771,
+            "platt": 0.3236
+          },
+          "S2_relief_decouple": {
+            "raw": 0.3476,
+            "platt": 0.2861
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.3771,
+            "platt": 0.3236
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.2976,
+            "platt": 0.2289
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      },
+      "failure_code": 3,
+      "failure_reason": "Crack expert score overwhelmed Chip expert due to high contrast depression"
+    },
+    {
+      "gt_id": "B1_03_left_chip_00",
+      "sku": "B1",
+      "view_name": "03_left",
+      "location": "Base",
+      "chip_subtype": "Base Chip",
+      "matched_cand_id": "PROP_1246",
+      "iou": 0.862,
+      "coverage": 0.929,
+      "center_dist_px": 2.2,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 512.54,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 0.5903
+      },
+      "optical_shape": {
+        "max_dL_dep": 80.0,
+        "max_dE_chroma": 11.18,
+        "solidity": 0.5848,
+        "aspect_ratio": 2.5667,
+        "compactness": 8.0822,
+        "area_px": 177.5
+      },
+      "expert_scores": {
+        "crack": 0.6996,
+        "stain": 0.1582,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.3961,
+            "platt": 0.3489
+          },
+          "B2_depth_gate": {
+            "raw": 0.3771,
+            "platt": 0.3236
+          },
+          "S1_soft_gate": {
+            "raw": 0.3771,
+            "platt": 0.3236
+          },
+          "S2_relief_decouple": {
+            "raw": 0.3476,
+            "platt": 0.2861
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.3771,
+            "platt": 0.3236
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.2976,
+            "platt": 0.2289
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      },
+      "failure_code": 3,
+      "failure_reason": "Crack expert score overwhelmed Chip expert due to high contrast depression"
+    },
+    {
+      "gt_id": "B1_03_left_chip_01",
+      "sku": "B1",
+      "view_name": "03_left",
+      "location": "Rim",
+      "chip_subtype": "Rim Chip",
+      "matched_cand_id": "PROP_0001",
+      "iou": 0.755,
+      "coverage": 0.755,
+      "center_dist_px": 2.7,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 3005.19,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 0.7487
+      },
+      "optical_shape": {
+        "max_dL_dep": 108.0,
+        "max_dE_chroma": 7.28,
+        "solidity": 0.7949,
+        "aspect_ratio": 4.7308,
+        "compactness": 3.0528,
+        "area_px": 31.0
+      },
+      "expert_scores": {
+        "crack": 0.675,
+        "stain": 0.0938,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.4436,
+            "platt": 0.4162
+          },
+          "B2_depth_gate": {
+            "raw": 0.4246,
+            "platt": 0.3888
+          },
+          "S1_soft_gate": {
+            "raw": 0.4246,
+            "platt": 0.3888
+          },
+          "S2_relief_decouple": {
+            "raw": 0.3872,
+            "platt": 0.3369
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.4246,
+            "platt": 0.3888
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.3372,
+            "platt": 0.2735
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      },
+      "failure_code": 3,
+      "failure_reason": "Crack expert score overwhelmed Chip expert due to high contrast depression"
+    },
+    {
+      "gt_id": "B1_04_right_chip_00",
+      "sku": "B1",
+      "view_name": "04_right",
+      "location": "Body",
+      "chip_subtype": "Shallow Surface Chip",
+      "matched_cand_id": "PROP_0602",
+      "iou": 0.549,
+      "coverage": 0.595,
+      "center_dist_px": 9.2,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 297.24,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 0.5903
+      },
+      "optical_shape": {
+        "max_dL_dep": 10.0,
+        "max_dE_chroma": 4.12,
+        "solidity": 1.0,
+        "aspect_ratio": 1.2759,
+        "compactness": 1.2922,
+        "area_px": 1073.0
+      },
+      "expert_scores": {
+        "crack": 0.0552,
+        "stain": 0.071,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "B2_depth_gate": {
+            "raw": 0.0,
+            "platt": 0.0474
+          },
+          "S1_soft_gate": {
+            "raw": 0.3304,
+            "platt": 0.2655
+          },
+          "S2_relief_decouple": {
+            "raw": 0.45,
+            "platt": 0.4256
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.175,
+            "platt": 0.1246
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.5,
+            "platt": 0.5
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S1_SoftGate": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4_Adaptive": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        }
+      },
+      "failure_code": 4,
+      "failure_reason": "B2 depth gate extinguished roughness signal (dL_dep <= 15 and spec <= 0.05), chip score collapsed to 0.0526"
+    },
+    {
+      "gt_id": "B1_04_right_chip_01",
+      "sku": "B1",
+      "view_name": "04_right",
+      "location": "Base",
+      "chip_subtype": "Base Chip",
+      "matched_cand_id": "PROP_1662",
+      "iou": 0.72,
+      "coverage": 0.903,
+      "center_dist_px": 7.0,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 688.13,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 0.5903
+      },
+      "optical_shape": {
+        "max_dL_dep": 137.0,
+        "max_dE_chroma": 6.71,
+        "solidity": 0.771,
+        "aspect_ratio": 3.2014,
+        "compactness": 3.0247,
+        "area_px": 311.5
+      },
+      "expert_scores": {
+        "crack": 0.8751,
+        "stain": 0.0879,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.3961,
+            "platt": 0.3489
+          },
+          "B2_depth_gate": {
+            "raw": 0.3771,
+            "platt": 0.3236
+          },
+          "S1_soft_gate": {
+            "raw": 0.3771,
+            "platt": 0.3236
+          },
+          "S2_relief_decouple": {
+            "raw": 0.3476,
+            "platt": 0.2861
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.3771,
+            "platt": 0.3236
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.2976,
+            "platt": 0.2289
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      },
+      "failure_code": 3,
+      "failure_reason": "Crack expert score overwhelmed Chip expert due to high contrast depression"
+    },
+    {
+      "gt_id": "B10_01_front_chip_00",
+      "sku": "B10",
+      "view_name": "01_front",
+      "location": "Body",
+      "chip_subtype": "Shallow Surface Chip",
+      "matched_cand_id": "PROP_0334",
+      "iou": 0.848,
+      "coverage": 1.0,
+      "center_dist_px": 2.1,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 37.24,
+        "s_rough_current": 0.9626,
+        "s_specular": 0.0,
+        "s_tangent": 1.0
+      },
+      "optical_shape": {
+        "max_dL_dep": 14.0,
+        "max_dE_chroma": 2.24,
+        "solidity": 1.0,
+        "aspect_ratio": 1.2333,
+        "compactness": 1.2873,
+        "area_px": 1110.0
+      },
+      "expert_scores": {
+        "crack": 0.0569,
+        "stain": 0.0632,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.4813,
+            "platt": 0.472
+          },
+          "B2_depth_gate": {
+            "raw": 0.0,
+            "platt": 0.0474
+          },
+          "S1_soft_gate": {
+            "raw": 0.4239,
+            "platt": 0.3878
+          },
+          "S2_relief_decouple": {
+            "raw": 0.4332,
+            "platt": 0.4011
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.175,
+            "platt": 0.1246
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.4813,
+            "platt": 0.472
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S1_SoftGate": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4_Adaptive": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        }
+      },
+      "failure_code": 4,
+      "failure_reason": "B2 depth gate extinguished roughness signal (dL_dep <= 15 and spec <= 0.05), chip score collapsed to 0.0526"
+    },
+    {
+      "gt_id": "B10_01_front_chip_01",
+      "sku": "B10",
+      "view_name": "01_front",
+      "location": "Base",
+      "chip_subtype": "Base Chip",
+      "matched_cand_id": "PROP_2334",
+      "iou": 0.814,
+      "coverage": 0.833,
+      "center_dist_px": 2.5,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 1600.36,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 0.9252
+      },
+      "optical_shape": {
+        "max_dL_dep": 118.0,
+        "max_dE_chroma": 8.06,
+        "solidity": 0.6673,
+        "aspect_ratio": 3.36,
+        "compactness": 5.5192,
+        "area_px": 177.5
+      },
+      "expert_scores": {
+        "crack": 0.7697,
+        "stain": 0.1022,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.4965,
+            "platt": 0.4948
+          },
+          "B2_depth_gate": {
+            "raw": 0.4776,
+            "platt": 0.4664
+          },
+          "S1_soft_gate": {
+            "raw": 0.4776,
+            "platt": 0.4664
+          },
+          "S2_relief_decouple": {
+            "raw": 0.4313,
+            "platt": 0.3984
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.4776,
+            "platt": 0.4664
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.3813,
+            "platt": 0.3291
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      },
+      "failure_code": 3,
+      "failure_reason": "Crack expert score overwhelmed Chip expert due to high contrast depression"
+    },
+    {
+      "gt_id": "B10_02_back_chip_00",
+      "sku": "B10",
+      "view_name": "02_back",
+      "location": "Rim",
+      "chip_subtype": "Rim Chip",
+      "matched_cand_id": "PROP_0015",
+      "iou": 0.786,
+      "coverage": 0.786,
+      "center_dist_px": 2.2,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 3780.02,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 1.0
+      },
+      "optical_shape": {
+        "max_dL_dep": 102.0,
+        "max_dE_chroma": 16.49,
+        "solidity": 0.8889,
+        "aspect_ratio": 4.0,
+        "compactness": 3.1012,
+        "area_px": 16.0
+      },
+      "expert_scores": {
+        "crack": 0.1586,
+        "stain": 0.4557,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.519,
+            "platt": 0.5284
+          },
+          "B2_depth_gate": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S1_soft_gate": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S2_relief_decouple": {
+            "raw": 0.45,
+            "platt": 0.4256
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.4,
+            "platt": 0.3543
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_STAIN",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "S1_SoftGate": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "S4_Adaptive": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_STAIN",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        }
+      },
+      "failure_code": 5,
+      "failure_reason": "Classified into Review category POSSIBLE_CHIP"
+    },
+    {
+      "gt_id": "B10_02_back_chip_01",
+      "sku": "B10",
+      "view_name": "02_back",
+      "location": "Body",
+      "chip_subtype": "Deep Surface Chip",
+      "matched_cand_id": "PROP_0322",
+      "iou": 0.772,
+      "coverage": 0.895,
+      "center_dist_px": 3.6,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 28.76,
+        "s_rough_current": 0.8161,
+        "s_specular": 0.0,
+        "s_tangent": 0.5903
+      },
+      "optical_shape": {
+        "max_dL_dep": 18.0,
+        "max_dE_chroma": 2.24,
+        "solidity": 1.0,
+        "aspect_ratio": 1.0607,
+        "compactness": 1.8552,
+        "area_px": 1.0
+      },
+      "expert_scores": {
+        "crack": 0.0589,
+        "stain": 0.0632,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.4081,
+            "platt": 0.3655
+          },
+          "B2_depth_gate": {
+            "raw": 0.4081,
+            "platt": 0.3655
+          },
+          "S1_soft_gate": {
+            "raw": 0.394,
+            "platt": 0.3461
+          },
+          "S2_relief_decouple": {
+            "raw": 0.3672,
+            "platt": 0.3108
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.4081,
+            "platt": 0.3655
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.4081,
+            "platt": 0.3655
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S1_SoftGate": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4_Adaptive": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        }
+      },
+      "failure_code": 5,
+      "failure_reason": "Consensus downgraded due to lack of confident expert"
+    },
+    {
+      "gt_id": "B10_03_left_chip_00",
+      "sku": "B10",
+      "view_name": "03_left",
+      "location": "Body",
+      "chip_subtype": "Deep Surface Chip",
+      "matched_cand_id": "PROP_0839",
+      "iou": 0.846,
+      "coverage": 0.979,
+      "center_dist_px": 1.8,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 542.87,
+        "s_rough_current": 1.0,
+        "s_specular": 0.02,
+        "s_tangent": 1.0
+      },
+      "optical_shape": {
+        "max_dL_dep": 20.0,
+        "max_dE_chroma": 13.04,
+        "solidity": 0.4,
+        "aspect_ratio": 5.0,
+        "compactness": 9.3308,
+        "area_px": 1.0
+      },
+      "expert_scores": {
+        "crack": 0.0601,
+        "stain": 0.2166,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.51,
+            "platt": 0.515
+          },
+          "B2_depth_gate": {
+            "raw": 0.51,
+            "platt": 0.515
+          },
+          "S1_soft_gate": {
+            "raw": 0.501,
+            "platt": 0.5015
+          },
+          "S2_relief_decouple": {
+            "raw": 0.461,
+            "platt": 0.4418
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.51,
+            "platt": 0.515
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.51,
+            "platt": 0.515
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CHIP",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CHIP",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CHIP",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CHIP",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      },
+      "failure_code": 0,
+      "failure_reason": "Correctly classified as CHIP"
+    },
+    {
+      "gt_id": "B10_03_left_chip_01",
+      "sku": "B10",
+      "view_name": "03_left",
+      "location": "Rim",
+      "chip_subtype": "Rim Chip",
+      "matched_cand_id": "PROP_0013",
+      "iou": 0.761,
+      "coverage": 0.783,
+      "center_dist_px": 3.4,
+      "deficits": {
+        "A0_1D": 5.0,
+        "A1_2D_normal": 2.0,
+        "A2_euclidean": 2.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 1.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 3.2,
+          "A2_erode_2px": 4.39
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 3233.78,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 1.0
+      },
+      "optical_shape": {
+        "max_dL_dep": 83.0,
+        "max_dE_chroma": 14.56,
+        "solidity": 0.6218,
+        "aspect_ratio": 2.8875,
+        "compactness": 6.9299,
+        "area_px": 120.0
+      },
+      "expert_scores": {
+        "crack": 0.7637,
+        "stain": 0.2764,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.8523,
+            "platt": 0.8922
+          },
+          "B2_depth_gate": {
+            "raw": 0.7924,
+            "platt": 0.8525
+          },
+          "S1_soft_gate": {
+            "raw": 0.7924,
+            "platt": 0.8525
+          },
+          "S2_relief_decouple": {
+            "raw": 0.779,
+            "platt": 0.8421
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.7924,
+            "platt": 0.8525
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.729,
+            "platt": 0.798
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CHIP_WITH_FRACTURE",
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CHIP_WITH_FRACTURE",
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CHIP_WITH_FRACTURE",
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        "S4_Adaptive": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "COMPLEX_MULTI_DEFECT",
+          "rule": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+        }
+      },
+      "failure_code": 0,
+      "failure_reason": "Correctly recognized as Chip with Fracture"
+    },
+    {
+      "gt_id": "B10_04_right_chip_00",
+      "sku": "B10",
+      "view_name": "04_right",
+      "location": "Body",
+      "chip_subtype": "Deep Surface Chip",
+      "matched_cand_id": "PROP_1126",
+      "iou": 0.704,
+      "coverage": 1.0,
+      "center_dist_px": 1.5,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 2905.58,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 1.0
+      },
+      "optical_shape": {
+        "max_dL_dep": 24.0,
+        "max_dE_chroma": 33.24,
+        "solidity": 0.3095,
+        "aspect_ratio": 1.3704,
+        "compactness": 9.2584,
+        "area_px": 101.5
+      },
+      "expert_scores": {
+        "crack": 0.0628,
+        "stain": 0.8204,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "B2_depth_gate": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S1_soft_gate": {
+            "raw": 0.4976,
+            "platt": 0.4964
+          },
+          "S2_relief_decouple": {
+            "raw": 0.45,
+            "platt": 0.4256
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.5,
+            "platt": 0.5
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CONTAMINATED_CHIP",
+          "rule": "LEVEL_4_DUAL_CHIP_STAIN"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CONTAMINATED_CHIP",
+          "rule": "LEVEL_4_DUAL_CHIP_STAIN"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CONTAMINATED_CHIP",
+          "rule": "LEVEL_4_DUAL_CHIP_STAIN"
+        }
+      },
+      "failure_code": 5,
+      "failure_reason": "Classified into Review category CONTAMINATED_CHIP"
+    },
+    {
+      "gt_id": "B10_04_right_chip_01",
+      "sku": "B10",
+      "view_name": "04_right",
+      "location": "Body",
+      "chip_subtype": "Deep Surface Chip",
+      "matched_cand_id": "PROP_0789",
+      "iou": 0.829,
+      "coverage": 0.933,
+      "center_dist_px": 1.8,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 2459.2,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 0.5903
+      },
+      "optical_shape": {
+        "max_dL_dep": 21.0,
+        "max_dE_chroma": 41.11,
+        "solidity": 0.8248,
+        "aspect_ratio": 1.8571,
+        "compactness": 1.8628,
+        "area_px": 136.5
+      },
+      "expert_scores": {
+        "crack": 0.0607,
+        "stain": 0.8121,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "B2_depth_gate": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S1_soft_gate": {
+            "raw": 0.4935,
+            "platt": 0.4903
+          },
+          "S2_relief_decouple": {
+            "raw": 0.45,
+            "platt": 0.4256
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.5,
+            "platt": 0.5
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CONTAMINATED_CHIP",
+          "rule": "LEVEL_4_DUAL_CHIP_STAIN"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      },
+      "failure_code": 2,
+      "failure_reason": "Discoloration dominated morphology, misclassified as STAIN"
+    },
+    {
+      "gt_id": "B14_01_front_chip_00",
+      "sku": "B14",
+      "view_name": "01_front",
+      "location": "Body",
+      "chip_subtype": "Shallow Surface Chip",
+      "matched_cand_id": "PROP_1527",
+      "iou": 0.303,
+      "coverage": 1.0,
+      "center_dist_px": 7.1,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 610.86,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 0.5903
+      },
+      "optical_shape": {
+        "max_dL_dep": 12.0,
+        "max_dE_chroma": 75.17,
+        "solidity": 0.886,
+        "aspect_ratio": 1.913,
+        "compactness": 1.7345,
+        "area_px": 322.5
+      },
+      "expert_scores": {
+        "crack": 0.056,
+        "stain": 0.8126,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "B2_depth_gate": {
+            "raw": 0.0,
+            "platt": 0.0474
+          },
+          "S1_soft_gate": {
+            "raw": 0.3957,
+            "platt": 0.3485
+          },
+          "S2_relief_decouple": {
+            "raw": 0.45,
+            "platt": 0.4256
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.175,
+            "platt": 0.1246
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.5,
+            "platt": 0.5
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CONTAMINATED_CHIP",
+          "rule": "LEVEL_4_DUAL_CHIP_STAIN"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      },
+      "failure_code": 2,
+      "failure_reason": "Discoloration dominated morphology, misclassified as STAIN"
+    },
+    {
+      "gt_id": "B14_01_front_chip_01",
+      "sku": "B14",
+      "view_name": "01_front",
+      "location": "Body",
+      "chip_subtype": "Shallow Surface Chip",
+      "matched_cand_id": "PROP_2503",
+      "iou": 0.509,
+      "coverage": 1.0,
+      "center_dist_px": 5.1,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 2453.32,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 1.0
+      },
+      "optical_shape": {
+        "max_dL_dep": 7.0,
+        "max_dE_chroma": 21.47,
+        "solidity": 0.5616,
+        "aspect_ratio": 2.1429,
+        "compactness": 3.6652,
+        "area_px": 20.5
+      },
+      "expert_scores": {
+        "crack": 0.0541,
+        "stain": 0.6176,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "B2_depth_gate": {
+            "raw": 0.0,
+            "platt": 0.0474
+          },
+          "S1_soft_gate": {
+            "raw": 0.2087,
+            "platt": 0.1483
+          },
+          "S2_relief_decouple": {
+            "raw": 0.45,
+            "platt": 0.4256
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.175,
+            "platt": 0.1246
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.5,
+            "platt": 0.5
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CONTAMINATED_CHIP",
+          "rule": "LEVEL_4_DUAL_CHIP_STAIN"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CONTAMINATED_CHIP",
+          "rule": "LEVEL_4_DUAL_CHIP_STAIN"
+        }
+      },
+      "failure_code": 2,
+      "failure_reason": "Discoloration dominated morphology, misclassified as STAIN"
+    },
+    {
+      "gt_id": "B14_02_back_chip_00",
+      "sku": "B14",
+      "view_name": "02_back",
+      "location": "Body",
+      "chip_subtype": "Deep Surface Chip",
+      "matched_cand_id": "PROP_2628",
+      "iou": 0.753,
+      "coverage": 1.0,
+      "center_dist_px": 0.5,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 3815.45,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 0.0
+      },
+      "optical_shape": {
+        "max_dL_dep": 23.0,
+        "max_dE_chroma": 52.63,
+        "solidity": 0.7296,
+        "aspect_ratio": 1.2917,
+        "compactness": 3.1229,
+        "area_px": 406.0
+      },
+      "expert_scores": {
+        "crack": 0.0621,
+        "stain": 0.8766,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "B2_depth_gate": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S1_soft_gate": {
+            "raw": 0.4967,
+            "platt": 0.495
+          },
+          "S2_relief_decouple": {
+            "raw": 0.45,
+            "platt": 0.4256
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.5,
+            "platt": 0.5
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CONTAMINATED_CHIP",
+          "rule": "LEVEL_4_DUAL_CHIP_STAIN"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      },
+      "failure_code": 2,
+      "failure_reason": "Discoloration dominated morphology, misclassified as STAIN"
+    },
+    {
+      "gt_id": "B14_02_back_chip_01",
+      "sku": "B14",
+      "view_name": "02_back",
+      "location": "Rim",
+      "chip_subtype": "Rim Chip",
+      "matched_cand_id": "PROP_0021",
+      "iou": 0.525,
+      "coverage": 0.772,
+      "center_dist_px": 9.4,
+      "deficits": {
+        "A0_1D": 2.0,
+        "A1_2D_normal": 1.0,
+        "A2_euclidean": 1.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 2.2,
+          "A2_erode_2px": 3.6
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 823.0,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 0.1583
+      },
+      "optical_shape": {
+        "max_dL_dep": 75.0,
+        "max_dE_chroma": 4.12,
+        "solidity": 0.8808,
+        "aspect_ratio": 1.8182,
+        "compactness": 1.8401,
+        "area_px": 133.0
+      },
+      "expert_scores": {
+        "crack": 0.4756,
+        "stain": 0.0708,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.355,
+            "platt": 0.2953
+          },
+          "B2_depth_gate": {
+            "raw": 0.3551,
+            "platt": 0.2953
+          },
+          "S1_soft_gate": {
+            "raw": 0.3551,
+            "platt": 0.2953
+          },
+          "S2_relief_decouple": {
+            "raw": 0.3606,
+            "platt": 0.3023
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.3551,
+            "platt": 0.2953
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.3106,
+            "platt": 0.243
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CRACK",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CRACK",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "S1_SoftGate": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CRACK",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "S4_Adaptive": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CRACK",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        }
+      },
+      "failure_code": 5,
+      "failure_reason": "Classified into Review category POSSIBLE_CRACK"
+    },
+    {
+      "gt_id": "B14_03_left_chip_00",
+      "sku": "B14",
+      "view_name": "03_left",
+      "location": "Body",
+      "chip_subtype": "Shallow Surface Chip",
+      "matched_cand_id": "PROP_0831",
+      "iou": 0.765,
+      "coverage": 0.929,
+      "center_dist_px": 2.0,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 145.42,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 1.0
+      },
+      "optical_shape": {
+        "max_dL_dep": 1.0,
+        "max_dE_chroma": 3.61,
+        "solidity": 1.0,
+        "aspect_ratio": 1.1143,
+        "compactness": 1.277,
+        "area_px": 1365.0
+      },
+      "expert_scores": {
+        "crack": 0.0524,
+        "stain": 0.0685,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "B2_depth_gate": {
+            "raw": 0.0,
+            "platt": 0.0474
+          },
+          "S1_soft_gate": {
+            "raw": 0.0442,
+            "platt": 0.061
+          },
+          "S2_relief_decouple": {
+            "raw": 0.09,
+            "platt": 0.0787
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.175,
+            "platt": 0.1246
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.05,
+            "platt": 0.063
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S1_SoftGate": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4_Adaptive": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        }
+      },
+      "failure_code": 4,
+      "failure_reason": "B2 depth gate extinguished roughness signal (dL_dep <= 15 and spec <= 0.05), chip score collapsed to 0.0526"
+    },
+    {
+      "gt_id": "B14_03_left_chip_01",
+      "sku": "B14",
+      "view_name": "03_left",
+      "location": "Body",
+      "chip_subtype": "Shallow Surface Chip",
+      "matched_cand_id": "PROP_0714",
+      "iou": 0.682,
+      "coverage": 1.0,
+      "center_dist_px": 3.8,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 59.73,
+        "s_rough_current": 0.9988,
+        "s_specular": 0.0,
+        "s_tangent": 0.5903
+      },
+      "optical_shape": {
+        "max_dL_dep": 1.0,
+        "max_dE_chroma": 3.61,
+        "solidity": 1.0,
+        "aspect_ratio": 1.1163,
+        "compactness": 1.2771,
+        "area_px": 2064.0
+      },
+      "expert_scores": {
+        "crack": 0.0524,
+        "stain": 0.0685,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.4994,
+            "platt": 0.4991
+          },
+          "B2_depth_gate": {
+            "raw": 0.0,
+            "platt": 0.0474
+          },
+          "S1_soft_gate": {
+            "raw": 0.0441,
+            "platt": 0.0609
+          },
+          "S2_relief_decouple": {
+            "raw": 0.0899,
+            "platt": 0.0787
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.175,
+            "platt": 0.1246
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.0499,
+            "platt": 0.063
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S1_SoftGate": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4_Adaptive": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        }
+      },
+      "failure_code": 4,
+      "failure_reason": "B2 depth gate extinguished roughness signal (dL_dep <= 15 and spec <= 0.05), chip score collapsed to 0.0526"
+    },
+    {
+      "gt_id": "B14_04_right_chip_00",
+      "sku": "B14",
+      "view_name": "04_right",
+      "location": "Body",
+      "chip_subtype": "Shallow Surface Chip",
+      "matched_cand_id": "PROP_0691",
+      "iou": 0.788,
+      "coverage": 0.952,
+      "center_dist_px": 2.7,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 50.85,
+        "s_rough_current": 0.9987,
+        "s_specular": 0.0,
+        "s_tangent": 0.5903
+      },
+      "optical_shape": {
+        "max_dL_dep": 4.0,
+        "max_dE_chroma": 5.1,
+        "solidity": 1.0,
+        "aspect_ratio": 1.2727,
+        "compactness": 1.2918,
+        "area_px": 1386.0
+      },
+      "expert_scores": {
+        "crack": 0.0532,
+        "stain": 0.0765,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.4994,
+            "platt": 0.499
+          },
+          "B2_depth_gate": {
+            "raw": 0.0,
+            "platt": 0.0474
+          },
+          "S1_soft_gate": {
+            "raw": 0.1042,
+            "platt": 0.0851
+          },
+          "S2_relief_decouple": {
+            "raw": 0.0899,
+            "platt": 0.0787
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.175,
+            "platt": 0.1246
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.0499,
+            "platt": 0.063
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S1_SoftGate": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4_Adaptive": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        }
+      },
+      "failure_code": 4,
+      "failure_reason": "B2 depth gate extinguished roughness signal (dL_dep <= 15 and spec <= 0.05), chip score collapsed to 0.0526"
+    },
+    {
+      "gt_id": "B14_04_right_chip_01",
+      "sku": "B14",
+      "view_name": "04_right",
+      "location": "Rim",
+      "chip_subtype": "Rim Chip",
+      "matched_cand_id": "PROP_0018",
+      "iou": 0.661,
+      "coverage": 0.819,
+      "center_dist_px": 6.3,
+      "deficits": {
+        "A0_1D": 2.0,
+        "A1_2D_normal": 1.0,
+        "A2_euclidean": 1.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 2.2,
+          "A2_erode_2px": 3.6
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 1034.36,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 0.9252
+      },
+      "optical_shape": {
+        "max_dL_dep": 92.0,
+        "max_dE_chroma": 5.1,
+        "solidity": 0.8412,
+        "aspect_ratio": 2.0455,
+        "compactness": 2.2166,
+        "area_px": 286.0
+      },
+      "expert_scores": {
+        "crack": 0.5315,
+        "stain": 0.0761,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.5851,
+            "platt": 0.625
+          },
+          "B2_depth_gate": {
+            "raw": 0.5851,
+            "platt": 0.625
+          },
+          "S1_soft_gate": {
+            "raw": 0.5851,
+            "platt": 0.625
+          },
+          "S2_relief_decouple": {
+            "raw": 0.5523,
+            "platt": 0.5778
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.5851,
+            "platt": 0.625
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.5023,
+            "platt": 0.5035
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "COMPLEX_MULTI_DEFECT",
+          "rule": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CHIP_WITH_FRACTURE",
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CHIP_WITH_FRACTURE",
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CHIP_WITH_FRACTURE",
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        }
+      },
+      "failure_code": 0,
+      "failure_reason": "Correctly recognized as Chip with Fracture"
+    },
+    {
+      "gt_id": "B5_01_front_chip_00",
+      "sku": "B5",
+      "view_name": "01_front",
+      "location": "Rim",
+      "chip_subtype": "Rim Chip",
+      "matched_cand_id": "PROP_0001",
+      "iou": 0.757,
+      "coverage": 0.757,
+      "center_dist_px": 2.9,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 1882.04,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 0.6457
+      },
+      "optical_shape": {
+        "max_dL_dep": 73.0,
+        "max_dE_chroma": 8.54,
+        "solidity": 0.8211,
+        "aspect_ratio": 1.7778,
+        "compactness": 2.4459,
+        "area_px": 140.0
+      },
+      "expert_scores": {
+        "crack": 0.6564,
+        "stain": 0.109,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.4127,
+            "platt": 0.3719
+          },
+          "B2_depth_gate": {
+            "raw": 0.3937,
+            "platt": 0.3458
+          },
+          "S1_soft_gate": {
+            "raw": 0.3937,
+            "platt": 0.3458
+          },
+          "S2_relief_decouple": {
+            "raw": 0.3614,
+            "platt": 0.3033
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.3937,
+            "platt": 0.3458
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.3114,
+            "platt": 0.2439
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      },
+      "failure_code": 3,
+      "failure_reason": "Crack expert score overwhelmed Chip expert due to high contrast depression"
+    },
+    {
+      "gt_id": "B5_01_front_chip_01",
+      "sku": "B5",
+      "view_name": "01_front",
+      "location": "Body",
+      "chip_subtype": "Deep Surface Chip",
+      "matched_cand_id": "PROP_1551",
+      "iou": 0.186,
+      "coverage": 1.0,
+      "center_dist_px": 30.0,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 625.29,
+        "s_rough_current": 1.0,
+        "s_specular": 0.02,
+        "s_tangent": 1.0
+      },
+      "optical_shape": {
+        "max_dL_dep": 19.0,
+        "max_dE_chroma": 62.07,
+        "solidity": 0.9197,
+        "aspect_ratio": 1.4615,
+        "compactness": 1.4606,
+        "area_px": 412.5
+      },
+      "expert_scores": {
+        "crack": 0.0595,
+        "stain": 0.7882,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.51,
+            "platt": 0.515
+          },
+          "B2_depth_gate": {
+            "raw": 0.51,
+            "platt": 0.515
+          },
+          "S1_soft_gate": {
+            "raw": 0.4975,
+            "platt": 0.4963
+          },
+          "S2_relief_decouple": {
+            "raw": 0.461,
+            "platt": 0.4418
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.51,
+            "platt": 0.515
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.51,
+            "platt": 0.515
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CONTAMINATED_CHIP",
+          "rule": "LEVEL_4_DUAL_CHIP_STAIN"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      },
+      "failure_code": 2,
+      "failure_reason": "Discoloration dominated morphology, misclassified as STAIN"
+    },
+    {
+      "gt_id": "B5_02_back_chip_00",
+      "sku": "B5",
+      "view_name": "02_back",
+      "location": "Body",
+      "chip_subtype": "Deep Surface Chip",
+      "matched_cand_id": "PROP_0304",
+      "iou": 0.053,
+      "coverage": 1.0,
+      "center_dist_px": 15.4,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 571.07,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 1.0
+      },
+      "optical_shape": {
+        "max_dL_dep": 32.0,
+        "max_dE_chroma": 42.49,
+        "solidity": 0.9221,
+        "aspect_ratio": 1.0443,
+        "compactness": 1.411,
+        "area_px": 633.5
+      },
+      "expert_scores": {
+        "crack": 0.0701,
+        "stain": 0.7735,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "B2_depth_gate": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S1_soft_gate": {
+            "raw": 0.4998,
+            "platt": 0.4997
+          },
+          "S2_relief_decouple": {
+            "raw": 0.45,
+            "platt": 0.4256
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.5,
+            "platt": 0.5
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CONTAMINATED_CHIP",
+          "rule": "LEVEL_4_DUAL_CHIP_STAIN"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      },
+      "failure_code": 2,
+      "failure_reason": "Discoloration dominated morphology, misclassified as STAIN"
+    },
+    {
+      "gt_id": "B5_02_back_chip_01",
+      "sku": "B5",
+      "view_name": "02_back",
+      "location": "Body",
+      "chip_subtype": "Shallow Surface Chip",
+      "matched_cand_id": "PROP_1011",
+      "iou": 0.316,
+      "coverage": 0.316,
+      "center_dist_px": 10.0,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 60.08,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 1.0
+      },
+      "optical_shape": {
+        "max_dL_dep": 15.0,
+        "max_dE_chroma": 41.63,
+        "solidity": 0.9508,
+        "aspect_ratio": 4.3333,
+        "compactness": 2.5098,
+        "area_px": 116.0
+      },
+      "expert_scores": {
+        "crack": 0.0573,
+        "stain": 0.8428,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "B2_depth_gate": {
+            "raw": 0.0,
+            "platt": 0.0474
+          },
+          "S1_soft_gate": {
+            "raw": 0.4558,
+            "platt": 0.4341
+          },
+          "S2_relief_decouple": {
+            "raw": 0.45,
+            "platt": 0.4256
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.175,
+            "platt": 0.1246
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.5,
+            "platt": 0.5
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CONTAMINATED_CHIP",
+          "rule": "LEVEL_4_DUAL_CHIP_STAIN"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "STAIN",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CONTAMINATED_CHIP",
+          "rule": "LEVEL_4_DUAL_CHIP_STAIN"
+        }
+      },
+      "failure_code": 2,
+      "failure_reason": "Discoloration dominated morphology, misclassified as STAIN"
+    },
+    {
+      "gt_id": "B5_03_left_chip_00",
+      "sku": "B5",
+      "view_name": "03_left",
+      "location": "Base",
+      "chip_subtype": "Base Chip",
+      "matched_cand_id": "PROP_1334",
+      "iou": 0.919,
+      "coverage": 0.972,
+      "center_dist_px": 1.1,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 2204.31,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 1.0
+      },
+      "optical_shape": {
+        "max_dL_dep": 158.0,
+        "max_dE_chroma": 3.61,
+        "solidity": 0.6619,
+        "aspect_ratio": 3.5789,
+        "compactness": 3.9409,
+        "area_px": 163.5
+      },
+      "expert_scores": {
+        "crack": 0.8581,
+        "stain": 0.0682,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.519,
+            "platt": 0.5284
+          },
+          "B2_depth_gate": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S1_soft_gate": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S2_relief_decouple": {
+            "raw": 0.45,
+            "platt": 0.4256
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.4,
+            "platt": 0.3543
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CHIP_WITH_FRACTURE",
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CHIP_WITH_FRACTURE",
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      },
+      "failure_code": 0,
+      "failure_reason": "Correctly recognized as Chip with Fracture"
+    },
+    {
+      "gt_id": "B5_03_left_chip_01",
+      "sku": "B5",
+      "view_name": "03_left",
+      "location": "Rim",
+      "chip_subtype": "Rim Chip",
+      "matched_cand_id": "PROP_0001",
+      "iou": 0.743,
+      "coverage": 0.758,
+      "center_dist_px": 3.2,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 1603.79,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 0.9273
+      },
+      "optical_shape": {
+        "max_dL_dep": 65.0,
+        "max_dE_chroma": 8.54,
+        "solidity": 0.5751,
+        "aspect_ratio": 2.3279,
+        "compactness": 5.1119,
+        "area_px": 78.5
+      },
+      "expert_scores": {
+        "crack": 0.5553,
+        "stain": 0.1091,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.4971,
+            "platt": 0.4957
+          },
+          "B2_depth_gate": {
+            "raw": 0.4782,
+            "platt": 0.4673
+          },
+          "S1_soft_gate": {
+            "raw": 0.4782,
+            "platt": 0.4673
+          },
+          "S2_relief_decouple": {
+            "raw": 0.4318,
+            "platt": 0.3991
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.4782,
+            "platt": 0.4673
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.3818,
+            "platt": 0.3298
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "Best_Combined_B2": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S1_SoftGate": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        "S4_Adaptive": {
+          "verdict": "CONFIRMED_DEFECT",
+          "category": "CRACK",
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      },
+      "failure_code": 3,
+      "failure_reason": "Crack expert score overwhelmed Chip expert due to high contrast depression"
+    },
+    {
+      "gt_id": "B5_04_right_chip_00",
+      "sku": "B5",
+      "view_name": "04_right",
+      "location": "Body",
+      "chip_subtype": "Shallow Surface Chip",
+      "matched_cand_id": "PROP_0631",
+      "iou": 0.831,
+      "coverage": 1.0,
+      "center_dist_px": 2.2,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 557.17,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 1.0
+      },
+      "optical_shape": {
+        "max_dL_dep": 9.0,
+        "max_dE_chroma": 3.61,
+        "solidity": 1.0,
+        "aspect_ratio": 1.4333,
+        "compactness": 1.3149,
+        "area_px": 1290.0
+      },
+      "expert_scores": {
+        "crack": 0.0548,
+        "stain": 0.0685,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "B2_depth_gate": {
+            "raw": 0.0,
+            "platt": 0.0474
+          },
+          "S1_soft_gate": {
+            "raw": 0.2913,
+            "platt": 0.2223
+          },
+          "S2_relief_decouple": {
+            "raw": 0.45,
+            "platt": 0.4256
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.175,
+            "platt": 0.1246
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.5,
+            "platt": 0.5
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S1_SoftGate": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4_Adaptive": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        }
+      },
+      "failure_code": 4,
+      "failure_reason": "B2 depth gate extinguished roughness signal (dL_dep <= 15 and spec <= 0.05), chip score collapsed to 0.0526"
+    },
+    {
+      "gt_id": "B5_04_right_chip_01",
+      "sku": "B5",
+      "view_name": "04_right",
+      "location": "Base",
+      "chip_subtype": "Base Chip",
+      "matched_cand_id": "PROP_1023",
+      "iou": 0.724,
+      "coverage": 0.863,
+      "center_dist_px": 4.2,
+      "deficits": {
+        "A0_1D": 1.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 2466.74,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 0.661
+      },
+      "optical_shape": {
+        "max_dL_dep": 98.0,
+        "max_dE_chroma": 4.47,
+        "solidity": 0.8844,
+        "aspect_ratio": 3.0,
+        "compactness": 2.0418,
+        "area_px": 99.5
+      },
+      "expert_scores": {
+        "crack": 0.4659,
+        "stain": 0.0725,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.446,
+            "platt": 0.4197
+          },
+          "B2_depth_gate": {
+            "raw": 0.3983,
+            "platt": 0.352
+          },
+          "S1_soft_gate": {
+            "raw": 0.3983,
+            "platt": 0.352
+          },
+          "S2_relief_decouple": {
+            "raw": 0.3653,
+            "platt": 0.3082
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.3983,
+            "platt": 0.352
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.3153,
+            "platt": 0.2482
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CRACK",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CRACK",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "S1_SoftGate": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CRACK",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "S4_Adaptive": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CRACK",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        }
+      },
+      "failure_code": 5,
+      "failure_reason": "Classified into Review category POSSIBLE_CRACK"
+    }
+  ],
+  "seven_fn_normal_chips": [
+    {
+      "gt_id": "B1_02_back_chip_00",
+      "sku": "B1",
+      "view_name": "02_back",
+      "location": "Body",
+      "chip_subtype": "Shallow Surface Chip",
+      "matched_cand_id": "PROP_0700",
+      "iou": 0.741,
+      "coverage": 0.956,
+      "center_dist_px": 2.5,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 89.4,
+        "s_rough_current": 0.9998,
+        "s_specular": 0.0,
+        "s_tangent": 0.5903
+      },
+      "optical_shape": {
+        "max_dL_dep": 9.0,
+        "max_dE_chroma": 3.16,
+        "solidity": 1.0,
+        "aspect_ratio": 1.1842,
+        "compactness": 1.2824,
+        "area_px": 1710.0
+      },
+      "expert_scores": {
+        "crack": 0.0548,
+        "stain": 0.0666,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.4999,
+            "platt": 0.4999
+          },
+          "B2_depth_gate": {
+            "raw": 0.0,
+            "platt": 0.0474
+          },
+          "S1_soft_gate": {
+            "raw": 0.2912,
+            "platt": 0.2222
+          },
+          "S2_relief_decouple": {
+            "raw": 0.4499,
+            "platt": 0.4254
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.175,
+            "platt": 0.1246
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.4999,
+            "platt": 0.4999
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S1_SoftGate": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4_Adaptive": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        }
+      },
+      "failure_code": 4,
+      "failure_reason": "B2 depth gate extinguished roughness signal (dL_dep <= 15 and spec <= 0.05), chip score collapsed to 0.0526"
+    },
+    {
+      "gt_id": "B1_04_right_chip_00",
+      "sku": "B1",
+      "view_name": "04_right",
+      "location": "Body",
+      "chip_subtype": "Shallow Surface Chip",
+      "matched_cand_id": "PROP_0602",
+      "iou": 0.549,
+      "coverage": 0.595,
+      "center_dist_px": 9.2,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 297.24,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 0.5903
+      },
+      "optical_shape": {
+        "max_dL_dep": 10.0,
+        "max_dE_chroma": 4.12,
+        "solidity": 1.0,
+        "aspect_ratio": 1.2759,
+        "compactness": 1.2922,
+        "area_px": 1073.0
+      },
+      "expert_scores": {
+        "crack": 0.0552,
+        "stain": 0.071,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "B2_depth_gate": {
+            "raw": 0.0,
+            "platt": 0.0474
+          },
+          "S1_soft_gate": {
+            "raw": 0.3304,
+            "platt": 0.2655
+          },
+          "S2_relief_decouple": {
+            "raw": 0.45,
+            "platt": 0.4256
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.175,
+            "platt": 0.1246
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.5,
+            "platt": 0.5
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S1_SoftGate": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4_Adaptive": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        }
+      },
+      "failure_code": 4,
+      "failure_reason": "B2 depth gate extinguished roughness signal (dL_dep <= 15 and spec <= 0.05), chip score collapsed to 0.0526"
+    },
+    {
+      "gt_id": "B10_01_front_chip_00",
+      "sku": "B10",
+      "view_name": "01_front",
+      "location": "Body",
+      "chip_subtype": "Shallow Surface Chip",
+      "matched_cand_id": "PROP_0334",
+      "iou": 0.848,
+      "coverage": 1.0,
+      "center_dist_px": 2.1,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 37.24,
+        "s_rough_current": 0.9626,
+        "s_specular": 0.0,
+        "s_tangent": 1.0
+      },
+      "optical_shape": {
+        "max_dL_dep": 14.0,
+        "max_dE_chroma": 2.24,
+        "solidity": 1.0,
+        "aspect_ratio": 1.2333,
+        "compactness": 1.2873,
+        "area_px": 1110.0
+      },
+      "expert_scores": {
+        "crack": 0.0569,
+        "stain": 0.0632,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.4813,
+            "platt": 0.472
+          },
+          "B2_depth_gate": {
+            "raw": 0.0,
+            "platt": 0.0474
+          },
+          "S1_soft_gate": {
+            "raw": 0.4239,
+            "platt": 0.3878
+          },
+          "S2_relief_decouple": {
+            "raw": 0.4332,
+            "platt": 0.4011
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.175,
+            "platt": 0.1246
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.4813,
+            "platt": 0.472
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S1_SoftGate": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4_Adaptive": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        }
+      },
+      "failure_code": 4,
+      "failure_reason": "B2 depth gate extinguished roughness signal (dL_dep <= 15 and spec <= 0.05), chip score collapsed to 0.0526"
+    },
+    {
+      "gt_id": "B10_02_back_chip_01",
+      "sku": "B10",
+      "view_name": "02_back",
+      "location": "Body",
+      "chip_subtype": "Deep Surface Chip",
+      "matched_cand_id": "PROP_0322",
+      "iou": 0.772,
+      "coverage": 0.895,
+      "center_dist_px": 3.6,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 28.76,
+        "s_rough_current": 0.8161,
+        "s_specular": 0.0,
+        "s_tangent": 0.5903
+      },
+      "optical_shape": {
+        "max_dL_dep": 18.0,
+        "max_dE_chroma": 2.24,
+        "solidity": 1.0,
+        "aspect_ratio": 1.0607,
+        "compactness": 1.8552,
+        "area_px": 1.0
+      },
+      "expert_scores": {
+        "crack": 0.0589,
+        "stain": 0.0632,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.4081,
+            "platt": 0.3655
+          },
+          "B2_depth_gate": {
+            "raw": 0.4081,
+            "platt": 0.3655
+          },
+          "S1_soft_gate": {
+            "raw": 0.394,
+            "platt": 0.3461
+          },
+          "S2_relief_decouple": {
+            "raw": 0.3672,
+            "platt": 0.3108
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.4081,
+            "platt": 0.3655
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.4081,
+            "platt": 0.3655
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S1_SoftGate": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4_Adaptive": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        }
+      },
+      "failure_code": 5,
+      "failure_reason": "Consensus downgraded due to lack of confident expert"
+    },
+    {
+      "gt_id": "B14_03_left_chip_00",
+      "sku": "B14",
+      "view_name": "03_left",
+      "location": "Body",
+      "chip_subtype": "Shallow Surface Chip",
+      "matched_cand_id": "PROP_0831",
+      "iou": 0.765,
+      "coverage": 0.929,
+      "center_dist_px": 2.0,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 145.42,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 1.0
+      },
+      "optical_shape": {
+        "max_dL_dep": 1.0,
+        "max_dE_chroma": 3.61,
+        "solidity": 1.0,
+        "aspect_ratio": 1.1143,
+        "compactness": 1.277,
+        "area_px": 1365.0
+      },
+      "expert_scores": {
+        "crack": 0.0524,
+        "stain": 0.0685,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "B2_depth_gate": {
+            "raw": 0.0,
+            "platt": 0.0474
+          },
+          "S1_soft_gate": {
+            "raw": 0.0442,
+            "platt": 0.061
+          },
+          "S2_relief_decouple": {
+            "raw": 0.09,
+            "platt": 0.0787
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.175,
+            "platt": 0.1246
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.05,
+            "platt": 0.063
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S1_SoftGate": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4_Adaptive": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        }
+      },
+      "failure_code": 4,
+      "failure_reason": "B2 depth gate extinguished roughness signal (dL_dep <= 15 and spec <= 0.05), chip score collapsed to 0.0526"
+    },
+    {
+      "gt_id": "B14_03_left_chip_01",
+      "sku": "B14",
+      "view_name": "03_left",
+      "location": "Body",
+      "chip_subtype": "Shallow Surface Chip",
+      "matched_cand_id": "PROP_0714",
+      "iou": 0.682,
+      "coverage": 1.0,
+      "center_dist_px": 3.8,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 59.73,
+        "s_rough_current": 0.9988,
+        "s_specular": 0.0,
+        "s_tangent": 0.5903
+      },
+      "optical_shape": {
+        "max_dL_dep": 1.0,
+        "max_dE_chroma": 3.61,
+        "solidity": 1.0,
+        "aspect_ratio": 1.1163,
+        "compactness": 1.2771,
+        "area_px": 2064.0
+      },
+      "expert_scores": {
+        "crack": 0.0524,
+        "stain": 0.0685,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.4994,
+            "platt": 0.4991
+          },
+          "B2_depth_gate": {
+            "raw": 0.0,
+            "platt": 0.0474
+          },
+          "S1_soft_gate": {
+            "raw": 0.0441,
+            "platt": 0.0609
+          },
+          "S2_relief_decouple": {
+            "raw": 0.0899,
+            "platt": 0.0787
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.175,
+            "platt": 0.1246
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.0499,
+            "platt": 0.063
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S1_SoftGate": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4_Adaptive": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        }
+      },
+      "failure_code": 4,
+      "failure_reason": "B2 depth gate extinguished roughness signal (dL_dep <= 15 and spec <= 0.05), chip score collapsed to 0.0526"
+    },
+    {
+      "gt_id": "B14_04_right_chip_00",
+      "sku": "B14",
+      "view_name": "04_right",
+      "location": "Body",
+      "chip_subtype": "Shallow Surface Chip",
+      "matched_cand_id": "PROP_0691",
+      "iou": 0.788,
+      "coverage": 0.952,
+      "center_dist_px": 2.7,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 50.85,
+        "s_rough_current": 0.9987,
+        "s_specular": 0.0,
+        "s_tangent": 0.5903
+      },
+      "optical_shape": {
+        "max_dL_dep": 4.0,
+        "max_dE_chroma": 5.1,
+        "solidity": 1.0,
+        "aspect_ratio": 1.2727,
+        "compactness": 1.2918,
+        "area_px": 1386.0
+      },
+      "expert_scores": {
+        "crack": 0.0532,
+        "stain": 0.0765,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.4994,
+            "platt": 0.499
+          },
+          "B2_depth_gate": {
+            "raw": 0.0,
+            "platt": 0.0474
+          },
+          "S1_soft_gate": {
+            "raw": 0.1042,
+            "platt": 0.0851
+          },
+          "S2_relief_decouple": {
+            "raw": 0.0899,
+            "platt": 0.0787
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.175,
+            "platt": 0.1246
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.0499,
+            "platt": 0.063
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S1_SoftGate": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4_Adaptive": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        }
+      },
+      "failure_code": 4,
+      "failure_reason": "B2 depth gate extinguished roughness signal (dL_dep <= 15 and spec <= 0.05), chip score collapsed to 0.0526"
+    },
+    {
+      "gt_id": "B5_04_right_chip_00",
+      "sku": "B5",
+      "view_name": "04_right",
+      "location": "Body",
+      "chip_subtype": "Shallow Surface Chip",
+      "matched_cand_id": "PROP_0631",
+      "iou": 0.831,
+      "coverage": 1.0,
+      "center_dist_px": 2.2,
+      "deficits": {
+        "A0_1D": 0.0,
+        "A1_2D_normal": 0.0,
+        "A2_euclidean": 0.0,
+        "A2_sensitivity": {
+          "A2_dilate_1px": 0.0,
+          "A2_dilate_2px": 0.0,
+          "A2_erode_1px": 0.0,
+          "A2_erode_2px": 0.0
+        }
+      },
+      "roughness_metrics": {
+        "raw_laplacian_var": 557.17,
+        "s_rough_current": 1.0,
+        "s_specular": 0.0,
+        "s_tangent": 1.0
+      },
+      "optical_shape": {
+        "max_dL_dep": 9.0,
+        "max_dE_chroma": 3.61,
+        "solidity": 1.0,
+        "aspect_ratio": 1.4333,
+        "compactness": 1.3149,
+        "area_px": 1290.0
+      },
+      "expert_scores": {
+        "crack": 0.0548,
+        "stain": 0.0685,
+        "chip_strategies": {
+          "B0_baseline": {
+            "raw": 0.5,
+            "platt": 0.5
+          },
+          "B2_depth_gate": {
+            "raw": 0.0,
+            "platt": 0.0474
+          },
+          "S1_soft_gate": {
+            "raw": 0.2913,
+            "platt": 0.2223
+          },
+          "S2_relief_decouple": {
+            "raw": 0.45,
+            "platt": 0.4256
+          },
+          "S3_roughness_ceiling": {
+            "raw": 0.175,
+            "platt": 0.1246
+          },
+          "S4_adaptive_bivariate": {
+            "raw": 0.5,
+            "platt": 0.5
+          }
+        }
+      },
+      "consensus_verdicts": {
+        "B0_baseline": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        },
+        "Best_Combined_B2": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S1_SoftGate": {
+          "verdict": "NORMAL",
+          "category": "NORMAL",
+          "rule": "LEVEL_7_NORMAL"
+        },
+        "S4_Adaptive": {
+          "verdict": "NEEDS_HUMAN_REVIEW",
+          "category": "POSSIBLE_CHIP",
+          "rule": "LEVEL_6_MODERATE_CONFIDENCE_REVIEW"
+        }
+      },
+      "failure_code": 4,
+      "failure_reason": "B2 depth gate extinguished roughness signal (dL_dep <= 15 and spec <= 0.05), chip score collapsed to 0.0526"
+    }
+  ],
+  "distribution_report": {
+    "dL_dep": {
+      "shallow_chips": {
+        "count": 10,
+        "min": 1.0,
+        "q25": 4.75,
+        "median": 9.0,
+        "q75": 11.5,
+        "max": 15.0,
+        "mean": 8.2
+      },
+      "deep_chips": {
+        "count": 8,
+        "min": 18.0,
+        "q25": 19.0,
+        "median": 20.5,
+        "q75": 23.25,
+        "max": 32.0,
+        "mean": 22.0
+      },
+      "rim_base_chips": {
+        "count": 14,
+        "min": 65.0,
+        "q25": 80.75,
+        "median": 97.0,
+        "q75": 107.75,
+        "max": 158.0,
+        "mean": 99.43
+      },
+      "embossed_normals": {
+        "count": 33,
+        "min": 0.0,
+        "q25": 0.0,
+        "median": 0.0,
+        "q75": 0.0,
+        "max": 1.0,
+        "mean": 0.03
+      },
+      "flat_normals": {
+        "count": 97,
+        "min": 0.0,
+        "q25": 0.0,
+        "median": 0.0,
+        "q75": 0.0,
+        "max": 2.0,
+        "mean": 0.04
+      }
+    },
+    "raw_laplacian_var": {
+      "shallow_chips": {
+        "count": 10,
+        "min": 37.24,
+        "q25": 59.82,
+        "median": 117.41,
+        "q75": 492.19,
+        "max": 2453.32,
+        "mean": 436.13
+      },
+      "deep_chips": {
+        "count": 8,
+        "min": 28.76,
+        "q25": 486.48,
+        "median": 598.18,
+        "q75": 2570.8,
+        "max": 3815.45,
+        "mean": 1408.19
+      },
+      "rim_base_chips": {
+        "count": 14,
+        "min": 512.54,
+        "q25": 1175.86,
+        "median": 1861.89,
+        "q75": 2401.13,
+        "max": 3780.02,
+        "mean": 1911.75
+      },
+      "embossed_normals": {
+        "count": 33,
+        "min": 40.61,
+        "q25": 68.08,
+        "median": 187.88,
+        "q75": 534.06,
+        "max": 3866.69,
+        "mean": 502.39
+      },
+      "flat_normals": {
+        "count": 97,
+        "min": 5.81,
+        "q25": 14.5,
+        "median": 20.01,
+        "q75": 26.69,
+        "max": 38.16,
+        "mean": 20.73
+      }
+    },
+    "A2_euclidean": {
+      "rim_base_chips": {
+        "count": 14,
+        "min": 0.0,
+        "q25": 0.0,
+        "median": 0.0,
+        "q75": 0.0,
+        "max": 2.0,
+        "mean": 0.29
+      },
+      "normal_border": {
+        "count": 9,
+        "min": 0.0,
+        "q25": 0.0,
+        "median": 0.0,
+        "q75": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      }
+    }
+  },
+  "strategy_evaluation": {
+    "B0_baseline": {
+      "chip_gt_total": 32,
+      "chip_correctly_classified_as_chip": 18,
+      "chip_misclassified_as_crack": 8,
+      "chip_misclassified_as_stain": 0,
+      "chip_sent_to_review": 13,
+      "chip_downgraded_to_normal_FN": 1,
+      "normal_candidates_total": 130,
+      "normal_confirmed_FP": 0,
+      "normal_review_FP": 2,
+      "product_level_normal_verdicts": {
+        "intact_01_B1_front": "PASS",
+        "intact_02_B1_back": "PASS",
+        "intact_05_B5_front": "PASS",
+        "intact_09_B14_front": "PASS",
+        "intact_17_B22_front": "REVIEW"
+      }
+    },
+    "Best_Combined_B2": {
+      "chip_gt_total": 32,
+      "chip_correctly_classified_as_chip": 8,
+      "chip_misclassified_as_crack": 7,
+      "chip_misclassified_as_stain": 7,
+      "chip_sent_to_review": 4,
+      "chip_downgraded_to_normal_FN": 8,
+      "normal_candidates_total": 130,
+      "normal_confirmed_FP": 0,
+      "normal_review_FP": 0,
+      "product_level_normal_verdicts": {
+        "intact_01_B1_front": "PASS",
+        "intact_02_B1_back": "PASS",
+        "intact_05_B5_front": "PASS",
+        "intact_09_B14_front": "PASS",
+        "intact_17_B22_front": "PASS"
+      }
+    },
+    "S1_SoftGate": {
+      "chip_gt_total": 32,
+      "chip_correctly_classified_as_chip": 7,
+      "chip_misclassified_as_crack": 7,
+      "chip_misclassified_as_stain": 8,
+      "chip_sent_to_review": 4,
+      "chip_downgraded_to_normal_FN": 8,
+      "normal_candidates_total": 130,
+      "normal_confirmed_FP": 0,
+      "normal_review_FP": 0,
+      "product_level_normal_verdicts": {
+        "intact_01_B1_front": "PASS",
+        "intact_02_B1_back": "PASS",
+        "intact_05_B5_front": "PASS",
+        "intact_09_B14_front": "PASS",
+        "intact_17_B22_front": "PASS"
+      }
+    },
+    "S4_Adaptive": {
+      "chip_gt_total": 32,
+      "chip_correctly_classified_as_chip": 10,
+      "chip_misclassified_as_crack": 9,
+      "chip_misclassified_as_stain": 5,
+      "chip_sent_to_review": 9,
+      "chip_downgraded_to_normal_FN": 4,
+      "normal_candidates_total": 130,
+      "normal_confirmed_FP": 0,
+      "normal_review_FP": 0,
+      "product_level_normal_verdicts": {
+        "intact_01_B1_front": "PASS",
+        "intact_02_B1_back": "PASS",
+        "intact_05_B5_front": "PASS",
+        "intact_09_B14_front": "PASS",
+        "intact_17_B22_front": "PASS"
+      }
+    }
+  },
+  "a2_sensitivity_test": {
+    "chip_rim_base_samples": [
+      {
+        "gt_id": "B1_01_front_chip_00",
+        "base_A2": 0.0,
+        "dilate_1px": 0.0,
+        "erode_1px": 0.0
+      },
+      {
+        "gt_id": "B1_02_back_chip_01",
+        "base_A2": 0.0,
+        "dilate_1px": 0.0,
+        "erode_1px": 0.0
+      },
+      {
+        "gt_id": "B1_03_left_chip_00",
+        "base_A2": 0.0,
+        "dilate_1px": 0.0,
+        "erode_1px": 0.0
+      },
+      {
+        "gt_id": "B1_03_left_chip_01",
+        "base_A2": 0.0,
+        "dilate_1px": 0.0,
+        "erode_1px": 0.0
+      },
+      {
+        "gt_id": "B1_04_right_chip_01",
+        "base_A2": 0.0,
+        "dilate_1px": 0.0,
+        "erode_1px": 0.0
+      },
+      {
+        "gt_id": "B10_01_front_chip_01",
+        "base_A2": 0.0,
+        "dilate_1px": 0.0,
+        "erode_1px": 0.0
+      },
+      {
+        "gt_id": "B10_02_back_chip_00",
+        "base_A2": 0.0,
+        "dilate_1px": 0.0,
+        "erode_1px": 0.0
+      },
+      {
+        "gt_id": "B10_03_left_chip_01",
+        "base_A2": 2.0,
+        "dilate_1px": 1.0,
+        "erode_1px": 3.2
+      },
+      {
+        "gt_id": "B14_02_back_chip_01",
+        "base_A2": 1.0,
+        "dilate_1px": 0.0,
+        "erode_1px": 2.2
+      },
+      {
+        "gt_id": "B14_04_right_chip_01",
+        "base_A2": 1.0,
+        "dilate_1px": 0.0,
+        "erode_1px": 2.2
+      },
+      {
+        "gt_id": "B5_01_front_chip_00",
+        "base_A2": 0.0,
+        "dilate_1px": 0.0,
+        "erode_1px": 0.0
+      },
+      {
+        "gt_id": "B5_03_left_chip_00",
+        "base_A2": 0.0,
+        "dilate_1px": 0.0,
+        "erode_1px": 0.0
+      },
+      {
+        "gt_id": "B5_03_left_chip_01",
+        "base_A2": 0.0,
+        "dilate_1px": 0.0,
+        "erode_1px": 0.0
+      },
+      {
+        "gt_id": "B5_04_right_chip_01",
+        "base_A2": 0.0,
+        "dilate_1px": 0.0,
+        "erode_1px": 0.0
+      }
+    ],
+    "normal_border_samples": []
+  }
+}

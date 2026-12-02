@@ -1,0 +1,16 @@
+{
+  "product_id": "B22_02_back",
+  "image_name": "back.png",
+  "is_damaged": false,
+  "defect_count": 0,
+  "damage_percentage": 0.0,
+  "severity": "INTACT",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\data\\test_cases\\B22\\case_a_intact\\B22_02_back_back_result.jpg",
+  "vase_bbox": [
+    215,
+    52,
+    593,
+    748
+  ],
+  "defects": []
+}

@@ -1,0 +1,16 @@
+{
+  "product_id": "B1_03_left",
+  "image_name": "B1_03_left_chip_01.png",
+  "is_damaged": false,
+  "defect_count": 0,
+  "damage_percentage": 0.0,
+  "severity": "Nguyên vẹn",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\eval_results\\B22_BENCHMARK_EVALUATION_2026_11_21\\visualizations\\B1_03_left_B1_03_left_chip_01_result.jpg",
+  "vase_bbox": [
+    198,
+    48,
+    628,
+    928
+  ],
+  "defects": []
+}

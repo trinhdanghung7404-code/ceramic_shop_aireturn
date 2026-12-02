@@ -232,7 +232,7 @@ def validate_upload_match(ghost_path: str, image_bytes: bytes, ref_path: Optiona
         nparr = np.frombuffer(image_bytes, np.uint8)
         cap_bgr = cv2.imdecode(nparr, cv2.IMREAD_COLOR)
         if cap_bgr is None:
-            return {"valid": False, "message": "Không thể giải mã dữ liệu ảnh camera!"}
+            return {"valid": False, "message": "Không đọc được ảnh camera."}
 
         ih, iw = cap_bgr.shape[:2]
 
@@ -253,7 +253,7 @@ def validate_upload_match(ghost_path: str, image_bytes: bytes, ref_path: Optiona
         if center_lap < 35.0 or (center_lap < 60.0 and top_edge_grad < 28.0):
             return {
                 "valid": False,
-                "message": f"❌ Ảnh chụp bị rung/nhòe tay (Độ nét: {int(center_lap)}/50)! Vui lòng giữ chắc điện thoại và chạm màn hình lấy nét rõ trước khi chụp.",
+                "message": "Ảnh bị mờ, giữ chắc máy và lấy nét lại.",
             }
 
         # 2. Kiểm tra lóa sáng chói đèn diện rộng (Extreme Specular Saturation)
@@ -262,7 +262,7 @@ def validate_upload_match(ghost_path: str, image_bytes: bytes, ref_path: Optiona
         if sat_ratio > 0.16:
             return {
                 "valid": False,
-                "message": f"👉 Ánh đèn chiếu thẳng vào mặt bình gây chói lóa ({round(sat_ratio*100, 1)}%)! Vui lòng nghiêng nhẹ góc máy để tránh phản chiếu đèn.",
+                "message": "Bị chói đèn, nghiêng nhẹ góc máy.",
             }
 
         # 3. Xác thực góc xoay mặt sản phẩm qua Fast SIFT Alignment
@@ -287,7 +287,7 @@ def validate_upload_match(ghost_path: str, image_bytes: bytes, ref_path: Optiona
                             if theta_deg > 28.0:
                                 return {
                                     "valid": False,
-                                    "message": f"👉 Mặt bình bị xoay lệch góc quá nhiều ({int(theta_deg)}°)! Vui lòng xoay bình hướng thẳng mặt về ống kính.",
+                                    "message": "Xoay bình thẳng mặt về camera.",
                                 }
 
         # 4. Kiểm tra tương đồng cấu trúc và cự ly với ghost template
@@ -304,7 +304,7 @@ def validate_upload_match(ghost_path: str, image_bytes: bytes, ref_path: Optiona
                 if ncc < 0.12 or (ncc < 0.16 and edge < 0.12):
                     return {
                         "valid": False,
-                        "message": f"Không nhận diện được bình gốm trong khung hình (Cấu trúc: {round(ncc*100, 1)}%, Viền: {round(edge*100, 1)}%). Vui lòng căn chỉnh bình gốm vào giữa khung ngắm!",
+                        "message": "Không thấy bình gốm, đưa bình vào giữa khung.",
                     }
 
                 # Cảnh báo hướng dẫn cự ly và căn tâm
@@ -312,23 +312,23 @@ def validate_upload_match(ghost_path: str, image_bytes: bytes, ref_path: Optiona
                     if scale <= 0.30:
                         return {
                             "valid": False,
-                            "message": "👉 Đưa điện thoại lại gần bình hơn để bình vừa vặn trong khung hình!",
+                            "message": "Đưa camera lại gần bình hơn.",
                         }
                     elif scale >= 0.85:
                         return {
                             "valid": False,
-                            "message": "👉 Lùi điện thoại ra xa một chút để thấy trọn vẹn cả miệng và đáy bình!",
+                            "message": "Lùi camera ra xa một chút.",
                         }
                     elif abs(offset_x) > 0.22:
                         direction = "sang phải" if offset_x > 0 else "sang trái"
                         return {
                             "valid": False,
-                            "message": f"👉 Dịch camera {direction} một chút để đưa bình vào chính giữa khung ngắm!",
+                            "message": f"Dịch camera {direction} vào giữa khung.",
                         }
                     else:
                         return {
                             "valid": False,
-                            "message": "👉 Mặt bình bị xoay lệch góc quá nhiều! Vui lòng xoay bình hướng thẳng mặt này về ống kính.",
+                            "message": "Xoay bình thẳng mặt về camera.",
                         }
 
         return {"valid": True}

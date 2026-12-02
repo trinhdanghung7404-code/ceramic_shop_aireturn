@@ -1,0 +1,16 @@
+{
+  "product_id": "B5_04_right",
+  "image_name": "intact_08_B5_right.png",
+  "is_damaged": false,
+  "defect_count": 0,
+  "damage_percentage": 0.0,
+  "severity": "Nguyên vẹn",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\eval_results\\B22_BENCHMARK_EVALUATION_2026_11_21\\visualizations\\B5_04_right_intact_08_B5_right_result.jpg",
+  "vase_bbox": [
+    170,
+    52,
+    682,
+    917
+  ],
+  "defects": []
+}

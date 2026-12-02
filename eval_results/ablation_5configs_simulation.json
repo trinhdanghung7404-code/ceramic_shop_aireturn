@@ -1,0 +1,1287 @@
+{
+  "summary": {
+    "Config 0 (Baseline)": {
+      "normal": {
+        "CONFIRMED_DEFECT": 11,
+        "NEEDS_HUMAN_REVIEW": 257
+      },
+      "gt": {
+        "CONFIRMED_DEFECT": 4,
+        "NEEDS_HUMAN_REVIEW": 10
+      }
+    },
+    "Config 1 (Chip New)": {
+      "normal": {
+        "CONFIRMED_DEFECT": 8,
+        "NEEDS_HUMAN_REVIEW": 260
+      },
+      "gt": {
+        "CONFIRMED_DEFECT": 4,
+        "NEEDS_HUMAN_REVIEW": 10
+      }
+    },
+    "Config 2 (Other New)": {
+      "normal": {
+        "CONFIRMED_DEFECT": 51,
+        "NEEDS_HUMAN_REVIEW": 217
+      },
+      "gt": {
+        "CONFIRMED_DEFECT": 5,
+        "NEEDS_HUMAN_REVIEW": 9
+      }
+    },
+    "Config 3 (Chip+Other)": {
+      "normal": {
+        "CONFIRMED_DEFECT": 8,
+        "NEEDS_HUMAN_REVIEW": 260
+      },
+      "gt": {
+        "CONFIRMED_DEFECT": 4,
+        "NEEDS_HUMAN_REVIEW": 10
+      }
+    },
+    "Config 4 (Full V3-C)": {
+      "normal": {
+        "CONFIRMED_DEFECT": 8,
+        "NORMAL": 128,
+        "NEEDS_HUMAN_REVIEW": 132
+      },
+      "gt": {
+        "CONFIRMED_DEFECT": 4,
+        "NEEDS_HUMAN_REVIEW": 10
+      }
+    }
+  },
+  "per_image": {
+    "Config 0 (Baseline)": {
+      "intact_01_B1_front": {
+        "CONFIRMED_DEFECT": 2,
+        "NEEDS_HUMAN_REVIEW": 58
+      },
+      "intact_02_B1_back": {
+        "NEEDS_HUMAN_REVIEW": 51,
+        "CONFIRMED_DEFECT": 9
+      },
+      "intact_05_B5_front": {
+        "NEEDS_HUMAN_REVIEW": 60
+      },
+      "intact_09_B14_front": {
+        "NEEDS_HUMAN_REVIEW": 60
+      },
+      "intact_17_B22_front": {
+        "NEEDS_HUMAN_REVIEW": 28
+      }
+    },
+    "Config 1 (Chip New)": {
+      "intact_01_B1_front": {
+        "CONFIRMED_DEFECT": 1,
+        "NEEDS_HUMAN_REVIEW": 59
+      },
+      "intact_02_B1_back": {
+        "NEEDS_HUMAN_REVIEW": 53,
+        "CONFIRMED_DEFECT": 7
+      },
+      "intact_05_B5_front": {
+        "NEEDS_HUMAN_REVIEW": 60
+      },
+      "intact_09_B14_front": {
+        "NEEDS_HUMAN_REVIEW": 60
+      },
+      "intact_17_B22_front": {
+        "NEEDS_HUMAN_REVIEW": 28
+      }
+    },
+    "Config 2 (Other New)": {
+      "intact_01_B1_front": {
+        "CONFIRMED_DEFECT": 31,
+        "NEEDS_HUMAN_REVIEW": 29
+      },
+      "intact_02_B1_back": {
+        "NEEDS_HUMAN_REVIEW": 42,
+        "CONFIRMED_DEFECT": 18
+      },
+      "intact_05_B5_front": {
+        "NEEDS_HUMAN_REVIEW": 60
+      },
+      "intact_09_B14_front": {
+        "NEEDS_HUMAN_REVIEW": 60
+      },
+      "intact_17_B22_front": {
+        "NEEDS_HUMAN_REVIEW": 26,
+        "CONFIRMED_DEFECT": 2
+      }
+    },
+    "Config 3 (Chip+Other)": {
+      "intact_01_B1_front": {
+        "CONFIRMED_DEFECT": 1,
+        "NEEDS_HUMAN_REVIEW": 59
+      },
+      "intact_02_B1_back": {
+        "NEEDS_HUMAN_REVIEW": 53,
+        "CONFIRMED_DEFECT": 7
+      },
+      "intact_05_B5_front": {
+        "NEEDS_HUMAN_REVIEW": 60
+      },
+      "intact_09_B14_front": {
+        "NEEDS_HUMAN_REVIEW": 60
+      },
+      "intact_17_B22_front": {
+        "NEEDS_HUMAN_REVIEW": 28
+      }
+    },
+    "Config 4 (Full V3-C)": {
+      "intact_01_B1_front": {
+        "CONFIRMED_DEFECT": 1,
+        "NORMAL": 57,
+        "NEEDS_HUMAN_REVIEW": 2
+      },
+      "intact_02_B1_back": {
+        "NORMAL": 43,
+        "NEEDS_HUMAN_REVIEW": 10,
+        "CONFIRMED_DEFECT": 7
+      },
+      "intact_05_B5_front": {
+        "NEEDS_HUMAN_REVIEW": 60
+      },
+      "intact_09_B14_front": {
+        "NEEDS_HUMAN_REVIEW": 60
+      },
+      "intact_17_B22_front": {
+        "NORMAL": 28
+      }
+    }
+  },
+  "gt_records": {
+    "Config 0 (Baseline)": [
+      {
+        "id": "B1_01_front_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_0004",
+        "iou": 0.8037828947368421,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CRACK",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.9295,
+          "chip": 0.3098,
+          "stain": 0.0777,
+          "other": 0.0489
+        }
+      },
+      {
+        "id": "B1_02_back_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_1979",
+        "iou": 0.7890406282007512,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "COMPLEX_MULTI_DEFECT",
+        "rule": "LEVEL_1",
+        "scores": {
+          "crack": 0.9151,
+          "chip": 0.5,
+          "stain": 0.7237,
+          "other": 0.0491
+        }
+      },
+      {
+        "id": "B5_01_front_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_0002",
+        "iou": 0.7855978260869565,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "DISCOLORED_CRACK",
+        "rule": "LEVEL_2_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.9388,
+          "chip": 0.0492,
+          "stain": 0.6948,
+          "other": 0.0493
+        }
+      },
+      {
+        "id": "B10_01_front_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_0660",
+        "iou": 0.8864695484493009,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "CRACK",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.9382,
+          "chip": 0.515,
+          "stain": 0.085,
+          "other": 0.0532
+        }
+      },
+      {
+        "id": "B1_01_front_chip_00",
+        "type": "chip",
+        "cand_id": "PROP_0019",
+        "iou": 0.7754010695187166,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CHIP",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.4082,
+          "chip": 0.8907,
+          "stain": 0.0683,
+          "other": 0.0578
+        }
+      },
+      {
+        "id": "B1_03_left_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_0019",
+        "iou": 0.5846774193548387,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CHIP",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.0476,
+          "chip": 0.8897,
+          "stain": 0.0833,
+          "other": 0.0913
+        }
+      },
+      {
+        "id": "B1_01_front_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_2531",
+        "iou": 0.8451118963486455,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "AMBIGUOUS_EVIDENCE",
+        "rule": "LEVEL_4",
+        "scores": {
+          "crack": 0.0474,
+          "chip": 0.5,
+          "stain": 0.0685,
+          "other": 0.4092
+        }
+      },
+      {
+        "id": "B10_01_front_chip_00",
+        "type": "chip",
+        "cand_id": "PROP_0624",
+        "iou": 0.8763157894736842,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "AMBIGUOUS_EVIDENCE",
+        "rule": "LEVEL_4",
+        "scores": {
+          "crack": 0.0474,
+          "chip": 0.4579,
+          "stain": 0.0614,
+          "other": 0.5794
+        }
+      },
+      {
+        "id": "B1_02_back_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_3376",
+        "iou": 0.7111111111111111,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CHIP",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.0475,
+          "chip": 0.8891,
+          "stain": 0.0977,
+          "other": 0.0924
+        }
+      },
+      {
+        "id": "B10_01_front_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_3460",
+        "iou": 0.8115055079559363,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "CHIP",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.0487,
+          "chip": 0.8847,
+          "stain": 0.1015,
+          "other": 0.0764
+        }
+      },
+      {
+        "id": "B1_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_1936",
+        "iou": 0.8966244725738397,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "COMPLEX_MULTI_DEFECT",
+        "rule": "LEVEL_1",
+        "scores": {
+          "crack": 0.676,
+          "chip": 0.53,
+          "stain": 0.8312,
+          "other": 0.05
+        }
+      },
+      {
+        "id": "B5_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_2139",
+        "iou": 0.6401881369218709,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "STAIN",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.3658,
+          "chip": 0.515,
+          "stain": 0.8254,
+          "other": 0.0596
+        }
+      },
+      {
+        "id": "B14_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_2685",
+        "iou": 0.22977488568413648,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "STAIN",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.0476,
+          "chip": 0.5597,
+          "stain": 0.7892,
+          "other": 0.085
+        }
+      },
+      {
+        "id": "B10_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_0675",
+        "iou": 0.93456173583606,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "COMPLEX_MULTI_DEFECT",
+        "rule": "LEVEL_1",
+        "scores": {
+          "crack": 0.6146,
+          "chip": 0.5,
+          "stain": 0.8377,
+          "other": 0.0517
+        }
+      }
+    ],
+    "Config 1 (Chip New)": [
+      {
+        "id": "B1_01_front_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_0004",
+        "iou": 0.8037828947368421,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CRACK",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.9295,
+          "chip": 0.3098,
+          "stain": 0.0777,
+          "other": 0.0489
+        }
+      },
+      {
+        "id": "B1_02_back_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_1979",
+        "iou": 0.7890406282007512,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "COMPLEX_MULTI_DEFECT",
+        "rule": "LEVEL_1",
+        "scores": {
+          "crack": 0.9151,
+          "chip": 0.5,
+          "stain": 0.7237,
+          "other": 0.0491
+        }
+      },
+      {
+        "id": "B5_01_front_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_0002",
+        "iou": 0.7855978260869565,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "DISCOLORED_CRACK",
+        "rule": "LEVEL_2_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.9388,
+          "chip": 0.0492,
+          "stain": 0.6948,
+          "other": 0.0493
+        }
+      },
+      {
+        "id": "B10_01_front_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_0660",
+        "iou": 0.8864695484493009,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "CRACK",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.9382,
+          "chip": 0.515,
+          "stain": 0.085,
+          "other": 0.0532
+        }
+      },
+      {
+        "id": "B1_01_front_chip_00",
+        "type": "chip",
+        "cand_id": "PROP_0019",
+        "iou": 0.7754010695187166,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CHIP",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.4082,
+          "chip": 0.8907,
+          "stain": 0.0683,
+          "other": 0.0578
+        }
+      },
+      {
+        "id": "B1_03_left_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_0019",
+        "iou": 0.5846774193548387,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CHIP",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.0476,
+          "chip": 0.8897,
+          "stain": 0.0833,
+          "other": 0.0913
+        }
+      },
+      {
+        "id": "B1_01_front_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_2531",
+        "iou": 0.8451118963486455,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "AMBIGUOUS_EVIDENCE",
+        "rule": "LEVEL_4",
+        "scores": {
+          "crack": 0.0474,
+          "chip": 0.35434369377420466,
+          "stain": 0.0685,
+          "other": 0.4092
+        }
+      },
+      {
+        "id": "B10_01_front_chip_00",
+        "type": "chip",
+        "cand_id": "PROP_0624",
+        "iou": 0.8763157894736842,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "UNCERTAIN_LOW_CONFIDENCE",
+        "rule": "LEVEL_7A",
+        "scores": {
+          "crack": 0.0474,
+          "chip": 0.35434369377420466,
+          "stain": 0.0614,
+          "other": 0.5794
+        }
+      },
+      {
+        "id": "B1_02_back_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_3376",
+        "iou": 0.7111111111111111,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CHIP",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.0475,
+          "chip": 0.8891,
+          "stain": 0.0977,
+          "other": 0.0924
+        }
+      },
+      {
+        "id": "B10_01_front_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_3460",
+        "iou": 0.8115055079559363,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "CHIP",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.0487,
+          "chip": 0.8847,
+          "stain": 0.1015,
+          "other": 0.0764
+        }
+      },
+      {
+        "id": "B1_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_1936",
+        "iou": 0.8966244725738397,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "COMPLEX_MULTI_DEFECT",
+        "rule": "LEVEL_1",
+        "scores": {
+          "crack": 0.676,
+          "chip": 0.53,
+          "stain": 0.8312,
+          "other": 0.05
+        }
+      },
+      {
+        "id": "B5_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_2139",
+        "iou": 0.6401881369218709,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "STAIN",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.3658,
+          "chip": 0.515,
+          "stain": 0.8254,
+          "other": 0.0596
+        }
+      },
+      {
+        "id": "B14_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_2685",
+        "iou": 0.22977488568413648,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "STAIN",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.0476,
+          "chip": 0.5597,
+          "stain": 0.7892,
+          "other": 0.085
+        }
+      },
+      {
+        "id": "B10_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_0675",
+        "iou": 0.93456173583606,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "COMPLEX_MULTI_DEFECT",
+        "rule": "LEVEL_1",
+        "scores": {
+          "crack": 0.6146,
+          "chip": 0.5,
+          "stain": 0.8377,
+          "other": 0.0517
+        }
+      }
+    ],
+    "Config 2 (Other New)": [
+      {
+        "id": "B1_01_front_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_0004",
+        "iou": 0.8037828947368421,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CRACK",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.9295,
+          "chip": 0.3098,
+          "stain": 0.0777,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_02_back_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_1979",
+        "iou": 0.7890406282007512,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "COMPLEX_MULTI_DEFECT",
+        "rule": "LEVEL_1",
+        "scores": {
+          "crack": 0.9151,
+          "chip": 0.5,
+          "stain": 0.7237,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B5_01_front_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_0002",
+        "iou": 0.7855978260869565,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "DISCOLORED_CRACK",
+        "rule": "LEVEL_2_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.9388,
+          "chip": 0.0492,
+          "stain": 0.6948,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B10_01_front_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_0660",
+        "iou": 0.8864695484493009,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "CRACK",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.9382,
+          "chip": 0.515,
+          "stain": 0.085,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_01_front_chip_00",
+        "type": "chip",
+        "cand_id": "PROP_0019",
+        "iou": 0.7754010695187166,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CHIP",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.4082,
+          "chip": 0.8907,
+          "stain": 0.0683,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_03_left_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_0019",
+        "iou": 0.5846774193548387,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CHIP",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.0476,
+          "chip": 0.8897,
+          "stain": 0.0833,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_01_front_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_2531",
+        "iou": 0.8451118963486455,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CHIP",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.0474,
+          "chip": 0.5,
+          "stain": 0.0685,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B10_01_front_chip_00",
+        "type": "chip",
+        "cand_id": "PROP_0624",
+        "iou": 0.8763157894736842,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "UNCERTAIN_LOW_CONFIDENCE",
+        "rule": "LEVEL_7A",
+        "scores": {
+          "crack": 0.0474,
+          "chip": 0.4579,
+          "stain": 0.0614,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_02_back_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_3376",
+        "iou": 0.7111111111111111,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CHIP",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.0475,
+          "chip": 0.8891,
+          "stain": 0.0977,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B10_01_front_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_3460",
+        "iou": 0.8115055079559363,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "CHIP",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.0487,
+          "chip": 0.8847,
+          "stain": 0.1015,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_1936",
+        "iou": 0.8966244725738397,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "COMPLEX_MULTI_DEFECT",
+        "rule": "LEVEL_1",
+        "scores": {
+          "crack": 0.676,
+          "chip": 0.53,
+          "stain": 0.8312,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B5_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_2139",
+        "iou": 0.6401881369218709,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "STAIN",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.3658,
+          "chip": 0.515,
+          "stain": 0.8254,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B14_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_2685",
+        "iou": 0.22977488568413648,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "STAIN",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.0476,
+          "chip": 0.5597,
+          "stain": 0.7892,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B10_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_0675",
+        "iou": 0.93456173583606,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "COMPLEX_MULTI_DEFECT",
+        "rule": "LEVEL_1",
+        "scores": {
+          "crack": 0.6146,
+          "chip": 0.5,
+          "stain": 0.8377,
+          "other": 0.0526
+        }
+      }
+    ],
+    "Config 3 (Chip+Other)": [
+      {
+        "id": "B1_01_front_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_0004",
+        "iou": 0.8037828947368421,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CRACK",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.9295,
+          "chip": 0.3098,
+          "stain": 0.0777,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_02_back_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_1979",
+        "iou": 0.7890406282007512,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "COMPLEX_MULTI_DEFECT",
+        "rule": "LEVEL_1",
+        "scores": {
+          "crack": 0.9151,
+          "chip": 0.5,
+          "stain": 0.7237,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B5_01_front_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_0002",
+        "iou": 0.7855978260869565,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "DISCOLORED_CRACK",
+        "rule": "LEVEL_2_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.9388,
+          "chip": 0.0492,
+          "stain": 0.6948,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B10_01_front_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_0660",
+        "iou": 0.8864695484493009,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "CRACK",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.9382,
+          "chip": 0.515,
+          "stain": 0.085,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_01_front_chip_00",
+        "type": "chip",
+        "cand_id": "PROP_0019",
+        "iou": 0.7754010695187166,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CHIP",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.4082,
+          "chip": 0.8907,
+          "stain": 0.0683,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_03_left_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_0019",
+        "iou": 0.5846774193548387,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CHIP",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.0476,
+          "chip": 0.8897,
+          "stain": 0.0833,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_01_front_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_2531",
+        "iou": 0.8451118963486455,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "UNCERTAIN_LOW_CONFIDENCE",
+        "rule": "LEVEL_7A",
+        "scores": {
+          "crack": 0.0474,
+          "chip": 0.35434369377420466,
+          "stain": 0.0685,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B10_01_front_chip_00",
+        "type": "chip",
+        "cand_id": "PROP_0624",
+        "iou": 0.8763157894736842,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "UNCERTAIN_LOW_CONFIDENCE",
+        "rule": "LEVEL_7A",
+        "scores": {
+          "crack": 0.0474,
+          "chip": 0.35434369377420466,
+          "stain": 0.0614,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_02_back_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_3376",
+        "iou": 0.7111111111111111,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CHIP",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.0475,
+          "chip": 0.8891,
+          "stain": 0.0977,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B10_01_front_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_3460",
+        "iou": 0.8115055079559363,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "CHIP",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.0487,
+          "chip": 0.8847,
+          "stain": 0.1015,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_1936",
+        "iou": 0.8966244725738397,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "COMPLEX_MULTI_DEFECT",
+        "rule": "LEVEL_1",
+        "scores": {
+          "crack": 0.676,
+          "chip": 0.53,
+          "stain": 0.8312,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B5_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_2139",
+        "iou": 0.6401881369218709,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "STAIN",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.3658,
+          "chip": 0.515,
+          "stain": 0.8254,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B14_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_2685",
+        "iou": 0.22977488568413648,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "STAIN",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.0476,
+          "chip": 0.5597,
+          "stain": 0.7892,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B10_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_0675",
+        "iou": 0.93456173583606,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "COMPLEX_MULTI_DEFECT",
+        "rule": "LEVEL_1",
+        "scores": {
+          "crack": 0.6146,
+          "chip": 0.5,
+          "stain": 0.8377,
+          "other": 0.0526
+        }
+      }
+    ],
+    "Config 4 (Full V3-C)": [
+      {
+        "id": "B1_01_front_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_0004",
+        "iou": 0.8037828947368421,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CRACK",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.9295,
+          "chip": 0.3098,
+          "stain": 0.0777,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_02_back_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_1979",
+        "iou": 0.7890406282007512,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "COMPLEX_MULTI_DEFECT",
+        "rule": "LEVEL_1",
+        "scores": {
+          "crack": 0.9151,
+          "chip": 0.5,
+          "stain": 0.7237,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B5_01_front_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_0002",
+        "iou": 0.7855978260869565,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "DISCOLORED_CRACK",
+        "rule": "LEVEL_2_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.9388,
+          "chip": 0.0492,
+          "stain": 0.6948,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B10_01_front_crack_00",
+        "type": "crack",
+        "cand_id": "PROP_0660",
+        "iou": 0.8864695484493009,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "CRACK",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.9382,
+          "chip": 0.515,
+          "stain": 0.085,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_01_front_chip_00",
+        "type": "chip",
+        "cand_id": "PROP_0019",
+        "iou": 0.7754010695187166,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CHIP",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.4082,
+          "chip": 0.8907,
+          "stain": 0.0683,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_03_left_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_0019",
+        "iou": 0.5846774193548387,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CHIP",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.0476,
+          "chip": 0.8897,
+          "stain": 0.0833,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_01_front_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_2531",
+        "iou": 0.8451118963486455,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "UNCERTAIN_LOW_CONFIDENCE",
+        "rule": "LEVEL_7A",
+        "scores": {
+          "crack": 0.0474,
+          "chip": 0.35434369377420466,
+          "stain": 0.0685,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B10_01_front_chip_00",
+        "type": "chip",
+        "cand_id": "PROP_0624",
+        "iou": 0.8763157894736842,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "UNCERTAIN_LOW_CONFIDENCE",
+        "rule": "LEVEL_7A",
+        "scores": {
+          "crack": 0.0474,
+          "chip": 0.35434369377420466,
+          "stain": 0.0614,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_02_back_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_3376",
+        "iou": 0.7111111111111111,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "CONFIRMED_DEFECT",
+        "cat": "CHIP",
+        "rule": "LEVEL_5",
+        "scores": {
+          "crack": 0.0475,
+          "chip": 0.8891,
+          "stain": 0.0977,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B10_01_front_chip_01",
+        "type": "chip",
+        "cand_id": "PROP_3460",
+        "iou": 0.8115055079559363,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "CHIP",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.0487,
+          "chip": 0.8847,
+          "stain": 0.1015,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B1_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_1936",
+        "iou": 0.8966244725738397,
+        "align": "ALIGNMENT_OPTIMAL",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "COMPLEX_MULTI_DEFECT",
+        "rule": "LEVEL_1",
+        "scores": {
+          "crack": 0.676,
+          "chip": 0.53,
+          "stain": 0.8312,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B5_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_2139",
+        "iou": 0.6401881369218709,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "STAIN",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.3658,
+          "chip": 0.515,
+          "stain": 0.8254,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B14_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_2685",
+        "iou": 0.22977488568413648,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "STAIN",
+        "rule": "LEVEL_5_DEGRADED_HOLD",
+        "scores": {
+          "crack": 0.0476,
+          "chip": 0.5597,
+          "stain": 0.7892,
+          "other": 0.0526
+        }
+      },
+      {
+        "id": "B10_01_front_stain_00",
+        "type": "stain",
+        "cand_id": "PROP_0675",
+        "iou": 0.93456173583606,
+        "align": "ALIGNMENT_DEGRADED",
+        "status": "NEEDS_HUMAN_REVIEW",
+        "cat": "COMPLEX_MULTI_DEFECT",
+        "rule": "LEVEL_1",
+        "scores": {
+          "crack": 0.6146,
+          "chip": 0.5,
+          "stain": 0.8377,
+          "other": 0.0526
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1309 @@
+{
+  "metadata": {
+    "title": "V3-D Research: Alignment Normalization & Proposal Stability",
+    "date": "2026-11-17",
+    "scope": "Ablation on Unlocked Blind SKUs (B13, B15, B17, B19) + 5 Dev Normal Cases"
+  },
+  "overall_alignment_summary": {
+    "baseline": {
+      "name": "Baseline (V3-C Config 4)",
+      "optimal_rate": "0/16 (0.0%)",
+      "mean_hausdorff": 150.7,
+      "median_hausdorff": 125.24,
+      "mean_mask_iou": 0.8678,
+      "mean_ncc": 0.9646,
+      "mean_gdc": 0.9543,
+      "mean_delta_w": 62.1,
+      "mean_delta_h": 29.6
+    },
+    "method_a_similarity": {
+      "name": "Method A/B (Unified Preprocess + 4-DoF Similarity)",
+      "optimal_rate": "14/16 (87.5%)",
+      "mean_hausdorff": 24.86,
+      "median_hausdorff": 5.1,
+      "mean_mask_iou": 0.9809,
+      "mean_ncc": 0.9859,
+      "mean_gdc": 0.9741,
+      "mean_delta_w": 1.1,
+      "mean_delta_h": 7.6
+    },
+    "method_c_affine": {
+      "name": "Method C (Unified Preprocess + 6-DoF Affine)",
+      "optimal_rate": "14/16 (87.5%)",
+      "mean_hausdorff": 24.83,
+      "median_hausdorff": 5.1,
+      "mean_mask_iou": 0.9809,
+      "mean_ncc": 0.9863,
+      "mean_gdc": 0.9767,
+      "mean_delta_w": 1.1,
+      "mean_delta_h": 7.6
+    }
+  },
+  "per_view_alignment_details": {
+    "baseline": [
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 62.97,
+        "ncc": 0.958,
+        "gdc": 0.9629,
+        "mask_iou": 0.9499,
+        "delta_w_px": 3,
+        "delta_h_px": 43,
+        "w_ret": 594,
+        "h_ret": 928,
+        "w_ref": 597,
+        "h_ref": 971,
+        "sku": "B13",
+        "view": "01_front",
+        "mode": "Baseline_V3C"
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 47.71,
+        "ncc": 0.9812,
+        "gdc": 0.954,
+        "mask_iou": 0.9709,
+        "delta_w_px": 1,
+        "delta_h_px": 21,
+        "w_ret": 594,
+        "h_ret": 928,
+        "w_ref": 595,
+        "h_ref": 949,
+        "sku": "B13",
+        "view": "02_back",
+        "mode": "Baseline_V3C"
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 66.37,
+        "ncc": 0.9744,
+        "gdc": 0.9711,
+        "mask_iou": 0.9628,
+        "delta_w_px": 0,
+        "delta_h_px": 32,
+        "w_ret": 593,
+        "h_ret": 928,
+        "w_ref": 593,
+        "h_ref": 960,
+        "sku": "B13",
+        "view": "03_left",
+        "mode": "Baseline_V3C"
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 63.29,
+        "ncc": 0.966,
+        "gdc": 0.9647,
+        "mask_iou": 0.9688,
+        "delta_w_px": 0,
+        "delta_h_px": 21,
+        "w_ret": 591,
+        "h_ret": 928,
+        "w_ref": 591,
+        "h_ref": 949,
+        "sku": "B13",
+        "view": "04_right",
+        "mode": "Baseline_V3C"
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 80.52,
+        "ncc": 0.957,
+        "gdc": 0.9517,
+        "mask_iou": 0.9643,
+        "delta_w_px": 3,
+        "delta_h_px": 27,
+        "w_ret": 744,
+        "h_ret": 928,
+        "w_ref": 741,
+        "h_ref": 955,
+        "sku": "B15",
+        "view": "01_front",
+        "mode": "Baseline_V3C"
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 79.7,
+        "ncc": 0.9723,
+        "gdc": 0.9593,
+        "mask_iou": 0.9856,
+        "delta_w_px": 2,
+        "delta_h_px": 4,
+        "w_ret": 743,
+        "h_ret": 928,
+        "w_ref": 741,
+        "h_ref": 924,
+        "sku": "B15",
+        "view": "02_back",
+        "mode": "Baseline_V3C"
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 71.45,
+        "ncc": 0.9651,
+        "gdc": 0.9603,
+        "mask_iou": 0.9793,
+        "delta_w_px": 1,
+        "delta_h_px": 12,
+        "w_ret": 742,
+        "h_ret": 928,
+        "w_ref": 741,
+        "h_ref": 940,
+        "sku": "B15",
+        "view": "03_left",
+        "mode": "Baseline_V3C"
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 50.33,
+        "ncc": 0.9631,
+        "gdc": 0.9648,
+        "mask_iou": 0.9798,
+        "delta_w_px": 2,
+        "delta_h_px": 25,
+        "w_ret": 744,
+        "h_ret": 928,
+        "w_ref": 742,
+        "h_ref": 953,
+        "sku": "B15",
+        "view": "04_right",
+        "mode": "Baseline_V3C"
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 183.85,
+        "ncc": 0.9597,
+        "gdc": 0.9501,
+        "mask_iou": 0.8223,
+        "delta_w_px": 77,
+        "delta_h_px": 1,
+        "w_ret": 590,
+        "h_ret": 928,
+        "w_ref": 667,
+        "h_ref": 929,
+        "sku": "B17",
+        "view": "01_front",
+        "mode": "Baseline_V3C"
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 169.96,
+        "ncc": 0.9727,
+        "gdc": 0.9449,
+        "mask_iou": 0.8744,
+        "delta_w_px": 96,
+        "delta_h_px": 0,
+        "w_ret": 591,
+        "h_ret": 928,
+        "w_ref": 687,
+        "h_ref": 928,
+        "sku": "B17",
+        "view": "02_back",
+        "mode": "Baseline_V3C"
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 258.03,
+        "ncc": 0.9551,
+        "gdc": 0.9397,
+        "mask_iou": 0.7645,
+        "delta_w_px": 93,
+        "delta_h_px": 48,
+        "w_ret": 630,
+        "h_ret": 928,
+        "w_ref": 723,
+        "h_ref": 976,
+        "sku": "B17",
+        "view": "03_left",
+        "mode": "Baseline_V3C"
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 234.36,
+        "ncc": 0.9519,
+        "gdc": 0.9468,
+        "mask_iou": 0.7824,
+        "delta_w_px": 72,
+        "delta_h_px": 51,
+        "w_ret": 633,
+        "h_ret": 928,
+        "w_ref": 705,
+        "h_ref": 979,
+        "sku": "B17",
+        "view": "04_right",
+        "mode": "Baseline_V3C"
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 261.22,
+        "ncc": 0.9653,
+        "gdc": 0.9524,
+        "mask_iou": 0.6935,
+        "delta_w_px": 184,
+        "delta_h_px": 87,
+        "w_ret": 711,
+        "h_ret": 928,
+        "w_ref": 895,
+        "h_ref": 1015,
+        "sku": "B19",
+        "view": "01_front",
+        "mode": "Baseline_V3C"
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 240.35,
+        "ncc": 0.9657,
+        "gdc": 0.9451,
+        "mask_iou": 0.7466,
+        "delta_w_px": 146,
+        "delta_h_px": 26,
+        "w_ret": 714,
+        "h_ret": 928,
+        "w_ref": 860,
+        "h_ref": 954,
+        "sku": "B19",
+        "view": "02_back",
+        "mode": "Baseline_V3C"
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 277.67,
+        "ncc": 0.9561,
+        "gdc": 0.9489,
+        "mask_iou": 0.7073,
+        "delta_w_px": 157,
+        "delta_h_px": 35,
+        "w_ret": 713,
+        "h_ret": 928,
+        "w_ref": 870,
+        "h_ref": 963,
+        "sku": "B19",
+        "view": "03_left",
+        "mode": "Baseline_V3C"
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 263.43,
+        "ncc": 0.9695,
+        "gdc": 0.9519,
+        "mask_iou": 0.7316,
+        "delta_w_px": 157,
+        "delta_h_px": 40,
+        "w_ret": 716,
+        "h_ret": 928,
+        "w_ref": 873,
+        "h_ref": 968,
+        "sku": "B19",
+        "view": "04_right",
+        "mode": "Baseline_V3C"
+      }
+    ],
+    "method_a": [
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.1,
+        "ncc": 0.9801,
+        "gdc": 0.9746,
+        "mask_iou": 0.9926,
+        "delta_w_px": 1,
+        "delta_h_px": 2,
+        "w_ret": 594,
+        "h_ret": 928,
+        "w_ref": 593,
+        "h_ref": 926,
+        "sku": "B13",
+        "view": "01_front",
+        "mode": "Method_A_Unified_Similarity"
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.0,
+        "ncc": 0.9935,
+        "gdc": 0.9702,
+        "mask_iou": 0.9926,
+        "delta_w_px": 1,
+        "delta_h_px": 1,
+        "w_ret": 594,
+        "h_ret": 928,
+        "w_ref": 593,
+        "h_ref": 927,
+        "sku": "B13",
+        "view": "02_back",
+        "mode": "Method_A_Unified_Similarity"
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.0,
+        "ncc": 0.9947,
+        "gdc": 0.9837,
+        "mask_iou": 0.9925,
+        "delta_w_px": 1,
+        "delta_h_px": 1,
+        "w_ret": 593,
+        "h_ret": 928,
+        "w_ref": 592,
+        "h_ref": 927,
+        "sku": "B13",
+        "view": "03_left",
+        "mode": "Method_A_Unified_Similarity"
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.1,
+        "ncc": 0.9814,
+        "gdc": 0.9741,
+        "mask_iou": 0.9907,
+        "delta_w_px": 2,
+        "delta_h_px": 1,
+        "w_ret": 591,
+        "h_ret": 928,
+        "w_ref": 589,
+        "h_ref": 927,
+        "sku": "B13",
+        "view": "04_right",
+        "mode": "Method_A_Unified_Similarity"
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.1,
+        "ncc": 0.9761,
+        "gdc": 0.9706,
+        "mask_iou": 0.9939,
+        "delta_w_px": 1,
+        "delta_h_px": 1,
+        "w_ret": 744,
+        "h_ret": 928,
+        "w_ref": 743,
+        "h_ref": 927,
+        "sku": "B15",
+        "view": "01_front",
+        "mode": "Method_A_Unified_Similarity"
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.1,
+        "ncc": 0.9916,
+        "gdc": 0.9771,
+        "mask_iou": 0.9939,
+        "delta_w_px": 0,
+        "delta_h_px": 1,
+        "w_ret": 743,
+        "h_ret": 928,
+        "w_ref": 743,
+        "h_ref": 927,
+        "sku": "B15",
+        "view": "02_back",
+        "mode": "Method_A_Unified_Similarity"
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.1,
+        "ncc": 0.9795,
+        "gdc": 0.9738,
+        "mask_iou": 0.9935,
+        "delta_w_px": 1,
+        "delta_h_px": 1,
+        "w_ret": 742,
+        "h_ret": 928,
+        "w_ref": 741,
+        "h_ref": 927,
+        "sku": "B15",
+        "view": "03_left",
+        "mode": "Method_A_Unified_Similarity"
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.39,
+        "ncc": 0.9791,
+        "gdc": 0.9751,
+        "mask_iou": 0.9937,
+        "delta_w_px": 1,
+        "delta_h_px": 1,
+        "w_ret": 744,
+        "h_ret": 928,
+        "w_ref": 743,
+        "h_ref": 927,
+        "sku": "B15",
+        "view": "04_right",
+        "mode": "Method_A_Unified_Similarity"
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 161.21,
+        "ncc": 0.9863,
+        "gdc": 0.9707,
+        "mask_iou": 0.9201,
+        "delta_w_px": 1,
+        "delta_h_px": 56,
+        "w_ret": 590,
+        "h_ret": 928,
+        "w_ref": 589,
+        "h_ref": 872,
+        "sku": "B17",
+        "view": "01_front",
+        "mode": "Method_A_Unified_Similarity"
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 163.67,
+        "ncc": 0.9923,
+        "gdc": 0.9741,
+        "mask_iou": 0.876,
+        "delta_w_px": 1,
+        "delta_h_px": 46,
+        "w_ret": 591,
+        "h_ret": 928,
+        "w_ref": 590,
+        "h_ref": 882,
+        "sku": "B17",
+        "view": "02_back",
+        "mode": "Method_A_Unified_Similarity"
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 6.08,
+        "ncc": 0.9932,
+        "gdc": 0.9759,
+        "mask_iou": 0.9929,
+        "delta_w_px": 1,
+        "delta_h_px": 1,
+        "w_ret": 630,
+        "h_ret": 928,
+        "w_ref": 629,
+        "h_ref": 927,
+        "sku": "B17",
+        "view": "03_left",
+        "mode": "Method_A_Unified_Similarity"
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.0,
+        "ncc": 0.9867,
+        "gdc": 0.9735,
+        "mask_iou": 0.9931,
+        "delta_w_px": 1,
+        "delta_h_px": 1,
+        "w_ret": 633,
+        "h_ret": 928,
+        "w_ref": 632,
+        "h_ref": 927,
+        "sku": "B17",
+        "view": "04_right",
+        "mode": "Method_A_Unified_Similarity"
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.1,
+        "ncc": 0.9872,
+        "gdc": 0.9804,
+        "mask_iou": 0.9923,
+        "delta_w_px": 1,
+        "delta_h_px": 4,
+        "w_ret": 711,
+        "h_ret": 928,
+        "w_ref": 710,
+        "h_ref": 924,
+        "sku": "B19",
+        "view": "01_front",
+        "mode": "Method_A_Unified_Similarity"
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.1,
+        "ncc": 0.983,
+        "gdc": 0.9672,
+        "mask_iou": 0.9917,
+        "delta_w_px": 2,
+        "delta_h_px": 2,
+        "w_ret": 714,
+        "h_ret": 928,
+        "w_ref": 712,
+        "h_ref": 926,
+        "sku": "B19",
+        "view": "02_back",
+        "mode": "Method_A_Unified_Similarity"
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.39,
+        "ncc": 0.9774,
+        "gdc": 0.9684,
+        "mask_iou": 0.9925,
+        "delta_w_px": 0,
+        "delta_h_px": 1,
+        "w_ret": 713,
+        "h_ret": 928,
+        "w_ref": 713,
+        "h_ref": 927,
+        "sku": "B19",
+        "view": "03_left",
+        "mode": "Method_A_Unified_Similarity"
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.39,
+        "ncc": 0.9923,
+        "gdc": 0.9758,
+        "mask_iou": 0.9922,
+        "delta_w_px": 3,
+        "delta_h_px": 1,
+        "w_ret": 716,
+        "h_ret": 928,
+        "w_ref": 713,
+        "h_ref": 927,
+        "sku": "B19",
+        "view": "04_right",
+        "mode": "Method_A_Unified_Similarity"
+      }
+    ],
+    "method_c": [
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.1,
+        "ncc": 0.9804,
+        "gdc": 0.9762,
+        "mask_iou": 0.9926,
+        "delta_w_px": 1,
+        "delta_h_px": 2,
+        "w_ret": 594,
+        "h_ret": 928,
+        "w_ref": 593,
+        "h_ref": 926,
+        "sku": "B13",
+        "view": "01_front",
+        "mode": "Method_C_Unified_Affine",
+        "meta": {
+          "M": [
+            [
+              0.9983023491720383,
+              5.99603165658003e-06,
+              0.3779552595789955
+            ],
+            [
+              -4.283009585247192e-05,
+              0.9978510465192411,
+              0.11095936457329916
+            ]
+          ],
+          "inliers": 1655,
+          "method": "SIFT_AFFINE_6DOF",
+          "scale_x": 0.9983023500908066,
+          "scale_y": 0.997851046537256,
+          "shear": -3.6893948377298914e-05,
+          "det": 0.9961570441207458
+        }
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.0,
+        "ncc": 0.9938,
+        "gdc": 0.9737,
+        "mask_iou": 0.9926,
+        "delta_w_px": 1,
+        "delta_h_px": 1,
+        "w_ret": 594,
+        "h_ret": 928,
+        "w_ref": 593,
+        "h_ref": 927,
+        "sku": "B13",
+        "view": "02_back",
+        "mode": "Method_C_Unified_Affine",
+        "meta": {
+          "M": [
+            [
+              0.9983475549601442,
+              1.0327608850637182e-06,
+              0.3460454875151902
+            ],
+            [
+              4.030078032581638e-05,
+              0.9988989794250521,
+              0.03362729975610922
+            ]
+          ],
+          "inliers": 1664,
+          "method": "SIFT_AFFINE_6DOF",
+          "scale_x": 0.9983475557735647,
+          "scale_y": 0.998898979425586,
+          "shear": 4.14013430568526e-05,
+          "det": 0.9972483537195631
+        }
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.0,
+        "ncc": 0.9948,
+        "gdc": 0.9853,
+        "mask_iou": 0.9925,
+        "delta_w_px": 1,
+        "delta_h_px": 1,
+        "w_ret": 593,
+        "h_ret": 928,
+        "w_ref": 592,
+        "h_ref": 927,
+        "sku": "B13",
+        "view": "03_left",
+        "mode": "Method_C_Unified_Affine",
+        "meta": {
+          "M": [
+            [
+              0.9983215400481986,
+              -2.9053107109087216e-05,
+              0.38356965589882114
+            ],
+            [
+              -1.9103066496757377e-05,
+              0.9989157038788604,
+              0.0612661727288596
+            ]
+          ],
+          "inliers": 1680,
+          "method": "SIFT_AFFINE_6DOF",
+          "scale_x": 0.998321540230969,
+          "scale_y": 0.99891570430136,
+          "shear": -4.821977922969131e-05,
+          "det": 0.9972390633196708
+        }
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.1,
+        "ncc": 0.9815,
+        "gdc": 0.9762,
+        "mask_iou": 0.9906,
+        "delta_w_px": 2,
+        "delta_h_px": 1,
+        "w_ret": 591,
+        "h_ret": 928,
+        "w_ref": 589,
+        "h_ref": 927,
+        "sku": "B13",
+        "view": "04_right",
+        "mode": "Method_C_Unified_Affine",
+        "meta": {
+          "M": [
+            [
+              0.9982494090518051,
+              -2.09788991398683e-05,
+              -0.5979878173810772
+            ],
+            [
+              3.5618712771809585e-06,
+              0.9988707407945322,
+              0.07350425093558056
+            ]
+          ],
+          "inliers": 1663,
+          "method": "SIFT_AFFINE_6DOF",
+          "scale_x": 0.9982494090581597,
+          "scale_y": 0.9988707410148381,
+          "shear": -1.743448145763713e-05,
+          "det": 0.9971221267920047
+        }
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.1,
+        "ncc": 0.9763,
+        "gdc": 0.9719,
+        "mask_iou": 0.9939,
+        "delta_w_px": 1,
+        "delta_h_px": 1,
+        "w_ret": 744,
+        "h_ret": 928,
+        "w_ref": 743,
+        "h_ref": 927,
+        "sku": "B15",
+        "view": "01_front",
+        "mode": "Method_C_Unified_Affine",
+        "meta": {
+          "M": [
+            [
+              0.9986229422325573,
+              2.0571778497154396e-05,
+              0.19053050746804082
+            ],
+            [
+              -5.250984257300554e-07,
+              0.9989021586378297,
+              0.0579212222238797
+            ]
+          ],
+          "inliers": 1567,
+          "method": "SIFT_AFFINE_6DOF",
+          "scale_x": 0.9986229422326954,
+          "scale_y": 0.9989021588496613,
+          "shear": 2.0068545231713404e-05,
+          "det": 0.9975266126721645
+        }
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.0,
+        "ncc": 0.9917,
+        "gdc": 0.9782,
+        "mask_iou": 0.9939,
+        "delta_w_px": 0,
+        "delta_h_px": 1,
+        "w_ret": 743,
+        "h_ret": 928,
+        "w_ref": 743,
+        "h_ref": 927,
+        "sku": "B15",
+        "view": "02_back",
+        "mode": "Method_C_Unified_Affine",
+        "meta": {
+          "M": [
+            [
+              0.9986344662891997,
+              -1.0500673653435182e-05,
+              0.2050279768676526
+            ],
+            [
+              -5.270316330902428e-06,
+              0.9989074782348109,
+              0.04953001646313874
+            ]
+          ],
+          "inliers": 1640,
+          "method": "SIFT_AFFINE_6DOF",
+          "scale_x": 0.9986344663031068,
+          "scale_y": 0.9989074782900033,
+          "shear": -1.578966555208391e-05,
+          "det": 0.9975434363439689
+        }
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.1,
+        "ncc": 0.9796,
+        "gdc": 0.9752,
+        "mask_iou": 0.9935,
+        "delta_w_px": 1,
+        "delta_h_px": 1,
+        "w_ret": 742,
+        "h_ret": 928,
+        "w_ref": 741,
+        "h_ref": 927,
+        "sku": "B15",
+        "view": "03_left",
+        "mode": "Method_C_Unified_Affine",
+        "meta": {
+          "M": [
+            [
+              0.9985847007834098,
+              -1.068957523909786e-05,
+              0.22224624057126133
+            ],
+            [
+              4.48471675005957e-06,
+              0.998919470576629,
+              0.0529562283715915
+            ]
+          ],
+          "inliers": 1359,
+          "method": "SIFT_AFFINE_6DOF",
+          "scale_x": 0.9985847007934804,
+          "scale_y": 0.9989194706338242,
+          "shear": -6.210058945604789e-06,
+          "det": 0.997505700680425
+        }
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.39,
+        "ncc": 0.9792,
+        "gdc": 0.9762,
+        "mask_iou": 0.9937,
+        "delta_w_px": 1,
+        "delta_h_px": 1,
+        "w_ret": 744,
+        "h_ret": 928,
+        "w_ref": 743,
+        "h_ref": 927,
+        "sku": "B15",
+        "view": "04_right",
+        "mode": "Method_C_Unified_Affine",
+        "meta": {
+          "M": [
+            [
+              0.9986403096812615,
+              1.735419678026719e-05,
+              0.18945699036947167
+            ],
+            [
+              6.211333440743741e-06,
+              0.9989396619314257,
+              0.043018788294059924
+            ]
+          ],
+          "inliers": 1330,
+          "method": "SIFT_AFFINE_6DOF",
+          "scale_x": 0.9986403097005782,
+          "scale_y": 0.9989396620821696,
+          "shear": 2.3592384404064956e-05,
+          "det": 0.997581413236301
+        }
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 161.21,
+        "ncc": 0.9863,
+        "gdc": 0.9707,
+        "mask_iou": 0.9201,
+        "delta_w_px": 1,
+        "delta_h_px": 56,
+        "w_ret": 590,
+        "h_ret": 928,
+        "w_ref": 589,
+        "h_ref": 872,
+        "sku": "B17",
+        "view": "01_front",
+        "mode": "Method_C_Unified_Affine",
+        "meta": {
+          "M": [
+            [
+              0.9393760179890077,
+              -3.9868343294789024e-05,
+              31.025196175506917
+            ],
+            [
+              4.739902314281334e-05,
+              0.9394346782837019,
+              2.8611574733638396
+            ]
+          ],
+          "inliers": 1556,
+          "method": "SIFT_AFFINE_6DOF",
+          "scale_x": 0.9393760191848374,
+          "scale_y": 0.9394346791296813,
+          "shear": 8.019324120494066e-06,
+          "det": 0.8824824091366489
+        }
+      },
+      {
+        "status": "ALIGNMENT_DEGRADED",
+        "hausdorff_dist_px": 163.67,
+        "ncc": 0.9924,
+        "gdc": 0.9744,
+        "mask_iou": 0.876,
+        "delta_w_px": 1,
+        "delta_h_px": 46,
+        "w_ret": 591,
+        "h_ret": 928,
+        "w_ref": 590,
+        "h_ref": 882,
+        "sku": "B17",
+        "view": "02_back",
+        "mode": "Method_C_Unified_Affine",
+        "meta": {
+          "M": [
+            [
+              0.9501129151874693,
+              1.9161693954666488e-07,
+              25.013902570199402
+            ],
+            [
+              -1.4713007810510837e-05,
+              0.9501919505718517,
+              2.3712833174069203
+            ]
+          ],
+          "inliers": 1535,
+          "method": "SIFT_AFFINE_6DOF",
+          "scale_x": 0.9501129153013887,
+          "scale_y": 0.950191950571871,
+          "shear": -1.5283857834638643e-05,
+          "det": 0.9027896441483091
+        }
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 6.08,
+        "ncc": 0.9935,
+        "gdc": 0.9789,
+        "mask_iou": 0.9929,
+        "delta_w_px": 1,
+        "delta_h_px": 1,
+        "w_ret": 630,
+        "h_ret": 928,
+        "w_ref": 629,
+        "h_ref": 927,
+        "sku": "B17",
+        "view": "03_left",
+        "mode": "Method_C_Unified_Affine",
+        "meta": {
+          "M": [
+            [
+              0.9984048637806905,
+              -6.615684378671655e-05,
+              0.35545373707833056
+            ],
+            [
+              3.91910401411719e-05,
+              0.9988684202026502,
+              0.06314357179407759
+            ]
+          ],
+          "inliers": 1620,
+          "method": "SIFT_AFFINE_6DOF",
+          "scale_x": 0.9984048645498863,
+          "scale_y": 0.9988684223934933,
+          "shear": -2.697810814272091e-05,
+          "det": 0.997275091600016
+        }
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.0,
+        "ncc": 0.9868,
+        "gdc": 0.9759,
+        "mask_iou": 0.9931,
+        "delta_w_px": 1,
+        "delta_h_px": 1,
+        "w_ret": 633,
+        "h_ret": 928,
+        "w_ref": 632,
+        "h_ref": 927,
+        "sku": "B17",
+        "view": "04_right",
+        "mode": "Method_C_Unified_Affine",
+        "meta": {
+          "M": [
+            [
+              0.9984502173881978,
+              -1.355208409714008e-05,
+              0.31465820101494246
+            ],
+            [
+              3.7755711561386094e-05,
+              0.998886340331246,
+              0.04927205502480005
+            ]
+          ],
+          "inliers": 1539,
+          "method": "SIFT_AFFINE_6DOF",
+          "scale_x": 0.998450218102051,
+          "scale_y": 0.9988863404231779,
+          "shear": 2.4247097865522066e-05,
+          "det": 0.9973382841615025
+        }
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.0,
+        "ncc": 0.9872,
+        "gdc": 0.9806,
+        "mask_iou": 0.9923,
+        "delta_w_px": 1,
+        "delta_h_px": 4,
+        "w_ret": 711,
+        "h_ret": 928,
+        "w_ref": 710,
+        "h_ref": 924,
+        "sku": "B19",
+        "view": "01_front",
+        "mode": "Method_C_Unified_Affine",
+        "meta": {
+          "M": [
+            [
+              0.9957743029283546,
+              6.343181590300779e-06,
+              1.65791370991135
+            ],
+            [
+              1.939021980610734e-05,
+              0.9956381077714637,
+              1.2210276342707092
+            ]
+          ],
+          "inliers": 1785,
+          "method": "SIFT_AFFINE_6DOF",
+          "scale_x": 0.9957743031171425,
+          "scale_y": 0.9956381077916697,
+          "shear": 2.5843449719543817e-05,
+          "det": 0.9914308426120395
+        }
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.1,
+        "ncc": 0.9841,
+        "gdc": 0.9739,
+        "mask_iou": 0.9917,
+        "delta_w_px": 2,
+        "delta_h_px": 2,
+        "w_ret": 714,
+        "h_ret": 928,
+        "w_ref": 712,
+        "h_ref": 926,
+        "sku": "B19",
+        "view": "02_back",
+        "mode": "Method_C_Unified_Affine",
+        "meta": {
+          "M": [
+            [
+              0.9985594754303962,
+              3.43878339145317e-05,
+              0.21357070864830296
+            ],
+            [
+              -3.8624598915594265e-05,
+              0.9978413346929439,
+              1.1259120437760697
+            ]
+          ],
+          "inliers": 1753,
+          "method": "SIFT_AFFINE_6DOF",
+          "scale_x": 0.9985594761774021,
+          "scale_y": 0.9978413352854846,
+          "shear": -4.2180882994003945e-06,
+          "det": 0.9964039210619688
+        }
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.0,
+        "ncc": 0.9802,
+        "gdc": 0.9823,
+        "mask_iou": 0.9927,
+        "delta_w_px": 0,
+        "delta_h_px": 1,
+        "w_ret": 713,
+        "h_ret": 928,
+        "w_ref": 713,
+        "h_ref": 927,
+        "sku": "B19",
+        "view": "03_left",
+        "mode": "Method_C_Unified_Affine",
+        "meta": {
+          "M": [
+            [
+              0.9999977589961964,
+              -8.122613661073206e-05,
+              0.05253324332637752
+            ],
+            [
+              3.1992365469045008e-06,
+              0.998925624877604,
+              1.0542241895130713
+            ]
+          ],
+          "inliers": 1861,
+          "method": "SIFT_AFFINE_6DOF",
+          "scale_x": 0.9999977590013139,
+          "scale_y": 0.9989256281799946,
+          "shear": -7.811417563646638e-05,
+          "det": 0.9989233865413406
+        }
+      },
+      {
+        "status": "ALIGNMENT_OPTIMAL",
+        "hausdorff_dist_px": 5.39,
+        "ncc": 0.9923,
+        "gdc": 0.977,
+        "mask_iou": 0.9922,
+        "delta_w_px": 3,
+        "delta_h_px": 1,
+        "w_ret": 716,
+        "h_ret": 928,
+        "w_ref": 713,
+        "h_ref": 927,
+        "sku": "B19",
+        "view": "04_right",
+        "mode": "Method_C_Unified_Affine",
+        "meta": {
+          "M": [
+            [
+              0.9986050447679017,
+              -7.490098142376049e-06,
+              0.21524767252677426
+            ],
+            [
+              6.828611429181692e-06,
+              0.9988726775791661,
+              0.06006850618246537
+            ]
+          ],
+          "inliers": 1757,
+          "method": "SIFT_AFFINE_6DOF",
+          "scale_x": 0.9986050447912492,
+          "scale_y": 0.9988726776072485,
+          "shear": -6.604004226405339e-07,
+          "det": 0.997479294962524
+        }
+      }
+    ]
+  },
+  "b17_case_study": {
+    "Baseline (V3-C)": {
+      "hausdorff": 169.96,
+      "status": "ALIGNMENT_DEGRADED",
+      "mask_iou": 0.8744,
+      "halo_pixels": 13639,
+      "raw_proposals_total": 676,
+      "primary_proposals": 60,
+      "reserve_pool": 615,
+      "best_primary_iou_on_gt": 0.0,
+      "best_reserve_iou_on_gt": 0.2344
+    },
+    "Method A (Unified Similarity)": {
+      "hausdorff": 163.67,
+      "status": "ALIGNMENT_DEGRADED",
+      "mask_iou": 0.876,
+      "halo_pixels": 3780,
+      "raw_proposals_total": 1261,
+      "primary_proposals": 60,
+      "reserve_pool": 1201,
+      "best_primary_iou_on_gt": 0.0,
+      "best_reserve_iou_on_gt": 0.1348
+    },
+    "Method C (Unified Affine)": {
+      "hausdorff": 163.67,
+      "status": "ALIGNMENT_DEGRADED",
+      "mask_iou": 0.876,
+      "halo_pixels": 3766,
+      "raw_proposals_total": 1266,
+      "primary_proposals": 60,
+      "reserve_pool": 1206,
+      "best_primary_iou_on_gt": 0.0,
+      "best_reserve_iou_on_gt": 0.1348
+    }
+  },
+  "candidate_recall_96_defects": {
+    "baseline": {
+      "mode": "Baseline (V3-C Config 4)",
+      "candidate_recall": "94/96 (97.92%)",
+      "mean_iou": 0.6569,
+      "mean_coverage": 0.8926,
+      "mean_reserve_pool": 1188.1
+    },
+    "method_a": {
+      "mode": "Method A/B (Unified + Similarity)",
+      "candidate_recall": "92/96 (95.83%)",
+      "mean_iou": 0.6556,
+      "mean_coverage": 0.8879,
+      "mean_reserve_pool": 1000.3
+    },
+    "method_c": {
+      "mode": "Method C (Unified + Affine)",
+      "candidate_recall": "93/96 (96.88%)",
+      "mean_iou": 0.6665,
+      "mean_coverage": 0.8918,
+      "mean_reserve_pool": 984.5
+    }
+  },
+  "dev_normal_ablation": {
+    "Baseline": [
+      {
+        "file": "intact_01_B1_front.png",
+        "hausdorff": 8.0,
+        "status": "ALIGNMENT_OPTIMAL",
+        "primary": 60,
+        "reserve": 2825
+      },
+      {
+        "file": "intact_02_B1_back.png",
+        "hausdorff": 4.47,
+        "status": "ALIGNMENT_OPTIMAL",
+        "primary": 60,
+        "reserve": 2578
+      },
+      {
+        "file": "intact_05_B5_front.png",
+        "hausdorff": 40.82,
+        "status": "ALIGNMENT_DEGRADED",
+        "primary": 60,
+        "reserve": 2307
+      },
+      {
+        "file": "intact_09_B14_front.png",
+        "hausdorff": 48.3,
+        "status": "ALIGNMENT_DEGRADED",
+        "primary": 60,
+        "reserve": 1582
+      },
+      {
+        "file": "intact_17_B22_front.png",
+        "hausdorff": 3.61,
+        "status": "ALIGNMENT_OPTIMAL",
+        "primary": 28,
+        "reserve": 1038
+      }
+    ],
+    "Method_A": [
+      {
+        "file": "intact_01_B1_front.png",
+        "hausdorff": 1.41,
+        "status": "ALIGNMENT_OPTIMAL",
+        "primary": 26,
+        "reserve": 2594
+      },
+      {
+        "file": "intact_02_B1_back.png",
+        "hausdorff": 0.0,
+        "status": "ALIGNMENT_OPTIMAL",
+        "primary": 26,
+        "reserve": 1828
+      },
+      {
+        "file": "intact_05_B5_front.png",
+        "hausdorff": 1.41,
+        "status": "ALIGNMENT_OPTIMAL",
+        "primary": 26,
+        "reserve": 1951
+      },
+      {
+        "file": "intact_09_B14_front.png",
+        "hausdorff": 2.83,
+        "status": "ALIGNMENT_OPTIMAL",
+        "primary": 26,
+        "reserve": 2265
+      },
+      {
+        "file": "intact_17_B22_front.png",
+        "hausdorff": 2.83,
+        "status": "ALIGNMENT_OPTIMAL",
+        "primary": 26,
+        "reserve": 815
+      }
+    ],
+    "Method_C": [
+      {
+        "file": "intact_01_B1_front.png",
+        "hausdorff": 1.41,
+        "status": "ALIGNMENT_OPTIMAL",
+        "primary": 26,
+        "reserve": 2594
+      },
+      {
+        "file": "intact_02_B1_back.png",
+        "hausdorff": 0.0,
+        "status": "ALIGNMENT_OPTIMAL",
+        "primary": 26,
+        "reserve": 1828
+      },
+      {
+        "file": "intact_05_B5_front.png",
+        "hausdorff": 1.41,
+        "status": "ALIGNMENT_OPTIMAL",
+        "primary": 26,
+        "reserve": 1951
+      },
+      {
+        "file": "intact_09_B14_front.png",
+        "hausdorff": 2.83,
+        "status": "ALIGNMENT_OPTIMAL",
+        "primary": 26,
+        "reserve": 2265
+      },
+      {
+        "file": "intact_17_B22_front.png",
+        "hausdorff": 2.83,
+        "status": "ALIGNMENT_OPTIMAL",
+        "primary": 26,
+        "reserve": 815
+      }
+    ]
+  }
+}

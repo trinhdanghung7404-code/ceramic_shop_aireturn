@@ -1,0 +1,31 @@
+{
+  "product_id": "B5_03_left",
+  "image_name": "left.png",
+  "is_damaged": true,
+  "defect_count": 1,
+  "damage_percentage": 0.665,
+  "severity": "DEFECTIVE",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\data\\test_cases\\B5\\case_b_defective\\B5_03_left_left_result.jpg",
+  "vase_bbox": [
+    171,
+    52,
+    680,
+    917
+  ],
+  "defects": [
+    {
+      "category": "stain",
+      "label": "STAIN (99%)",
+      "bbox": [
+        397,
+        719,
+        59,
+        62
+      ],
+      "area_pixels": 2647.0,
+      "x_norm": 0.3602,
+      "y_norm": 0.7554,
+      "h_norm": 0.0671
+    }
+  ]
+}

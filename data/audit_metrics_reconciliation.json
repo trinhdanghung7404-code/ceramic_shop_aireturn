@@ -1,0 +1,537 @@
+{
+  "metadata": {
+    "title": "BÁO CÁO ĐỐI SOÁT & KIỂM TOÁN TÍNH NHẤT QUÁN TOÀN DIỆN 2.280 ẢNH BENCHMARK",
+    "auditor": "Independent Technical Auditor (Google DeepMind Antigravity)",
+    "benchmark_root": "E:\\Ceramic_Defect_Benchmark",
+    "total_images": 2280,
+    "images_per_scenario": 456,
+    "gt_distribution_per_scenario": {
+      "crack": 152,
+      "chip": 152,
+      "stain": 152,
+      "normal": 0
+    },
+    "intact_dataset": {
+      "dataset_path": "data/intact_30_benchmark",
+      "total_intact_images": 30,
+      "false_positives": 0,
+      "fpr": 0.0
+    }
+  },
+  "scenarios": {
+    "D1": {
+      "name": "D1 (Standard Benchmark - Chuẩn)",
+      "total_images": 456,
+      "latency": {
+        "mean_ms": 2584.66,
+        "p95_ms": 2857.61
+      },
+      "confusion_matrix": {
+        "crack": {
+          "pred_crack (TP)": 92,
+          "pred_other_or_missed (FN)": 60,
+          "total_gt": 152
+        },
+        "chip": {
+          "pred_chip (TP)": 0,
+          "pred_other_or_missed (FN)": 152,
+          "total_gt": 152
+        },
+        "stain": {
+          "pred_stain (TP)": 102,
+          "pred_other_or_missed (FN)": 50,
+          "total_gt": 152
+        }
+      },
+      "per_class": {
+        "crack": {
+          "tp": 92,
+          "fp": 62,
+          "fn": 60,
+          "gt": 152,
+          "precision_pct": 59.74,
+          "recall_pct": 60.53,
+          "f1_score": 0.6013,
+          "reported_precision": 59.74,
+          "reported_recall": 60.53,
+          "reported_f1": 0.6013,
+          "is_reproducible": true
+        },
+        "chip": {
+          "tp": 0,
+          "fp": 35,
+          "fn": 152,
+          "gt": 152,
+          "precision_pct": 0.0,
+          "recall_pct": 0.0,
+          "f1_score": 0.0,
+          "reported_precision": 0.0,
+          "reported_recall": 0.0,
+          "reported_f1": 0.0,
+          "is_reproducible": true
+        },
+        "stain": {
+          "tp": 102,
+          "fp": 114,
+          "fn": 50,
+          "gt": 152,
+          "precision_pct": 47.22,
+          "recall_pct": 67.11,
+          "f1_score": 0.5543,
+          "reported_precision": 47.22,
+          "reported_recall": 67.11,
+          "reported_f1": 0.5543,
+          "is_reproducible": true
+        }
+      },
+      "macro_f1": {
+        "calculated": 0.3852,
+        "reported": 0.3852,
+        "is_reproducible": true
+      },
+      "damage_rate_audit": {
+        "reported_name": "damage_detection_rate",
+        "reported_value_pct": 52.63,
+        "correct_metric_name": "Image-Level Damage Flag Rate (Rejection Rate)",
+        "formula": "sum(is_damaged == True) / total_images * 100",
+        "numerator": 240,
+        "denominator": 456,
+        "true_defect_recall_pct": 42.54,
+        "divergence_explanation": "Reported rate (52.6%) reflects any image flagged defective (even by false alarm), whereas true defect recall is only 42.54%."
+      },
+      "false_positive_audit": {
+        "normal_images_count": 0,
+        "note_on_normal_images": "E: benchmark contains exclusively synthetic defect-injected images (0 normal images). 30 pure Intact vases tested separately achieve 0 FP (FPR = 0.0%).",
+        "total_detected_fp_boxes": 246,
+        "off_target_fp_clusters": 210,
+        "misclassified_gt_defects": 36,
+        "fp_per_image": 0.461,
+        "fp_by_class": {
+          "crack": 62,
+          "chip": 35,
+          "stain": 114,
+          "ribbon": 8,
+          "thread": 27
+        }
+      }
+    },
+    "D2": {
+      "name": "D2 (Specular Glare - Lóa sáng)",
+      "total_images": 456,
+      "latency": {
+        "mean_ms": 2515.09,
+        "p95_ms": 2722.11
+      },
+      "confusion_matrix": {
+        "crack": {
+          "pred_crack (TP)": 92,
+          "pred_other_or_missed (FN)": 60,
+          "total_gt": 152
+        },
+        "chip": {
+          "pred_chip (TP)": 0,
+          "pred_other_or_missed (FN)": 152,
+          "total_gt": 152
+        },
+        "stain": {
+          "pred_stain (TP)": 102,
+          "pred_other_or_missed (FN)": 50,
+          "total_gt": 152
+        }
+      },
+      "per_class": {
+        "crack": {
+          "tp": 92,
+          "fp": 67,
+          "fn": 60,
+          "gt": 152,
+          "precision_pct": 57.86,
+          "recall_pct": 60.53,
+          "f1_score": 0.5916,
+          "reported_precision": 57.86,
+          "reported_recall": 60.53,
+          "reported_f1": 0.5916,
+          "is_reproducible": true
+        },
+        "chip": {
+          "tp": 0,
+          "fp": 34,
+          "fn": 152,
+          "gt": 152,
+          "precision_pct": 0.0,
+          "recall_pct": 0.0,
+          "f1_score": 0.0,
+          "reported_precision": 0.0,
+          "reported_recall": 0.0,
+          "reported_f1": 0.0,
+          "is_reproducible": true
+        },
+        "stain": {
+          "tp": 102,
+          "fp": 143,
+          "fn": 50,
+          "gt": 152,
+          "precision_pct": 41.63,
+          "recall_pct": 67.11,
+          "f1_score": 0.5139,
+          "reported_precision": 41.63,
+          "reported_recall": 67.11,
+          "reported_f1": 0.5139,
+          "is_reproducible": true
+        }
+      },
+      "macro_f1": {
+        "calculated": 0.3685,
+        "reported": 0.3685,
+        "is_reproducible": true
+      },
+      "damage_rate_audit": {
+        "reported_name": "damage_detection_rate",
+        "reported_value_pct": 53.29,
+        "correct_metric_name": "Image-Level Damage Flag Rate (Rejection Rate)",
+        "formula": "sum(is_damaged == True) / total_images * 100",
+        "numerator": 243,
+        "denominator": 456,
+        "true_defect_recall_pct": 42.54,
+        "divergence_explanation": "Reported rate (53.3%) reflects any image flagged defective (even by false alarm), whereas true defect recall is only 42.54%."
+      },
+      "false_positive_audit": {
+        "normal_images_count": 0,
+        "note_on_normal_images": "E: benchmark contains exclusively synthetic defect-injected images (0 normal images). 30 pure Intact vases tested separately achieve 0 FP (FPR = 0.0%).",
+        "total_detected_fp_boxes": 279,
+        "off_target_fp_clusters": 243,
+        "misclassified_gt_defects": 36,
+        "fp_per_image": 0.533,
+        "fp_by_class": {
+          "crack": 67,
+          "chip": 34,
+          "stain": 143,
+          "ribbon": 8,
+          "thread": 27
+        }
+      }
+    },
+    "D3": {
+      "name": "D3 (Illumination - Ánh sáng)",
+      "total_images": 456,
+      "latency": {
+        "mean_ms": 2713.81,
+        "p95_ms": 3293.6
+      },
+      "confusion_matrix": {
+        "crack": {
+          "pred_crack (TP)": 82,
+          "pred_other_or_missed (FN)": 70,
+          "total_gt": 152
+        },
+        "chip": {
+          "pred_chip (TP)": 2,
+          "pred_other_or_missed (FN)": 150,
+          "total_gt": 152
+        },
+        "stain": {
+          "pred_stain (TP)": 100,
+          "pred_other_or_missed (FN)": 52,
+          "total_gt": 152
+        }
+      },
+      "per_class": {
+        "crack": {
+          "tp": 82,
+          "fp": 49,
+          "fn": 70,
+          "gt": 152,
+          "precision_pct": 62.6,
+          "recall_pct": 53.95,
+          "f1_score": 0.5795,
+          "reported_precision": 62.6,
+          "reported_recall": 53.95,
+          "reported_f1": 0.5795,
+          "is_reproducible": true
+        },
+        "chip": {
+          "tp": 2,
+          "fp": 52,
+          "fn": 150,
+          "gt": 152,
+          "precision_pct": 3.7,
+          "recall_pct": 1.32,
+          "f1_score": 0.0194,
+          "reported_precision": 3.7,
+          "reported_recall": 1.32,
+          "reported_f1": 0.0194,
+          "is_reproducible": true
+        },
+        "stain": {
+          "tp": 100,
+          "fp": 632,
+          "fn": 52,
+          "gt": 152,
+          "precision_pct": 13.66,
+          "recall_pct": 65.79,
+          "f1_score": 0.2262,
+          "reported_precision": 13.66,
+          "reported_recall": 65.79,
+          "reported_f1": 0.2262,
+          "is_reproducible": true
+        }
+      },
+      "macro_f1": {
+        "calculated": 0.2751,
+        "reported": 0.2751,
+        "is_reproducible": true
+      },
+      "damage_rate_audit": {
+        "reported_name": "damage_detection_rate",
+        "reported_value_pct": 62.06,
+        "correct_metric_name": "Image-Level Damage Flag Rate (Rejection Rate)",
+        "formula": "sum(is_damaged == True) / total_images * 100",
+        "numerator": 283,
+        "denominator": 456,
+        "true_defect_recall_pct": 40.35,
+        "divergence_explanation": "Reported rate (62.1%) reflects any image flagged defective (even by false alarm), whereas true defect recall is only 40.35%."
+      },
+      "false_positive_audit": {
+        "normal_images_count": 0,
+        "note_on_normal_images": "E: benchmark contains exclusively synthetic defect-injected images (0 normal images). 30 pure Intact vases tested separately achieve 0 FP (FPR = 0.0%).",
+        "total_detected_fp_boxes": 755,
+        "off_target_fp_clusters": 709,
+        "misclassified_gt_defects": 46,
+        "fp_per_image": 1.555,
+        "fp_by_class": {
+          "crack": 49,
+          "chip": 52,
+          "stain": 632,
+          "ribbon": 8,
+          "thread": 14
+        }
+      }
+    },
+    "D4": {
+      "name": "D4 (Perspective Tilt - Rung/Lệch)",
+      "total_images": 456,
+      "latency": {
+        "mean_ms": 2747.21,
+        "p95_ms": 3075.43
+      },
+      "confusion_matrix": {
+        "crack": {
+          "pred_crack (TP)": 88,
+          "pred_other_or_missed (FN)": 64,
+          "total_gt": 152
+        },
+        "chip": {
+          "pred_chip (TP)": 0,
+          "pred_other_or_missed (FN)": 152,
+          "total_gt": 152
+        },
+        "stain": {
+          "pred_stain (TP)": 100,
+          "pred_other_or_missed (FN)": 52,
+          "total_gt": 152
+        }
+      },
+      "per_class": {
+        "crack": {
+          "tp": 88,
+          "fp": 63,
+          "fn": 64,
+          "gt": 152,
+          "precision_pct": 58.28,
+          "recall_pct": 57.89,
+          "f1_score": 0.5809,
+          "reported_precision": 58.28,
+          "reported_recall": 57.89,
+          "reported_f1": 0.5809,
+          "is_reproducible": true
+        },
+        "chip": {
+          "tp": 0,
+          "fp": 55,
+          "fn": 152,
+          "gt": 152,
+          "precision_pct": 0.0,
+          "recall_pct": 0.0,
+          "f1_score": 0.0,
+          "reported_precision": 0.0,
+          "reported_recall": 0.0,
+          "reported_f1": 0.0,
+          "is_reproducible": true
+        },
+        "stain": {
+          "tp": 100,
+          "fp": 124,
+          "fn": 52,
+          "gt": 152,
+          "precision_pct": 44.64,
+          "recall_pct": 65.79,
+          "f1_score": 0.5319,
+          "reported_precision": 44.64,
+          "reported_recall": 65.79,
+          "reported_f1": 0.5319,
+          "is_reproducible": true
+        }
+      },
+      "macro_f1": {
+        "calculated": 0.3709,
+        "reported": 0.3709,
+        "is_reproducible": true
+      },
+      "damage_rate_audit": {
+        "reported_name": "damage_detection_rate",
+        "reported_value_pct": 55.04,
+        "correct_metric_name": "Image-Level Damage Flag Rate (Rejection Rate)",
+        "formula": "sum(is_damaged == True) / total_images * 100",
+        "numerator": 251,
+        "denominator": 456,
+        "true_defect_recall_pct": 41.23,
+        "divergence_explanation": "Reported rate (55.0%) reflects any image flagged defective (even by false alarm), whereas true defect recall is only 41.23%."
+      },
+      "false_positive_audit": {
+        "normal_images_count": 0,
+        "note_on_normal_images": "E: benchmark contains exclusively synthetic defect-injected images (0 normal images). 30 pure Intact vases tested separately achieve 0 FP (FPR = 0.0%).",
+        "total_detected_fp_boxes": 283,
+        "off_target_fp_clusters": 245,
+        "misclassified_gt_defects": 38,
+        "fp_per_image": 0.537,
+        "fp_by_class": {
+          "crack": 63,
+          "chip": 55,
+          "stain": 124,
+          "ribbon": 10,
+          "thread": 31
+        }
+      }
+    },
+    "D5": {
+      "name": "D5 (Intricate Artistry - Hoa văn)",
+      "total_images": 456,
+      "latency": {
+        "mean_ms": 2748.04,
+        "p95_ms": 3034.04
+      },
+      "confusion_matrix": {
+        "crack": {
+          "pred_crack (TP)": 20,
+          "pred_other_or_missed (FN)": 132,
+          "total_gt": 152
+        },
+        "chip": {
+          "pred_chip (TP)": 3,
+          "pred_other_or_missed (FN)": 149,
+          "total_gt": 152
+        },
+        "stain": {
+          "pred_stain (TP)": 87,
+          "pred_other_or_missed (FN)": 65,
+          "total_gt": 152
+        }
+      },
+      "per_class": {
+        "crack": {
+          "tp": 20,
+          "fp": 52,
+          "fn": 132,
+          "gt": 152,
+          "precision_pct": 27.78,
+          "recall_pct": 13.16,
+          "f1_score": 0.1786,
+          "reported_precision": 27.78,
+          "reported_recall": 13.16,
+          "reported_f1": 0.1786,
+          "is_reproducible": true
+        },
+        "chip": {
+          "tp": 3,
+          "fp": 66,
+          "fn": 149,
+          "gt": 152,
+          "precision_pct": 4.35,
+          "recall_pct": 1.97,
+          "f1_score": 0.0271,
+          "reported_precision": 4.35,
+          "reported_recall": 1.97,
+          "reported_f1": 0.0271,
+          "is_reproducible": true
+        },
+        "stain": {
+          "tp": 87,
+          "fp": 521,
+          "fn": 65,
+          "gt": 152,
+          "precision_pct": 14.31,
+          "recall_pct": 57.24,
+          "f1_score": 0.2289,
+          "reported_precision": 14.31,
+          "reported_recall": 57.24,
+          "reported_f1": 0.2289,
+          "is_reproducible": true
+        }
+      },
+      "macro_f1": {
+        "calculated": 0.1449,
+        "reported": 0.1449,
+        "is_reproducible": true
+      },
+      "damage_rate_audit": {
+        "reported_name": "damage_detection_rate",
+        "reported_value_pct": 96.93,
+        "correct_metric_name": "Image-Level Damage Flag Rate (Rejection Rate)",
+        "formula": "sum(is_damaged == True) / total_images * 100",
+        "numerator": 442,
+        "denominator": 456,
+        "true_defect_recall_pct": 24.12,
+        "divergence_explanation": "Reported rate (96.9%) reflects any image flagged defective (even by false alarm), whereas true defect recall is only 24.12%."
+      },
+      "false_positive_audit": {
+        "normal_images_count": 0,
+        "note_on_normal_images": "E: benchmark contains exclusively synthetic defect-injected images (0 normal images). 30 pure Intact vases tested separately achieve 0 FP (FPR = 0.0%).",
+        "total_detected_fp_boxes": 852,
+        "off_target_fp_clusters": 551,
+        "misclassified_gt_defects": 301,
+        "fp_per_image": 1.208,
+        "fp_by_class": {
+          "crack": 52,
+          "chip": 66,
+          "stain": 521,
+          "ribbon": 82,
+          "thread": 131
+        }
+      }
+    }
+  },
+  "discrepancy_list": [
+    {
+      "id": "DISCREPANCY_01",
+      "type": "METRIC_NAMING_CONFUSION",
+      "severity": "CRITICAL",
+      "title": "Nhầm lẫn giữa 'Damage Flag Rate' và 'True Defect Recall'",
+      "description": "Chỉ số 'damage_detection_rate' (52.6% - 96.9%) chỉ là tỷ lệ ảnh có is_damaged == True. Trong kịch bản D5, tỷ lệ này đạt 96.93% nhưng Recall khuyết tật thật chỉ là 24.12% (110/456). Khác biệt 72.81% là do 551 cụm báo động giả kích hoạt cờ is_damaged.",
+      "impact": "Tạo ấn tượng sai lầm rằng hệ thống nhận diện tốt trong môi trường hoa văn phức tạp, trong khi thực chất hệ thống bị 'ngộ độc' báo động giả."
+    },
+    {
+      "id": "DISCREPANCY_02",
+      "type": "COORDINATE_NORMALIZATION_MISMATCH",
+      "severity": "CRITICAL",
+      "title": "Lệch hệ tọa độ chuẩn hóa giữa Pipeline và Script Đánh Giá (Audit Script)",
+      "description": "Trong pipeline, x_norm được chuẩn hóa theo độ rộng lát cắt thân bình tại hàng y (w_vase_y). Tại cổ/miệng bình, w_vase_y rất hẹp (~200px), khiến vết mẻ mép vành có x_norm ≈ 0.89. Script đánh giá lại tính gt_x_norm theo chiều rộng ảnh gốc (628px), cho ra gt_x_norm ≈ 0.60. Khoảng cách Euclidean = 0.288 > ngưỡng 0.15 của script đánh giá.",
+      "impact": "Khiến các ca Chip phát hiện đúng 100% tại miệng bình (ví dụ: B1_01_front_chip_00 trả về 'CHIP 99%') bị script đánh giá phán quyết là 'Không khớp' (FN), đẩy kết quả Chip TP về 0 trên kịch bản chuẩn D1."
+    },
+    {
+      "id": "DISCREPANCY_03",
+      "type": "PHYSICAL_HEURISTIC_OVER_RESTRICTION",
+      "severity": "HIGH",
+      "title": "Ngưỡng cứng y_norm <= 0.08 loại bỏ toàn bộ Chip trên thân và đáy bình",
+      "description": "Trong core/pipeline.py dòng 717, điều kiện is_chip quy định cứng y_norm <= 0.08 (chỉ chấp nhận mẻ ở vành miệng). Trong 152 ca Chip Ground Truth, có tới 81 ca trên thân bình (0.08 < y_norm <= 0.85) và 36 ca tại đáy bình (y_norm > 0.85). Đồng thời dòng 734 (Monochrome Gate) loại bỏ mọi ứng viên y > 160 có mean_chroma < 8.0.",
+      "impact": "Khiến 117/152 ca Chip (77%) không thể được gán nhãn Chip. Nếu được phát hiện qua độ biến thiên màu, chúng bị ép phân lớp thành Stain hoặc Thread."
+    },
+    {
+      "id": "DISCREPANCY_04",
+      "type": "DATASET_STRUCTURE_MISINTERPRETATION",
+      "severity": "MEDIUM",
+      "title": "Hiểu nhầm số lượng ảnh Normal trong Benchmark E:",
+      "description": "Tập benchmark D1–D5 trên ổ E: hoàn toàn là ảnh lỗi (152 Crack, 152 Chip, 152 Stain mỗi kịch bản). Không có ảnh Normal thuần túy trong 2.280 ảnh này. Chỉ số False Positive trên ảnh lỗi thực chất gồm 2 thành phần: Misclassified (đúng vị trí nhưng sai nhãn) và Off-target FP (nhiễu hoa văn, lóa đèn). Bộ 30 ảnh Intact thực sự nằm riêng tại data/intact_30_benchmark/ và đạt FPR = 0.0%.",
+      "impact": "Cần phân định rạch ròi giữa False Positive trên ảnh lành (FPR = 0.0%) và False Positive cụm cục bộ trên ảnh lỗi (0.46 - 1.55 cụm/ảnh)."
+    }
+  ]
+}

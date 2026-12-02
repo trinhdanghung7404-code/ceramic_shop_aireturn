@@ -1,0 +1,16 @@
+{
+  "product_id": "B22_01_front",
+  "image_name": "intact_17_B22_front.png",
+  "is_damaged": false,
+  "defect_count": 0,
+  "damage_percentage": 0.0,
+  "severity": "Nguyên vẹn",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\eval_results\\B22_BENCHMARK_EVALUATION_2026_11_21\\visualizations\\B22_01_front_intact_17_B22_front_result.jpg",
+  "vase_bbox": [
+    181,
+    52,
+    662,
+    920
+  ],
+  "defects": []
+}

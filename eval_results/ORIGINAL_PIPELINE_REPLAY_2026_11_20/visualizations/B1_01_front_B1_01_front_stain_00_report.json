@@ -1,0 +1,35 @@
+{
+  "product_id": "B1_01_front",
+  "image_name": "B1_01_front_stain_00.png",
+  "is_damaged": true,
+  "defect_count": 1,
+  "damage_percentage": 0.791,
+  "severity": "DEFECTIVE",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\eval_results\\ORIGINAL_PIPELINE_REPLAY_2026_11_20\\visualizations\\B1_01_front_B1_01_front_stain_00_result.jpg",
+  "vase_bbox": [
+    197,
+    48,
+    629,
+    926
+  ],
+  "ablation_mode": "B",
+  "local_search_k": 7,
+  "artwork_penalty": 40.0,
+  "candidate_audit": [],
+  "defects": [
+    {
+      "category": "stain",
+      "label": "STAIN (94%)",
+      "bbox": [
+        517,
+        471,
+        76,
+        66
+      ],
+      "area_pixels": 3706.0,
+      "x_norm": 0.571,
+      "y_norm": 0.4919,
+      "h_norm": 0.0712
+    }
+  ]
+}

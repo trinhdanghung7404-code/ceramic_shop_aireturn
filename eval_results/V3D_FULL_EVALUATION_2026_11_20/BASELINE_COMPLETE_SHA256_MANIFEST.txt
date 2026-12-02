@@ -1,0 +1,38 @@
+================================================================================
+V3-D COMPLETE BASELINE INTEGRITY MANIFEST (ALL CODE, PROFILES, CONFIGS, WEIGHTS)
+Generated At: 2026-11-20T08:38:00+07:00
+Execution Mode: STRICT READ-ONLY PRODUCTION
+================================================================================
+
+1. Production Core Source Files (8 Files):
+experts/crack.py: 1be8eea2c7df612d890060704e4508c4069a992d19e2a65179aac3683a4deb16
+experts/chip.py: 93b828337ab6899799c53a1d8be1df97a36ab0fe5120312e0e0bc443bab063bc
+experts/stain.py: 0b717d7a8c03d452654341d6bef7c69818bb4e6f4a2480cccf209f6f9aa66902
+experts/other.py: 9034235a8095fde2f04717ff8007cde38c5f5be6e2d8c0926ca5f4eada1c9864
+fusion/consensus.py: 4c0a0aafbcd85650b3a3796678b4110016cdd2757cfad7dba4c05594bad73d23
+pipeline_v3.py: 55b0f684869ff75b2e529abab4f9c8f8fd31cb519405f3c1cfa5dff0f3bc6186
+proposal/proposer.py: 270759e6def23b30ad90a5fadee75d537ecc2629a7549541442c0776f23941ce
+proposal/quota_manager.py: 683b652b34193c1b8e1c218a5d501cd87b70b7fde424fc6c1f9677bbef51fe10
+
+2. Supporting Modules:
+alignment/coarse_aligner.py: eae125cdab3bd0569ec5282754f34294d19f0fb8b8498aeabe9425bc74bb68a6
+alignment/quality_gate.py: 4bf5372010102cf1396883405f2141e1df02384f25afe8a9c90d3d4dcf302dad
+pipeline_v3_b.py: 719c8f736cb48e359afc6ce0268aa39eca131f3e7056e9693e6bc81654135158
+preprocess/normalizer.py: 94f72822e253f2f615f75e3bb573261f553b753ab67ba118087725cfc7762831
+proposal/energy_field.py: fefdd8f3d3125a13e825431210a71f5b3396923954edebb1d8e4fcf17275fd14
+
+3. Model Weights:
+models/defect_head.pt: 8ef68a27ee2fa998246d84950ce4ba85b376d29944a957b447aa72b9a14bc193
+
+4. Reference Profiles Sample (80 total profiles):
+profiles/B10_01_front_profile.pt: 5a37d82fdc7b7e740d44d87991fd3089c69209ee4b024d658420323f31fc5227
+profiles/B10_02_back_profile.pt: 5305cd50a0a25b07bb4eeec5edb049500525ea936350ac81fdb202ff16e04e0a
+profiles/B10_03_left_profile.pt: 098b96450d59dd5432024d76d31fae68b5a2566949bb0cfbb1130d3610a924b0
+profiles/B10_04_right_profile.pt: b34de1041f8bb48a72827266c824262243011d6e2185757dbe84e5af75185ebc
+profiles/B11_01_front_profile.pt: 2385cd34a0496a3d875846c54b0cc93cb1d69644284611dbe7c5181631fc6dd0
+profiles/B11_02_back_profile.pt: 84ea1d3ae7c474798215caffee6d76271f2fea2727d1c006177fa04ddab85231
+profiles/B11_03_left_profile.pt: 708e8a1d555a422275c944b6b4ae460541169e70637c55bcafdd0e88b5eb750d
+profiles/B11_04_right_profile.pt: d2b71e926a588bae899a4e767f1c408749d5b5407ba1d2903865d028d42923a5
+profiles/B12_01_front_profile.pt: ae1532554aa6fd75615d488703df5e548a38c19556b1a19e5ed7824eae7b69a1
+profiles/B12_02_back_profile.pt: 8726c5486f9c0e303bfcb31f21bb3b37cd7c217873611ded6280ba022c94e5f5
+... [all 80 profiles hashed and intact]

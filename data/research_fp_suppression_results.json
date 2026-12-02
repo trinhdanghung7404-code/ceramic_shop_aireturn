@@ -1,0 +1,724 @@
+{
+  "baseline": {
+    "mode": "baseline",
+    "normal_stats": {
+      "tn": 1,
+      "fp_images": 4,
+      "total_fp_boxes": 59,
+      "fpr": 80.0
+    },
+    "metrics_by_category": {
+      "crack": {
+        "tp": 2,
+        "fp": 70,
+        "fn": 2,
+        "misclassified": 2,
+        "precision": 2.78,
+        "recall": 50.0,
+        "f1": 0.0526
+      },
+      "chip": {
+        "tp": 3,
+        "fp": 51,
+        "fn": 3,
+        "misclassified": 0,
+        "precision": 5.56,
+        "recall": 50.0,
+        "f1": 0.1
+      },
+      "stain": {
+        "tp": 4,
+        "fp": 96,
+        "fn": 0,
+        "misclassified": 0,
+        "precision": 4.0,
+        "recall": 100.0,
+        "f1": 0.0769
+      }
+    },
+    "macro_f1": 0.0765,
+    "lost_defects": [
+      {
+        "id": "B1_03_left_chip_01",
+        "type": "chip",
+        "gt_box": [
+          365,
+          5,
+          40,
+          31
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      },
+      {
+        "id": "B1_01_front_chip_01",
+        "type": "chip",
+        "gt_box": [
+          395,
+          495,
+          45,
+          35
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      },
+      {
+        "id": "B10_01_front_chip_00",
+        "type": "chip",
+        "gt_box": [
+          292,
+          357,
+          37,
+          27
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      }
+    ],
+    "per_case_details": [
+      {
+        "id": "intact_01_B1_front",
+        "type": "normal",
+        "is_damaged": true,
+        "defects_count": 6
+      },
+      {
+        "id": "intact_02_B1_back",
+        "type": "normal",
+        "is_damaged": true,
+        "defects_count": 27
+      },
+      {
+        "id": "intact_05_B5_front",
+        "type": "normal",
+        "is_damaged": true,
+        "defects_count": 23
+      },
+      {
+        "id": "intact_09_B14_front",
+        "type": "normal",
+        "is_damaged": true,
+        "defects_count": 3
+      },
+      {
+        "id": "intact_17_B22_front",
+        "type": "normal",
+        "is_damaged": false,
+        "defects_count": 0
+      },
+      {
+        "id": "B1_01_front_crack_00",
+        "type": "crack",
+        "is_damaged": true,
+        "defects_count": 5,
+        "status": "TP (IoU=0.881, d=1.4px)"
+      },
+      {
+        "id": "B1_02_back_crack_00",
+        "type": "crack",
+        "is_damaged": true,
+        "defects_count": 9,
+        "status": "MISCLASSIFIED as stain"
+      },
+      {
+        "id": "B5_01_front_crack_00",
+        "type": "crack",
+        "is_damaged": true,
+        "defects_count": 21,
+        "status": "TP (IoU=0.876, d=0.5px)"
+      },
+      {
+        "id": "B10_01_front_crack_00",
+        "type": "crack",
+        "is_damaged": true,
+        "defects_count": 13,
+        "status": "MISCLASSIFIED as chip"
+      },
+      {
+        "id": "B1_01_front_chip_00",
+        "type": "chip",
+        "is_damaged": true,
+        "defects_count": 5,
+        "status": "TP (IoU=0.054, d=15.2px)"
+      },
+      {
+        "id": "B1_03_left_chip_01",
+        "type": "chip",
+        "is_damaged": true,
+        "defects_count": 4,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B1_01_front_chip_01",
+        "type": "chip",
+        "is_damaged": true,
+        "defects_count": 5,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B10_01_front_chip_00",
+        "type": "chip",
+        "is_damaged": true,
+        "defects_count": 12,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B1_02_back_chip_01",
+        "type": "chip",
+        "is_damaged": true,
+        "defects_count": 9,
+        "status": "TP (IoU=0.606, d=1.0px)"
+      },
+      {
+        "id": "B10_01_front_chip_01",
+        "type": "chip",
+        "is_damaged": true,
+        "defects_count": 13,
+        "status": "TP (IoU=0.297, d=7.4px)"
+      },
+      {
+        "id": "B1_01_front_stain_00",
+        "type": "stain",
+        "is_damaged": true,
+        "defects_count": 6,
+        "status": "TP (IoU=0.832, d=0.7px)"
+      },
+      {
+        "id": "B5_01_front_stain_00",
+        "type": "stain",
+        "is_damaged": true,
+        "defects_count": 19,
+        "status": "TP (IoU=0.784, d=0.0px)"
+      },
+      {
+        "id": "B14_01_front_stain_00",
+        "type": "stain",
+        "is_damaged": true,
+        "defects_count": 33,
+        "status": "TP (IoU=0.000, d=60.9px)"
+      },
+      {
+        "id": "B10_01_front_stain_00",
+        "type": "stain",
+        "is_damaged": true,
+        "defects_count": 13,
+        "status": "TP (IoU=0.798, d=0.0px)"
+      }
+    ]
+  },
+  "pure_ref_edge": {
+    "mode": "pure_ref_edge",
+    "normal_stats": {
+      "tn": 1,
+      "fp_images": 4,
+      "total_fp_boxes": 21,
+      "fpr": 80.0
+    },
+    "metrics_by_category": {
+      "crack": {
+        "tp": 1,
+        "fp": 15,
+        "fn": 3,
+        "misclassified": 0,
+        "precision": 6.25,
+        "recall": 25.0,
+        "f1": 0.1
+      },
+      "chip": {
+        "tp": 1,
+        "fp": 3,
+        "fn": 5,
+        "misclassified": 0,
+        "precision": 25.0,
+        "recall": 16.67,
+        "f1": 0.2
+      },
+      "stain": {
+        "tp": 0,
+        "fp": 9,
+        "fn": 4,
+        "misclassified": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "macro_f1": 0.1,
+    "lost_defects": [
+      {
+        "id": "B1_01_front_crack_00",
+        "type": "crack",
+        "gt_box": [
+          311,
+          4,
+          54,
+          181
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      },
+      {
+        "id": "B1_02_back_crack_00",
+        "type": "crack",
+        "gt_box": [
+          272,
+          458,
+          191,
+          121
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      },
+      {
+        "id": "B10_01_front_crack_00",
+        "type": "crack",
+        "gt_box": [
+          307,
+          386,
+          187,
+          118
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      },
+      {
+        "id": "B1_01_front_chip_00",
+        "type": "chip",
+        "gt_box": [
+          358,
+          5,
+          44,
+          34
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      },
+      {
+        "id": "B1_03_left_chip_01",
+        "type": "chip",
+        "gt_box": [
+          365,
+          5,
+          40,
+          31
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      },
+      {
+        "id": "B1_01_front_chip_01",
+        "type": "chip",
+        "gt_box": [
+          395,
+          495,
+          45,
+          35
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      },
+      {
+        "id": "B10_01_front_chip_00",
+        "type": "chip",
+        "gt_box": [
+          292,
+          357,
+          37,
+          27
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      },
+      {
+        "id": "B10_01_front_chip_01",
+        "type": "chip",
+        "gt_box": [
+          442,
+          779,
+          40,
+          40
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      },
+      {
+        "id": "B1_01_front_stain_00",
+        "type": "stain",
+        "gt_box": [
+          314,
+          416,
+          85,
+          75
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      },
+      {
+        "id": "B5_01_front_stain_00",
+        "type": "stain",
+        "gt_box": [
+          381,
+          435,
+          70,
+          70
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      },
+      {
+        "id": "B14_01_front_stain_00",
+        "type": "stain",
+        "gt_box": [
+          333,
+          533,
+          80,
+          67
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      },
+      {
+        "id": "B10_01_front_stain_00",
+        "type": "stain",
+        "gt_box": [
+          186,
+          392,
+          82,
+          69
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      }
+    ],
+    "per_case_details": [
+      {
+        "id": "intact_01_B1_front",
+        "type": "normal",
+        "is_damaged": true,
+        "defects_count": 1
+      },
+      {
+        "id": "intact_02_B1_back",
+        "type": "normal",
+        "is_damaged": true,
+        "defects_count": 16
+      },
+      {
+        "id": "intact_05_B5_front",
+        "type": "normal",
+        "is_damaged": true,
+        "defects_count": 3
+      },
+      {
+        "id": "intact_09_B14_front",
+        "type": "normal",
+        "is_damaged": true,
+        "defects_count": 1
+      },
+      {
+        "id": "intact_17_B22_front",
+        "type": "normal",
+        "is_damaged": false,
+        "defects_count": 0
+      },
+      {
+        "id": "B1_01_front_crack_00",
+        "type": "crack",
+        "is_damaged": false,
+        "defects_count": 0,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B1_02_back_crack_00",
+        "type": "crack",
+        "is_damaged": true,
+        "defects_count": 1,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B5_01_front_crack_00",
+        "type": "crack",
+        "is_damaged": true,
+        "defects_count": 2,
+        "status": "TP (IoU=0.000, d=174.8px)"
+      },
+      {
+        "id": "B10_01_front_crack_00",
+        "type": "crack",
+        "is_damaged": false,
+        "defects_count": 0,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B1_01_front_chip_00",
+        "type": "chip",
+        "is_damaged": false,
+        "defects_count": 0,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B1_03_left_chip_01",
+        "type": "chip",
+        "is_damaged": false,
+        "defects_count": 0,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B1_01_front_chip_01",
+        "type": "chip",
+        "is_damaged": false,
+        "defects_count": 0,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B10_01_front_chip_00",
+        "type": "chip",
+        "is_damaged": false,
+        "defects_count": 0,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B1_02_back_chip_01",
+        "type": "chip",
+        "is_damaged": true,
+        "defects_count": 2,
+        "status": "TP (IoU=0.606, d=1.0px)"
+      },
+      {
+        "id": "B10_01_front_chip_01",
+        "type": "chip",
+        "is_damaged": false,
+        "defects_count": 0,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B1_01_front_stain_00",
+        "type": "stain",
+        "is_damaged": false,
+        "defects_count": 0,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B5_01_front_stain_00",
+        "type": "stain",
+        "is_damaged": true,
+        "defects_count": 2,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B14_01_front_stain_00",
+        "type": "stain",
+        "is_damaged": true,
+        "defects_count": 1,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B10_01_front_stain_00",
+        "type": "stain",
+        "is_damaged": false,
+        "defects_count": 0,
+        "status": "MISSED (FN)"
+      }
+    ]
+  },
+  "conditional_ref_edge": {
+    "mode": "conditional_ref_edge",
+    "normal_stats": {
+      "tn": 1,
+      "fp_images": 4,
+      "total_fp_boxes": 55,
+      "fpr": 80.0
+    },
+    "metrics_by_category": {
+      "crack": {
+        "tp": 2,
+        "fp": 66,
+        "fn": 2,
+        "misclassified": 2,
+        "precision": 2.94,
+        "recall": 50.0,
+        "f1": 0.0556
+      },
+      "chip": {
+        "tp": 2,
+        "fp": 46,
+        "fn": 4,
+        "misclassified": 0,
+        "precision": 4.17,
+        "recall": 33.33,
+        "f1": 0.0741
+      },
+      "stain": {
+        "tp": 4,
+        "fp": 96,
+        "fn": 0,
+        "misclassified": 0,
+        "precision": 4.0,
+        "recall": 100.0,
+        "f1": 0.0769
+      }
+    },
+    "macro_f1": 0.0689,
+    "lost_defects": [
+      {
+        "id": "B1_03_left_chip_01",
+        "type": "chip",
+        "gt_box": [
+          365,
+          5,
+          40,
+          31
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      },
+      {
+        "id": "B1_01_front_chip_01",
+        "type": "chip",
+        "gt_box": [
+          395,
+          495,
+          45,
+          35
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      },
+      {
+        "id": "B10_01_front_chip_00",
+        "type": "chip",
+        "gt_box": [
+          292,
+          357,
+          37,
+          27
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      },
+      {
+        "id": "B10_01_front_chip_01",
+        "type": "chip",
+        "gt_box": [
+          442,
+          779,
+          40,
+          40
+        ],
+        "reason": "NOT_MATCHED_OR_SUPPRESSED"
+      }
+    ],
+    "per_case_details": [
+      {
+        "id": "intact_01_B1_front",
+        "type": "normal",
+        "is_damaged": true,
+        "defects_count": 6
+      },
+      {
+        "id": "intact_02_B1_back",
+        "type": "normal",
+        "is_damaged": true,
+        "defects_count": 24
+      },
+      {
+        "id": "intact_05_B5_front",
+        "type": "normal",
+        "is_damaged": true,
+        "defects_count": 22
+      },
+      {
+        "id": "intact_09_B14_front",
+        "type": "normal",
+        "is_damaged": true,
+        "defects_count": 3
+      },
+      {
+        "id": "intact_17_B22_front",
+        "type": "normal",
+        "is_damaged": false,
+        "defects_count": 0
+      },
+      {
+        "id": "B1_01_front_crack_00",
+        "type": "crack",
+        "is_damaged": true,
+        "defects_count": 5,
+        "status": "TP (IoU=0.881, d=1.4px)"
+      },
+      {
+        "id": "B1_02_back_crack_00",
+        "type": "crack",
+        "is_damaged": true,
+        "defects_count": 9,
+        "status": "MISCLASSIFIED as stain"
+      },
+      {
+        "id": "B5_01_front_crack_00",
+        "type": "crack",
+        "is_damaged": true,
+        "defects_count": 21,
+        "status": "TP (IoU=0.876, d=0.5px)"
+      },
+      {
+        "id": "B10_01_front_crack_00",
+        "type": "crack",
+        "is_damaged": true,
+        "defects_count": 12,
+        "status": "MISCLASSIFIED as chip"
+      },
+      {
+        "id": "B1_01_front_chip_00",
+        "type": "chip",
+        "is_damaged": true,
+        "defects_count": 5,
+        "status": "TP (IoU=0.054, d=15.2px)"
+      },
+      {
+        "id": "B1_03_left_chip_01",
+        "type": "chip",
+        "is_damaged": true,
+        "defects_count": 4,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B1_01_front_chip_01",
+        "type": "chip",
+        "is_damaged": true,
+        "defects_count": 5,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B10_01_front_chip_00",
+        "type": "chip",
+        "is_damaged": true,
+        "defects_count": 11,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B1_02_back_chip_01",
+        "type": "chip",
+        "is_damaged": true,
+        "defects_count": 9,
+        "status": "TP (IoU=0.606, d=1.0px)"
+      },
+      {
+        "id": "B10_01_front_chip_01",
+        "type": "chip",
+        "is_damaged": true,
+        "defects_count": 11,
+        "status": "MISSED (FN)"
+      },
+      {
+        "id": "B1_01_front_stain_00",
+        "type": "stain",
+        "is_damaged": true,
+        "defects_count": 6,
+        "status": "TP (IoU=0.832, d=0.7px)"
+      },
+      {
+        "id": "B5_01_front_stain_00",
+        "type": "stain",
+        "is_damaged": true,
+        "defects_count": 19,
+        "status": "TP (IoU=0.784, d=0.0px)"
+      },
+      {
+        "id": "B14_01_front_stain_00",
+        "type": "stain",
+        "is_damaged": true,
+        "defects_count": 32,
+        "status": "TP (IoU=0.000, d=60.9px)"
+      },
+      {
+        "id": "B10_01_front_stain_00",
+        "type": "stain",
+        "is_damaged": true,
+        "defects_count": 12,
+        "status": "TP (IoU=0.798, d=0.0px)"
+      }
+    ]
+  }
+}

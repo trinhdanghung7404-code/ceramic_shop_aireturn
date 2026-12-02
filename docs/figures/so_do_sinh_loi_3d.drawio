@@ -1,0 +1,55 @@
+<mxfile host="Electron" modified="2026-11-07T08:10:00.000Z" agent="Antigravity" version="21.0.0" type="device">
+  <diagram id="defect-gen-diagram" name="Bộ Sinh Khuyết Tật 3D">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Root Node -->
+        <mxCell id="node_root" value="&lt;b style=&quot;font-size: 14px;&quot;&gt;BỘ SINH KHUYẾT TẬT 3D CHÂN THỰC&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;arcSize=15;strokeWidth=2;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="290" y="30" width="300" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- Edge Root -> Group 1 -->
+        <mxCell id="edge_g1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#4d4d4d;endArrow=classic;endFill=1;" edge="1" parent="1" source="node_root" target="node_g1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="115" />
+              <mxPoint x="160" y="115" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Edge Root -> Group 2 -->
+        <mxCell id="edge_g2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#4d4d4d;endArrow=classic;endFill=1;" edge="1" parent="1" source="node_root" target="node_g2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Edge Root -> Group 3 -->
+        <mxCell id="edge_g3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#4d4d4d;endArrow=classic;endFill=1;" edge="1" parent="1" source="node_root" target="node_g3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="115" />
+              <mxPoint x="720" y="115" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Node Group 1: Crack -->
+        <mxCell id="node_g1" value="&lt;b style=&quot;color: #b85450; font-size: 13px;&quot;&gt;NHÓM 1: NỨT VỠ (CRACK)&lt;/b&gt;&lt;br/&gt;&lt;hr style=&quot;margin: 4px 0;&quot;/&gt;&lt;div style=&quot;text-align: left; padding-left: 10px; font-size: 12px; line-height: 1.6;&quot;&gt;• Hairline Crack (1.5px)&lt;br/&gt;• Rim Macro Crack (70-95mm)&lt;br/&gt;• Body Macro Crack (80-110mm)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.5;fontFamily=Helvetica;align=center;" vertex="1" parent="1">
+          <mxGeometry x="40" y="150" width="240" height="120" as="geometry" />
+        </mxCell>
+        
+        <!-- Node Group 2: Chip -->
+        <mxCell id="node_g2" value="&lt;b style=&quot;color: #d6b656; font-size: 13px;&quot;&gt;NHÓM 2: SỨT MẺ (CHIP)&lt;/b&gt;&lt;br/&gt;&lt;hr style=&quot;margin: 4px 0;&quot;/&gt;&lt;div style=&quot;text-align: left; padding-left: 10px; font-size: 12px; line-height: 1.6;&quot;&gt;• Edge Corner Notch (3.2mm)&lt;br/&gt;• Curved Surface Spall (13-18mm)&lt;br/&gt;• Conchoidal fracture ridges&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontFamily=Helvetica;align=center;" vertex="1" parent="1">
+          <mxGeometry x="320" y="150" width="240" height="120" as="geometry" />
+        </mxCell>
+        
+        <!-- Node Group 3: Stain -->
+        <mxCell id="node_g3" value="&lt;b style=&quot;color: #9673a6; font-size: 13px;&quot;&gt;NHÓM 3: Ố BẨN (STAIN)&lt;/b&gt;&lt;br/&gt;&lt;hr style=&quot;margin: 4px 0;&quot;/&gt;&lt;div style=&quot;text-align: left; padding-left: 10px; font-size: 12px; line-height: 1.6;&quot;&gt;• Organic Coffee-Ring&lt;br/&gt;• Semi-trans Marker (Blue/Red)&lt;br/&gt;• Surface Grime Friction&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=1.5;fontFamily=Helvetica;align=center;" vertex="1" parent="1">
+          <mxGeometry x="600" y="150" width="240" height="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

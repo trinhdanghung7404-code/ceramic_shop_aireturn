@@ -1,0 +1,31 @@
+================================================================================
+V3-D SOURCE, CONFIG & MODEL WEIGHTS SHA256 MANIFEST (AFTER EVALUATION)
+Generated At: 2026-11-20T08:18:10+07:00
+Execution Mode: STRICT READ-ONLY PRODUCTION — FULL INTEGRITY VERIFIED
+================================================================================
+
+1. Core Production Source Files (8 Files):
+- v3/experts/crack.py: 1be8eea2c7df612d890060704e4508c4069a992d19e2a65179aac3683a4deb16 (VERIFIED UNCHANGED)
+- v3/experts/chip.py: 93b828337ab6899799c53a1d8be1df97a36ab0fe5120312e0e0bc443bab063bc (VERIFIED UNCHANGED)
+- v3/experts/stain.py: 0b717d7a8c03d452654341d6bef7c69818bb4e6f4a2480cccf209f6f9aa66902 (VERIFIED UNCHANGED)
+- v3/experts/other.py: 9034235a8095fde2f04717ff8007cde38c5f5be6e2d8c0926ca5f4eada1c9864 (VERIFIED UNCHANGED)
+- v3/fusion/consensus.py: 4c0a0aafbcd85650b3a3796678b4110016cdd2757cfad7dba4c05594bad73d23 (VERIFIED UNCHANGED)
+- v3/pipeline_v3.py: 55b0f684869ff75b2e529abab4f9c8f8fd31cb519405f3c1cfa5dff0f3bc6186 (VERIFIED UNCHANGED)
+- v3/proposal/proposer.py: 270759e6def23b30ad90a5fadee75d537ecc2629a7549541442c0776f23941ce (VERIFIED UNCHANGED)
+- v3/proposal/quota_manager.py: 683b652b34193c1b8e1c218a5d501cd87b70b7fde424fc6c1f9677bbef51fe10 (VERIFIED UNCHANGED)
+
+2. Supporting Sub-modules:
+- v3/__init__.py: 6f4b9c7df864a1f5396b9925500fc0374c318af03d1baa231654eb2b953b5b87 (VERIFIED UNCHANGED)
+- v3/alignment/__init__.py: e82921f2db3d77c3858cc366fee38c7eb2b7b048b819e4fda9679a31535f91b0 (VERIFIED UNCHANGED)
+- v3/alignment/coarse_aligner.py: eae125cdab3bd0569ec5282754f34294d19f0fb8b8498aeabe9425bc74bb68a6 (VERIFIED UNCHANGED)
+- v3/alignment/quality_gate.py: 4bf5372010102cf1396883405f2141e1df02384f25afe8a9c90d3d4dcf302dad (VERIFIED UNCHANGED)
+- v3/experts/__init__.py: bd61775f5b1d54e771c34669cdfb4c8cf7c9d080696c746bf576f13d583ba6df (VERIFIED UNCHANGED)
+- v3/fusion/__init__.py: 9cfa22f32f749d176f581944bb6634c15bd1c2c01d1fb10cacd4e25613ce330f (VERIFIED UNCHANGED)
+- v3/pipeline_v3_b.py: 719c8f736cb48e359afc6ce0268aa39eca131f3e7056e9693e6bc81654135158 (VERIFIED UNCHANGED)
+- v3/preprocess/__init__.py: 072fbac03d7a81b9248e960ae6bb280deee8d93282839a5b567932ddfef8db61 (VERIFIED UNCHANGED)
+- v3/preprocess/normalizer.py: 94f72822e253f2f615f75e3bb573261f553b753ab67ba118087725cfc7762831 (VERIFIED UNCHANGED)
+- v3/proposal/__init__.py: 59f6ef6d94581918ceb246b812e2909c5aba477b24852e70303ebb128940211e (VERIFIED UNCHANGED)
+- v3/proposal/energy_field.py: fefdd8f3d3125a13e825431210a71f5b3396923954edebb1d8e4fcf17275fd14 (VERIFIED UNCHANGED)
+
+3. Model Weights:
+- models/defect_head.pt: 8ef68a27ee2fa998246d84950ce4ba85b376d29944a957b447aa72b9a14bc193 (VERIFIED UNCHANGED)

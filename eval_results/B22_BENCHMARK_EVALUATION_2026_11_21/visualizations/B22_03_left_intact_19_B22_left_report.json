@@ -1,0 +1,16 @@
+{
+  "product_id": "B22_03_left",
+  "image_name": "intact_19_B22_left.png",
+  "is_damaged": false,
+  "defect_count": 0,
+  "damage_percentage": 0.0,
+  "severity": "Nguyên vẹn",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\eval_results\\B22_BENCHMARK_EVALUATION_2026_11_21\\visualizations\\B22_03_left_intact_19_B22_left_result.jpg",
+  "vase_bbox": [
+    151,
+    52,
+    722,
+    920
+  ],
+  "defects": []
+}

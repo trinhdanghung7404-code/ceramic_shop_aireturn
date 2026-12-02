@@ -1,0 +1,6 @@
+spatial_region,surplus_fp_count,percentage_of_surplus,predicted_class_breakdown,cohort_breakdown,primary_generation_stage,physical_algorithmic_mechanism,risk_profile
+BODY_ARTWORK_CORE,17,34.0,CRACK:9; CHIP:2; STAIN:6,D2:4; D3:5; D4:4; D5:4,STAGE_4_ARTWORK_PENALTY_LEAKAGE,Dense floral/gold artwork pattern edge contrast exceeded 40.0 penalty offset,"Concentrated in painted vases (B14, B5, B10 in D1 & D5)"
+BODY_FLANK,17,34.0,CRACK:16; STAIN:1,D1:1; D2:8; D3:2; D4:1; D5:5,STAGE_5_DIFFERENTIAL_ANOMALY_CLUSTER,Illumination gradient and specular scattering on curved porcelain clustered into >35px components,Occurs across D2 (glare) and D3 (illumination) on white body
+RIM_ZONE,16,32.0,CHIP:13; CRACK:2; STAIN:1,D2:2; D3:5; D4:7; D5:2,STAGE_4_LOCAL_SEARCH_PERSPECTIVE_DISPARITY,3D elliptical perspective disparity and rim specular highlight exceeded K=7 local search,Concentrated in D4 (Perspective Tilt) and D2 (Specular Glare)
+BASE_FOOT_ZONE,0,0.0,NONE,NONE,N/A,Zero surplus FPs in base foot zone (pedestal shadow was cleanly excluded by bottom limit),Completely eliminated by baseline base filter
+SILHOUETTE_LATERAL_EDGE,0,0.0,NONE,NONE,N/A,Zero surplus FPs on lateral edges (grazing tangent boundary aliasing cleanly rejected by Gate 1),Completely eliminated by baseline Gate 1

@@ -1,0 +1,388 @@
+[
+  {
+    "id": "CHIP-1",
+    "sku": "B14",
+    "view": "front",
+    "gt_bbox": [
+      360,
+      95,
+      25,
+      22
+    ],
+    "gt_area": 550,
+    "desc": "Mẻ vành miệng trái B14",
+    "stage2_mask_cov": 0.7836,
+    "stage4_dE_pre_max": 49.97,
+    "stage4_dE_pre_mean": 24.21,
+    "stage4_px_ge_25": 286,
+    "stage5_dE_post_max": 46.56,
+    "stage5_dE_post_mean": 6.41,
+    "stage5_px_ge_25": 50,
+    "art_zone_pct": 75.45,
+    "intersecting_contours": [
+      {
+        "bbox": [
+          366,
+          106,
+          17,
+          11
+        ],
+        "area": 32.0,
+        "gt_coverage": 0.34,
+        "y_norm": 0.0638,
+        "min_dL": 11.0,
+        "p95_sob": 0.0,
+        "max_sob": 0.0,
+        "art_overlap": 0.0,
+        "is_chip_line703": false,
+        "is_extreme_vert": false,
+        "is_ribbon": false,
+        "killed_by_ribbon_line711": false,
+        "is_crack": false,
+        "is_stain": false,
+        "killed_by_no_cat_line738": true
+      }
+    ],
+    "final_intersecting_defects": []
+  },
+  {
+    "id": "CHIP-2",
+    "sku": "B14",
+    "view": "front",
+    "gt_bbox": [
+      514,
+      60,
+      67,
+      166
+    ],
+    "gt_area": 11122,
+    "desc": "Mẻ miệng ăn sâu xuống cổ bình B14",
+    "stage2_mask_cov": 0.9879,
+    "stage4_dE_pre_max": 213.14,
+    "stage4_dE_pre_mean": 10.91,
+    "stage4_px_ge_25": 835,
+    "stage5_dE_post_max": 213.14,
+    "stage5_dE_post_mean": 7.57,
+    "stage5_px_ge_25": 620,
+    "art_zone_pct": 66.09,
+    "intersecting_contours": [
+      {
+        "bbox": [
+          544,
+          153,
+          37,
+          73
+        ],
+        "area": 219.0,
+        "gt_coverage": 0.2429,
+        "y_norm": 0.1489,
+        "min_dL": -57.0,
+        "p95_sob": 174.71,
+        "max_sob": 214.96,
+        "art_overlap": 0.8788,
+        "is_chip_line703": false,
+        "is_extreme_vert": false,
+        "is_ribbon": false,
+        "killed_by_ribbon_line711": false,
+        "is_crack": false,
+        "is_stain": false,
+        "killed_by_no_cat_line738": true
+      },
+      {
+        "bbox": [
+          541,
+          146,
+          3,
+          6
+        ],
+        "area": 0.0,
+        "gt_coverage": 0.0016,
+        "y_norm": 0.1047,
+        "min_dL": 8.0,
+        "p95_sob": 33.09,
+        "max_sob": 34.0,
+        "art_overlap": 1.0,
+        "is_chip_line703": false,
+        "is_extreme_vert": false,
+        "is_ribbon": false,
+        "killed_by_ribbon_line711": false,
+        "is_crack": false,
+        "is_stain": false,
+        "killed_by_no_cat_line738": true
+      },
+      {
+        "bbox": [
+          526,
+          113,
+          16,
+          32
+        ],
+        "area": 90.5,
+        "gt_coverage": 0.046,
+        "y_norm": 0.0829,
+        "min_dL": 32.0,
+        "p95_sob": 19.86,
+        "max_sob": 562.01,
+        "art_overlap": 0.2578,
+        "is_chip_line703": false,
+        "is_extreme_vert": false,
+        "is_ribbon": false,
+        "killed_by_ribbon_line711": false,
+        "is_crack": false,
+        "is_stain": false,
+        "killed_by_no_cat_line738": true
+      },
+      {
+        "bbox": [
+          514,
+          60,
+          13,
+          52
+        ],
+        "area": 170.5,
+        "gt_coverage": 0.0608,
+        "y_norm": 0.036,
+        "min_dL": -109.0,
+        "p95_sob": 341.37,
+        "max_sob": 516.73,
+        "art_overlap": 0.3422,
+        "is_chip_line703": false,
+        "is_extreme_vert": true,
+        "is_ribbon": false,
+        "killed_by_ribbon_line711": false,
+        "is_crack": true,
+        "is_stain": false,
+        "killed_by_no_cat_line738": false
+      }
+    ],
+    "final_intersecting_defects": [
+      {
+        "bbox": [
+          544,
+          153,
+          37,
+          73
+        ],
+        "cat": "crack",
+        "label": "CRACK (99%)",
+        "cov": 0.2429
+      },
+      {
+        "bbox": [
+          526,
+          113,
+          16,
+          32
+        ],
+        "cat": "stain",
+        "label": "STAIN (99%)",
+        "cov": 0.046
+      },
+      {
+        "bbox": [
+          514,
+          60,
+          13,
+          43
+        ],
+        "cat": "crack",
+        "label": "CRACK (98%)",
+        "cov": 0.0503
+      }
+    ]
+  },
+  {
+    "id": "CHIP-3",
+    "sku": "B21",
+    "view": "front",
+    "gt_bbox": [
+      398,
+      80,
+      26,
+      30
+    ],
+    "gt_area": 780,
+    "desc": "Mẻ vành miệng B21",
+    "stage2_mask_cov": 0.6038,
+    "stage4_dE_pre_max": 179.28,
+    "stage4_dE_pre_mean": 29.18,
+    "stage4_px_ge_25": 322,
+    "stage5_dE_post_max": 139.28,
+    "stage5_dE_post_mean": 11.86,
+    "stage5_px_ge_25": 138,
+    "art_zone_pct": 100.0,
+    "intersecting_contours": [
+      {
+        "bbox": [
+          398,
+          80,
+          26,
+          30
+        ],
+        "area": 102.5,
+        "gt_coverage": 1.0,
+        "y_norm": 0.0488,
+        "min_dL": -116.0,
+        "p95_sob": 629.72,
+        "max_sob": 784.21,
+        "art_overlap": 1.0,
+        "is_chip_line703": false,
+        "is_extreme_vert": false,
+        "is_ribbon": false,
+        "killed_by_ribbon_line711": false,
+        "is_crack": true,
+        "is_stain": false,
+        "killed_by_no_cat_line738": false
+      }
+    ],
+    "final_intersecting_defects": []
+  },
+  {
+    "id": "CHIP-4",
+    "sku": "B22",
+    "view": "front",
+    "gt_bbox": [
+      375,
+      91,
+      21,
+      22
+    ],
+    "gt_area": 462,
+    "desc": "Mẻ vành miệng trái B22",
+    "stage2_mask_cov": 0.8268,
+    "stage4_dE_pre_max": 31.54,
+    "stage4_dE_pre_mean": 18.13,
+    "stage4_px_ge_25": 216,
+    "stage5_dE_post_max": 30.74,
+    "stage5_dE_post_mean": 2.54,
+    "stage5_px_ge_25": 38,
+    "art_zone_pct": 89.61,
+    "intersecting_contours": [
+      {
+        "bbox": [
+          380,
+          106,
+          1,
+          1
+        ],
+        "area": 0.0,
+        "gt_coverage": 0.0022,
+        "y_norm": 0.0593,
+        "min_dL": 24.0,
+        "p95_sob": 144.5,
+        "max_sob": 144.5,
+        "art_overlap": 0.0,
+        "is_chip_line703": false,
+        "is_extreme_vert": false,
+        "is_ribbon": false,
+        "killed_by_ribbon_line711": false,
+        "is_crack": false,
+        "is_stain": false,
+        "killed_by_no_cat_line738": true
+      },
+      {
+        "bbox": [
+          382,
+          105,
+          1,
+          1
+        ],
+        "area": 0.0,
+        "gt_coverage": 0.0022,
+        "y_norm": 0.0582,
+        "min_dL": 25.0,
+        "p95_sob": 198.56,
+        "max_sob": 198.56,
+        "art_overlap": 0.0,
+        "is_chip_line703": false,
+        "is_extreme_vert": false,
+        "is_ribbon": false,
+        "killed_by_ribbon_line711": false,
+        "is_crack": false,
+        "is_stain": false,
+        "killed_by_no_cat_line738": true
+      },
+      {
+        "bbox": [
+          384,
+          98,
+          12,
+          7
+        ],
+        "area": 31.0,
+        "gt_coverage": 0.1818,
+        "y_norm": 0.0539,
+        "min_dL": -56.0,
+        "p95_sob": 302.93,
+        "max_sob": 397.58,
+        "art_overlap": 0.0667,
+        "is_chip_line703": false,
+        "is_extreme_vert": false,
+        "is_ribbon": false,
+        "killed_by_ribbon_line711": false,
+        "is_crack": false,
+        "is_stain": false,
+        "killed_by_no_cat_line738": true
+      }
+    ],
+    "final_intersecting_defects": []
+  },
+  {
+    "id": "CHIP-5",
+    "sku": "B22",
+    "view": "left",
+    "gt_bbox": [
+      631,
+      95,
+      29,
+      20
+    ],
+    "gt_area": 580,
+    "desc": "Mẻ vành miệng phải B22",
+    "stage2_mask_cov": 0.7897,
+    "stage4_dE_pre_max": 39.13,
+    "stage4_dE_pre_mean": 19.45,
+    "stage4_px_ge_25": 243,
+    "stage5_dE_post_max": 39.13,
+    "stage5_dE_post_mean": 5.51,
+    "stage5_px_ge_25": 79,
+    "art_zone_pct": 81.03,
+    "intersecting_contours": [
+      {
+        "bbox": [
+          633,
+          101,
+          14,
+          13
+        ],
+        "area": 62.0,
+        "gt_coverage": 0.3138,
+        "y_norm": 0.0604,
+        "min_dL": -32.0,
+        "p95_sob": 225.18,
+        "max_sob": 241.85,
+        "art_overlap": 0.0,
+        "is_chip_line703": false,
+        "is_extreme_vert": false,
+        "is_ribbon": false,
+        "killed_by_ribbon_line711": false,
+        "is_crack": false,
+        "is_stain": false,
+        "killed_by_no_cat_line738": true
+      }
+    ],
+    "final_intersecting_defects": [
+      {
+        "bbox": [
+          633,
+          101,
+          14,
+          13
+        ],
+        "cat": "stain",
+        "label": "STAIN (98%)",
+        "cov": 0.3138
+      }
+    ]
+  }
+]

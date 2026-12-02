@@ -1,0 +1,16 @@
+{
+  "product_id": "B1_02_back",
+  "image_name": "intact_02_B1_back.png",
+  "is_damaged": false,
+  "defect_count": 0,
+  "damage_percentage": 0.0,
+  "severity": "Nguyên vẹn",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\eval_results\\B22_BENCHMARK_EVALUATION_2026_11_21\\visualizations\\B1_02_back_intact_02_B1_back_result.jpg",
+  "vase_bbox": [
+    199,
+    49,
+    626,
+    926
+  ],
+  "defects": []
+}

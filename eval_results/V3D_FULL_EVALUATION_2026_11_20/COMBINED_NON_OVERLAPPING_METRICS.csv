@@ -1,0 +1,2 @@
+metric,total_images,normal_images_count,normal_image_autonomous_pass_rate_pct,normal_image_non_pass_rate_pct,total_defect_gt,overall_gt_confirmed_recall_pct,overall_correct_class_confirmed_recall_pct,total_primary_candidates,avg_primary_candidates_per_image,total_sessions_evaluated
+Combined Non-Overlapping Evaluated Cohort,129,66,0.0,100.0,63,6.35,3.17,6524,50.57,9

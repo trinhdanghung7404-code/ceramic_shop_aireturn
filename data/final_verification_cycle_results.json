@@ -1,0 +1,4272 @@
+{
+  "task_b_context_expansion": {
+    "summary_fps": {
+      "total_fps": 59,
+      "resolved_to_normal": 51,
+      "still_defect": 8
+    },
+    "summary_gts": {
+      "total_gts": 14,
+      "preserved_as_defect": 8,
+      "suppressed_to_normal": 6
+    },
+    "fp_details": [
+      {
+        "case_id": "intact_01_B1_front",
+        "fp_index": 0,
+        "bbox_canvas": [
+          297,
+          382,
+          114,
+          66
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "p_narrow": [
+          0.9248,
+          0.0306,
+          0.0209,
+          0.0236
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.9631,
+          0.0137,
+          0.0119,
+          0.0113
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_01_B1_front",
+        "fp_index": 1,
+        "bbox_canvas": [
+          650,
+          364,
+          88,
+          62
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "p_narrow": [
+          0.9427,
+          0.0201,
+          0.0193,
+          0.0179
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.9651,
+          0.0144,
+          0.0115,
+          0.009
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_01_B1_front",
+        "fp_index": 2,
+        "bbox_canvas": [
+          654,
+          272,
+          32,
+          24
+        ],
+        "original_assigned_category": "chip",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CHIP",
+        "p_narrow": [
+          0.0501,
+          0.0059,
+          0.7829,
+          0.1611
+        ],
+        "pred_narrow": "chip",
+        "p_exp": [
+          0.9821,
+          0.0087,
+          0.0058,
+          0.0034
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_01_B1_front",
+        "fp_index": 3,
+        "bbox_canvas": [
+          639,
+          417,
+          19,
+          24
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "p_narrow": [
+          0.6809,
+          0.2234,
+          0.0358,
+          0.0599
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.8626,
+          0.1001,
+          0.0234,
+          0.0139
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_01_B1_front",
+        "fp_index": 4,
+        "bbox_canvas": [
+          407,
+          425,
+          10,
+          7
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "p_narrow": [
+          0.3367,
+          0.5905,
+          0.0268,
+          0.0459
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.8331,
+          0.0434,
+          0.0441,
+          0.0794
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_01_B1_front",
+        "fp_index": 5,
+        "bbox_canvas": [
+          280,
+          248,
+          8,
+          15
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.9714,
+          0.0104,
+          0.0128,
+          0.0053
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.9709,
+          0.0098,
+          0.0115,
+          0.0078
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 0,
+        "bbox_canvas": [
+          372,
+          395,
+          68,
+          76
+        ],
+        "original_assigned_category": "chip",
+        "decision_path": "PHYSICAL_CHIP_MATERIAL_LOSS",
+        "p_narrow": [
+          0.6482,
+          0.2541,
+          0.0642,
+          0.0335
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.9476,
+          0.02,
+          0.0218,
+          0.0107
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 1,
+        "bbox_canvas": [
+          294,
+          273,
+          32,
+          24
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "DINO_HIGH_CONFIDENCE_STAIN",
+        "p_narrow": [
+          0.0026,
+          0.0007,
+          0.075,
+          0.9217
+        ],
+        "pred_narrow": "stain",
+        "p_exp": [
+          0.8455,
+          0.0087,
+          0.0206,
+          0.1252
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 2,
+        "bbox_canvas": [
+          433,
+          366,
+          32,
+          29
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "p_narrow": [
+          0.4901,
+          0.4611,
+          0.0302,
+          0.0186
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.8132,
+          0.051,
+          0.0707,
+          0.0651
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 3,
+        "bbox_canvas": [
+          432,
+          334,
+          23,
+          19
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "p_narrow": [
+          0.8393,
+          0.1086,
+          0.0359,
+          0.0162
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.8112,
+          0.0476,
+          0.0725,
+          0.0687
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 4,
+        "bbox_canvas": [
+          644,
+          392,
+          20,
+          17
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "p_narrow": [
+          0.0207,
+          0.9749,
+          0.003,
+          0.0014
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.9597,
+          0.0122,
+          0.0157,
+          0.0125
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 5,
+        "bbox_canvas": [
+          615,
+          424,
+          23,
+          18
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "p_narrow": [
+          0.1267,
+          0.8436,
+          0.0226,
+          0.0072
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.8998,
+          0.0543,
+          0.0265,
+          0.0194
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 6,
+        "bbox_canvas": [
+          654,
+          411,
+          12,
+          18
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "p_narrow": [
+          0.0423,
+          0.9509,
+          0.0047,
+          0.002
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.9564,
+          0.0133,
+          0.0171,
+          0.0133
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 7,
+        "bbox_canvas": [
+          612,
+          401,
+          18,
+          14
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "p_narrow": [
+          0.0092,
+          0.9873,
+          0.0019,
+          0.0016
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.951,
+          0.0199,
+          0.0172,
+          0.012
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 8,
+        "bbox_canvas": [
+          689,
+          499,
+          8,
+          10
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "p_narrow": [
+          0.2353,
+          0.7254,
+          0.0297,
+          0.0096
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.9371,
+          0.0344,
+          0.0198,
+          0.0087
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 9,
+        "bbox_canvas": [
+          752,
+          794,
+          19,
+          38
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.9497,
+          0.0202,
+          0.0155,
+          0.0146
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.9565,
+          0.0117,
+          0.0133,
+          0.0184
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 10,
+        "bbox_canvas": [
+          228,
+          699,
+          9,
+          35
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.7961,
+          0.0096,
+          0.0234,
+          0.1709
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.9399,
+          0.0108,
+          0.0135,
+          0.0358
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 11,
+        "bbox_canvas": [
+          349,
+          117,
+          46,
+          47
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.916,
+          0.0474,
+          0.0193,
+          0.0173
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.944,
+          0.0264,
+          0.0146,
+          0.0149
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 12,
+        "bbox_canvas": [
+          742,
+          269,
+          11,
+          23
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.8215,
+          0.1551,
+          0.0155,
+          0.0079
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.8966,
+          0.0479,
+          0.0195,
+          0.036
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 13,
+        "bbox_canvas": [
+          215,
+          552,
+          2,
+          18
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.9285,
+          0.012,
+          0.0447,
+          0.0147
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.9741,
+          0.0067,
+          0.0094,
+          0.0098
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 14,
+        "bbox_canvas": [
+          807,
+          505,
+          3,
+          22
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.6092,
+          0.014,
+          0.0426,
+          0.3343
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.9695,
+          0.0146,
+          0.0103,
+          0.0057
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 15,
+        "bbox_canvas": [
+          786,
+          391,
+          5,
+          19
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.7169,
+          0.1231,
+          0.0321,
+          0.1279
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.9609,
+          0.0178,
+          0.0106,
+          0.0107
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 16,
+        "bbox_canvas": [
+          720,
+          228,
+          15,
+          26
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.863,
+          0.1082,
+          0.0136,
+          0.0152
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.8919,
+          0.062,
+          0.0176,
+          0.0286
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 17,
+        "bbox_canvas": [
+          681,
+          894,
+          16,
+          7
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.8438,
+          0.0181,
+          0.0504,
+          0.0878
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.9607,
+          0.0068,
+          0.0145,
+          0.0179
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 18,
+        "bbox_canvas": [
+          698,
+          884,
+          15,
+          10
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.9152,
+          0.0125,
+          0.0213,
+          0.051
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.9621,
+          0.0075,
+          0.0117,
+          0.0186
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 19,
+        "bbox_canvas": [
+          249,
+          771,
+          11,
+          26
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.8577,
+          0.083,
+          0.0406,
+          0.0187
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.9575,
+          0.0106,
+          0.015,
+          0.0168
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 20,
+        "bbox_canvas": [
+          779,
+          755,
+          7,
+          19
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.935,
+          0.0282,
+          0.0284,
+          0.0083
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.9656,
+          0.0117,
+          0.0124,
+          0.0103
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 21,
+        "bbox_canvas": [
+          223,
+          674,
+          5,
+          24
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "p_narrow": [
+          0.082,
+          0.8688,
+          0.0097,
+          0.0396
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.933,
+          0.0097,
+          0.0154,
+          0.0418
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 22,
+        "bbox_canvas": [
+          796,
+          434,
+          5,
+          26
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.3469,
+          0.4172,
+          0.2201,
+          0.0159
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.9659,
+          0.0168,
+          0.0101,
+          0.0071
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 23,
+        "bbox_canvas": [
+          231,
+          407,
+          5,
+          21
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "DINO_HIGH_CONFIDENCE_STAIN",
+        "p_narrow": [
+          0.3473,
+          0.0101,
+          0.0354,
+          0.6073
+        ],
+        "pred_narrow": "stain",
+        "p_exp": [
+          0.9537,
+          0.0126,
+          0.0126,
+          0.0211
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 24,
+        "bbox_canvas": [
+          770,
+          339,
+          8,
+          23
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "p_narrow": [
+          0.0017,
+          0.9924,
+          0.0016,
+          0.0042
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.95,
+          0.021,
+          0.0132,
+          0.0158
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 25,
+        "bbox_canvas": [
+          763,
+          319,
+          7,
+          19
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "p_narrow": [
+          0.0782,
+          0.8916,
+          0.0099,
+          0.0203
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.9243,
+          0.0381,
+          0.0168,
+          0.0208
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 26,
+        "bbox_canvas": [
+          753,
+          293,
+          7,
+          17
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.7489,
+          0.2267,
+          0.0154,
+          0.009
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.9007,
+          0.053,
+          0.0181,
+          0.0281
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 0,
+        "bbox_canvas": [
+          435,
+          438,
+          59,
+          74
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "p_narrow": [
+          0.7835,
+          0.1533,
+          0.0413,
+          0.022
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.8164,
+          0.0791,
+          0.058,
+          0.0465
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 1,
+        "bbox_canvas": [
+          611,
+          312,
+          41,
+          55
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "p_narrow": [
+          0.4884,
+          0.4731,
+          0.03,
+          0.0085
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.8165,
+          0.1296,
+          0.0377,
+          0.0162
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 2,
+        "bbox_canvas": [
+          306,
+          332,
+          47,
+          56
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "p_narrow": [
+          0.6922,
+          0.1616,
+          0.0864,
+          0.0598
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.7294,
+          0.2032,
+          0.0477,
+          0.0198
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 3,
+        "bbox_canvas": [
+          306,
+          873,
+          53,
+          52
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "DINO_HIGH_CONFIDENCE_STAIN",
+        "p_narrow": [
+          0.0512,
+          0.0016,
+          0.0311,
+          0.9161
+        ],
+        "pred_narrow": "stain",
+        "p_exp": [
+          0.0349,
+          0.0133,
+          0.0311,
+          0.9208
+        ],
+        "pred_exp": "stain",
+        "status": "STILL_DEFECT"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 4,
+        "bbox_canvas": [
+          466,
+          937,
+          169,
+          22
+        ],
+        "original_assigned_category": "chip",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CHIP",
+        "p_narrow": [
+          0.2711,
+          0.0066,
+          0.6916,
+          0.0307
+        ],
+        "pred_narrow": "chip",
+        "p_exp": [
+          0.4109,
+          0.0716,
+          0.0425,
+          0.4749
+        ],
+        "pred_exp": "stain",
+        "status": "STILL_DEFECT"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 5,
+        "bbox_canvas": [
+          669,
+          874,
+          46,
+          55
+        ],
+        "original_assigned_category": "chip",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CHIP",
+        "p_narrow": [
+          0.0077,
+          0.0025,
+          0.7204,
+          0.2695
+        ],
+        "pred_narrow": "chip",
+        "p_exp": [
+          0.2003,
+          0.0335,
+          0.0342,
+          0.732
+        ],
+        "pred_exp": "stain",
+        "status": "STILL_DEFECT"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 6,
+        "bbox_canvas": [
+          615,
+          287,
+          12,
+          19
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "p_narrow": [
+          0.2181,
+          0.7628,
+          0.0141,
+          0.005
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.7667,
+          0.1909,
+          0.0319,
+          0.0106
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 7,
+        "bbox_canvas": [
+          460,
+          430,
+          12,
+          13
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "p_narrow": [
+          0.3541,
+          0.5895,
+          0.0418,
+          0.0145
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.7831,
+          0.1419,
+          0.0483,
+          0.0267
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 8,
+        "bbox_canvas": [
+          578,
+          339,
+          21,
+          6
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "p_narrow": [
+          0.9357,
+          0.0258,
+          0.0193,
+          0.0192
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.9078,
+          0.0652,
+          0.0204,
+          0.0066
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 9,
+        "bbox_canvas": [
+          694,
+          496,
+          7,
+          10
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "p_narrow": [
+          0.3064,
+          0.0698,
+          0.3011,
+          0.3227
+        ],
+        "pred_narrow": "stain",
+        "p_exp": [
+          0.9172,
+          0.04,
+          0.028,
+          0.0149
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 10,
+        "bbox_canvas": [
+          458,
+          949,
+          11,
+          5
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.6749,
+          0.2881,
+          0.0172,
+          0.0198
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.3394,
+          0.1211,
+          0.0358,
+          0.5036
+        ],
+        "pred_exp": "stain",
+        "status": "STILL_DEFECT"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 11,
+        "bbox_canvas": [
+          637,
+          928,
+          27,
+          10
+        ],
+        "original_assigned_category": "chip",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CHIP",
+        "p_narrow": [
+          0.0038,
+          0.0018,
+          0.8094,
+          0.185
+        ],
+        "pred_narrow": "chip",
+        "p_exp": [
+          0.2575,
+          0.0125,
+          0.1114,
+          0.6187
+        ],
+        "pred_exp": "stain",
+        "status": "STILL_DEFECT"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 12,
+        "bbox_canvas": [
+          215,
+          310,
+          14,
+          37
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "p_narrow": [
+          0.0704,
+          0.9169,
+          0.0055,
+          0.0072
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.7989,
+          0.1605,
+          0.0234,
+          0.0172
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 13,
+        "bbox_canvas": [
+          775,
+          279,
+          10,
+          18
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.9218,
+          0.031,
+          0.0328,
+          0.0144
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.86,
+          0.1086,
+          0.0189,
+          0.0125
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 14,
+        "bbox_canvas": [
+          186,
+          440,
+          6,
+          40
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.0092,
+          0.5591,
+          0.0065,
+          0.4252
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.5332,
+          0.416,
+          0.0254,
+          0.0253
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 15,
+        "bbox_canvas": [
+          677,
+          148,
+          20,
+          20
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "p_narrow": [
+          0.339,
+          0.6057,
+          0.0509,
+          0.0044
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.845,
+          0.1336,
+          0.016,
+          0.0055
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 16,
+        "bbox_canvas": [
+          739,
+          218,
+          13,
+          19
+        ],
+        "original_assigned_category": "chip",
+        "decision_path": "PHYSICAL_CHIP_MATERIAL_LOSS",
+        "p_narrow": [
+          0.3811,
+          0.5974,
+          0.0144,
+          0.007
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.9094,
+          0.0693,
+          0.0143,
+          0.007
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 17,
+        "bbox_canvas": [
+          643,
+          935,
+          17,
+          7
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "DINO_HIGH_CONFIDENCE_STAIN",
+        "p_narrow": [
+          0.005,
+          0.0084,
+          0.1744,
+          0.8122
+        ],
+        "pred_narrow": "stain",
+        "p_exp": [
+          0.1631,
+          0.011,
+          0.1832,
+          0.6426
+        ],
+        "pred_exp": "stain",
+        "status": "STILL_DEFECT"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 18,
+        "bbox_canvas": [
+          190,
+          635,
+          7,
+          29
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "DINO_HIGH_CONFIDENCE_STAIN",
+        "p_narrow": [
+          0.0072,
+          0.0021,
+          0.0584,
+          0.9323
+        ],
+        "pred_narrow": "stain",
+        "p_exp": [
+          0.5648,
+          0.3732,
+          0.0261,
+          0.0359
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 19,
+        "bbox_canvas": [
+          759,
+          249,
+          10,
+          16
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "p_narrow": [
+          0.3293,
+          0.6482,
+          0.0132,
+          0.0093
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.9226,
+          0.052,
+          0.0155,
+          0.0099
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 20,
+        "bbox_canvas": [
+          283,
+          197,
+          10,
+          14
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "p_narrow": [
+          0.0251,
+          0.9677,
+          0.0054,
+          0.0018
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.7277,
+          0.2439,
+          0.0198,
+          0.0087
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 21,
+        "bbox_canvas": [
+          810,
+          363,
+          8,
+          28
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "p_narrow": [
+          0.9595,
+          0.018,
+          0.0158,
+          0.0067
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.9458,
+          0.0325,
+          0.0133,
+          0.0085
+        ],
+        "pred_exp": "normal",
+        "status": "KEPT_NORMAL"
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 22,
+        "bbox_canvas": [
+          318,
+          153,
+          15,
+          15
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "p_narrow": [
+          0.2543,
+          0.7246,
+          0.0173,
+          0.0037
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.7588,
+          0.2154,
+          0.0181,
+          0.0077
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      },
+      {
+        "case_id": "intact_09_B14_front",
+        "fp_index": 0,
+        "bbox_canvas": [
+          349,
+          800,
+          43,
+          33
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "DINO_HIGH_CONFIDENCE_STAIN",
+        "p_narrow": [
+          0.003,
+          0.0019,
+          0.0051,
+          0.99
+        ],
+        "pred_narrow": "stain",
+        "p_exp": [
+          0.0269,
+          0.0025,
+          0.0087,
+          0.9619
+        ],
+        "pred_exp": "stain",
+        "status": "STILL_DEFECT"
+      },
+      {
+        "case_id": "intact_09_B14_front",
+        "fp_index": 1,
+        "bbox_canvas": [
+          431,
+          841,
+          31,
+          10
+        ],
+        "original_assigned_category": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "p_narrow": [
+          0.3356,
+          0.6365,
+          0.0181,
+          0.0098
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.3899,
+          0.0247,
+          0.0677,
+          0.5176
+        ],
+        "pred_exp": "stain",
+        "status": "STILL_DEFECT"
+      },
+      {
+        "case_id": "intact_09_B14_front",
+        "fp_index": 2,
+        "bbox_canvas": [
+          538,
+          798,
+          14,
+          12
+        ],
+        "original_assigned_category": "stain",
+        "decision_path": "DINO_HIGH_CONFIDENCE_STAIN",
+        "p_narrow": [
+          0.0017,
+          0.0007,
+          0.0033,
+          0.9943
+        ],
+        "pred_narrow": "stain",
+        "p_exp": [
+          0.4726,
+          0.0208,
+          0.0825,
+          0.4241
+        ],
+        "pred_exp": "normal",
+        "status": "FLIPPED_TO_NORMAL"
+      }
+    ],
+    "gt_details": [
+      {
+        "case_id": "B1_01_front_crack_00",
+        "gt_type": "crack",
+        "bbox_raw": [
+          311,
+          4,
+          54,
+          181
+        ],
+        "bbox_canvas": [
+          509,
+          52,
+          54,
+          182
+        ],
+        "p_narrow": [
+          0.0009,
+          0.9975,
+          0.0007,
+          0.0009
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.0062,
+          0.9894,
+          0.0017,
+          0.0026
+        ],
+        "pred_exp": "crack",
+        "defect_preserved": true,
+        "correct_class_narrow": true,
+        "correct_class_exp": true
+      },
+      {
+        "case_id": "B1_02_back_crack_00",
+        "gt_type": "crack",
+        "bbox_raw": [
+          272,
+          458,
+          191,
+          121
+        ],
+        "bbox_canvas": [
+          471,
+          506,
+          191,
+          121
+        ],
+        "p_narrow": [
+          0.2402,
+          0.03,
+          0.0451,
+          0.6847
+        ],
+        "pred_narrow": "stain",
+        "p_exp": [
+          0.8371,
+          0.0323,
+          0.0278,
+          0.1029
+        ],
+        "pred_exp": "normal",
+        "defect_preserved": false,
+        "correct_class_narrow": false,
+        "correct_class_exp": false
+      },
+      {
+        "case_id": "B5_01_front_crack_00",
+        "gt_type": "crack",
+        "bbox_raw": [
+          330,
+          4,
+          49,
+          177
+        ],
+        "bbox_canvas": [
+          500,
+          52,
+          49,
+          179
+        ],
+        "p_narrow": [
+          0.001,
+          0.9974,
+          0.0007,
+          0.0008
+        ],
+        "pred_narrow": "crack",
+        "p_exp": [
+          0.0021,
+          0.9957,
+          0.001,
+          0.0012
+        ],
+        "pred_exp": "crack",
+        "defect_preserved": true,
+        "correct_class_narrow": true,
+        "correct_class_exp": true
+      },
+      {
+        "case_id": "B10_01_front_crack_00",
+        "gt_type": "crack",
+        "bbox_raw": [
+          307,
+          386,
+          187,
+          118
+        ],
+        "bbox_canvas": [
+          531,
+          438,
+          189,
+          119
+        ],
+        "p_narrow": [
+          0.9312,
+          0.0464,
+          0.0111,
+          0.0114
+        ],
+        "pred_narrow": "normal",
+        "p_exp": [
+          0.9394,
+          0.0376,
+          0.0113,
+          0.0117
+        ],
+        "pred_exp": "normal",
+        "defect_preserved": false,
+        "correct_class_narrow": false,
+        "correct_class_exp": false
+      },
+      {
+        "case_id": "B1_01_front_chip_00",
+        "gt_type": "chip",
+        "bbox_raw": [
+          358,
+          5,
+          44,
+          34
+        ],
+        "bbox_canvas": [
+          557,
+          53,
+          44,
+          34
+        ],
+        "p_narrow": [
+          0.0003,
+          0.0011,
+          0.9981,
+          0.0005
+        ],
+        "pred_narrow": "chip",
+        "p_exp": [
+          0.0016,
+          0.0029,
+          0.9947,
+          0.0008
+        ],
+        "pred_exp": "chip",
+        "defect_preserved": true,
+        "correct_class_narrow": true,
+        "correct_class_exp": true
+      },
+      {
+        "case_id": "B1_03_left_chip_01",
+        "gt_type": "chip",
+        "bbox_raw": [
+          365,
+          5,
+          40,
+          31
+        ],
+        "bbox_canvas": [
+          565,
+          53,
+          40,
+          31
+        ],
+        "p_narrow": [
+          0.0104,
+          0.1192,
+          0.8677,
+          0.0027
+        ],
+        "pred_narrow": "chip",
+        "p_exp": [
+          0.0105,
+          0.974,
+          0.0122,
+          0.0034
+        ],
+        "pred_exp": "crack",
+        "defect_preserved": true,
+        "correct_class_narrow": true,
+        "correct_class_exp": false
+      },
+      {
+        "case_id": "B1_01_front_chip_01",
+        "gt_type": "chip",
+        "bbox_raw": [
+          395,
+          495,
+          45,
+          35
+        ],
+        "bbox_canvas": [
+          594,
+          545,
+          45,
+          35
+        ],
+        "p_narrow": [
+          0.0231,
+          0.1168,
+          0.852,
+          0.0081
+        ],
+        "pred_narrow": "chip",
+        "p_exp": [
+          0.9605,
+          0.0246,
+          0.0102,
+          0.0046
+        ],
+        "pred_exp": "normal",
+        "defect_preserved": false,
+        "correct_class_narrow": true,
+        "correct_class_exp": false
+      },
+      {
+        "case_id": "B10_01_front_chip_00",
+        "gt_type": "chip",
+        "bbox_raw": [
+          292,
+          357,
+          37,
+          27
+        ],
+        "bbox_canvas": [
+          516,
+          408,
+          37,
+          27
+        ],
+        "p_narrow": [
+          0.0003,
+          0.0004,
+          0.9979,
+          0.0013
+        ],
+        "pred_narrow": "chip",
+        "p_exp": [
+          0.9725,
+          0.0092,
+          0.0096,
+          0.0087
+        ],
+        "pred_exp": "normal",
+        "defect_preserved": false,
+        "correct_class_narrow": true,
+        "correct_class_exp": false
+      },
+      {
+        "case_id": "B1_02_back_chip_01",
+        "gt_type": "chip",
+        "bbox_raw": [
+          58,
+          784,
+          33,
+          40
+        ],
+        "bbox_canvas": [
+          257,
+          833,
+          33,
+          40
+        ],
+        "p_narrow": [
+          0.0006,
+          0.0006,
+          0.9983,
+          0.0006
+        ],
+        "pred_narrow": "chip",
+        "p_exp": [
+          0.0016,
+          0.0009,
+          0.9967,
+          0.0008
+        ],
+        "pred_exp": "chip",
+        "defect_preserved": true,
+        "correct_class_narrow": true,
+        "correct_class_exp": true
+      },
+      {
+        "case_id": "B10_01_front_chip_01",
+        "gt_type": "chip",
+        "bbox_raw": [
+          442,
+          779,
+          40,
+          40
+        ],
+        "bbox_canvas": [
+          667,
+          835,
+          40,
+          40
+        ],
+        "p_narrow": [
+          0.0004,
+          0.0004,
+          0.9986,
+          0.0006
+        ],
+        "pred_narrow": "chip",
+        "p_exp": [
+          0.0004,
+          0.0005,
+          0.9979,
+          0.0012
+        ],
+        "pred_exp": "chip",
+        "defect_preserved": true,
+        "correct_class_narrow": true,
+        "correct_class_exp": true
+      },
+      {
+        "case_id": "B1_01_front_stain_00",
+        "gt_type": "stain",
+        "bbox_raw": [
+          314,
+          416,
+          85,
+          75
+        ],
+        "bbox_canvas": [
+          512,
+          466,
+          85,
+          75
+        ],
+        "p_narrow": [
+          0.0012,
+          0.0004,
+          0.0009,
+          0.9975
+        ],
+        "pred_narrow": "stain",
+        "p_exp": [
+          0.2679,
+          0.0164,
+          0.0151,
+          0.7005
+        ],
+        "pred_exp": "stain",
+        "defect_preserved": true,
+        "correct_class_narrow": true,
+        "correct_class_exp": true
+      },
+      {
+        "case_id": "B5_01_front_stain_00",
+        "gt_type": "stain",
+        "bbox_raw": [
+          381,
+          435,
+          70,
+          70
+        ],
+        "bbox_canvas": [
+          551,
+          487,
+          71,
+          71
+        ],
+        "p_narrow": [
+          0.0038,
+          0.0005,
+          0.0136,
+          0.9821
+        ],
+        "pred_narrow": "stain",
+        "p_exp": [
+          0.8752,
+          0.0098,
+          0.013,
+          0.102
+        ],
+        "pred_exp": "normal",
+        "defect_preserved": false,
+        "correct_class_narrow": true,
+        "correct_class_exp": false
+      },
+      {
+        "case_id": "B14_01_front_stain_00",
+        "gt_type": "stain",
+        "bbox_raw": [
+          333,
+          533,
+          80,
+          67
+        ],
+        "bbox_canvas": [
+          484,
+          586,
+          81,
+          68
+        ],
+        "p_narrow": [
+          0.0009,
+          0.0002,
+          0.0014,
+          0.9975
+        ],
+        "pred_narrow": "stain",
+        "p_exp": [
+          0.1332,
+          0.0024,
+          0.015,
+          0.8494
+        ],
+        "pred_exp": "stain",
+        "defect_preserved": true,
+        "correct_class_narrow": true,
+        "correct_class_exp": true
+      },
+      {
+        "case_id": "B10_01_front_stain_00",
+        "gt_type": "stain",
+        "bbox_raw": [
+          186,
+          392,
+          82,
+          69
+        ],
+        "bbox_canvas": [
+          409,
+          444,
+          83,
+          70
+        ],
+        "p_narrow": [
+          0.0083,
+          0.0004,
+          0.0028,
+          0.9886
+        ],
+        "pred_narrow": "stain",
+        "p_exp": [
+          0.9473,
+          0.0096,
+          0.0178,
+          0.0253
+        ],
+        "pred_exp": "normal",
+        "defect_preserved": false,
+        "correct_class_narrow": true,
+        "correct_class_exp": false
+      }
+    ]
+  },
+  "task_c_crack_override": {
+    "fp_analysis": [
+      {
+        "case_id": "intact_01_B1_front",
+        "fp_index": 0,
+        "bbox_canvas": [
+          297,
+          382,
+          114,
+          66
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "triggers_rule": false,
+        "max_delta_sobel": 138.9,
+        "max_sobel_return": 624.8,
+        "max_sobel_reference": 649.0,
+        "min_dL": -12.0,
+        "p05_dL": -2.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_01_B1_front",
+        "fp_index": 1,
+        "bbox_canvas": [
+          650,
+          364,
+          88,
+          62
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "triggers_rule": false,
+        "max_delta_sobel": 87.7,
+        "max_sobel_return": 496.4,
+        "max_sobel_reference": 557.3,
+        "min_dL": -16.0,
+        "p05_dL": -2.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_01_B1_front",
+        "fp_index": 2,
+        "bbox_canvas": [
+          654,
+          272,
+          32,
+          24
+        ],
+        "assigned_cat": "chip",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CHIP",
+        "triggers_rule": false,
+        "max_delta_sobel": 52.6,
+        "max_sobel_return": 56.6,
+        "max_sobel_reference": 11.4,
+        "min_dL": -3.0,
+        "p05_dL": 0.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_01_B1_front",
+        "fp_index": 3,
+        "bbox_canvas": [
+          639,
+          417,
+          19,
+          24
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "triggers_rule": false,
+        "max_delta_sobel": 105.8,
+        "max_sobel_return": 581.1,
+        "max_sobel_reference": 552.8,
+        "min_dL": -15.0,
+        "p05_dL": -4.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_01_B1_front",
+        "fp_index": 4,
+        "bbox_canvas": [
+          407,
+          425,
+          10,
+          7
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "triggers_rule": false,
+        "max_delta_sobel": 92.0,
+        "max_sobel_return": 402.0,
+        "max_sobel_reference": 407.2,
+        "min_dL": -5.0,
+        "p05_dL": -4.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_01_B1_front",
+        "fp_index": 5,
+        "bbox_canvas": [
+          280,
+          248,
+          8,
+          15
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 472.6,
+        "max_sobel_return": 587.2,
+        "max_sobel_reference": 442.3,
+        "min_dL": -60.0,
+        "p05_dL": -52.0,
+        "max_groove_len": 8
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 0,
+        "bbox_canvas": [
+          372,
+          395,
+          68,
+          76
+        ],
+        "assigned_cat": "chip",
+        "decision_path": "PHYSICAL_CHIP_MATERIAL_LOSS",
+        "triggers_rule": true,
+        "max_delta_sobel": 222.3,
+        "max_sobel_return": 533.5,
+        "max_sobel_reference": 558.4,
+        "min_dL": -20.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 1,
+        "bbox_canvas": [
+          294,
+          273,
+          32,
+          24
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "DINO_HIGH_CONFIDENCE_STAIN",
+        "triggers_rule": false,
+        "max_delta_sobel": 73.5,
+        "max_sobel_return": 83.0,
+        "max_sobel_reference": 16.6,
+        "min_dL": -1.0,
+        "p05_dL": 0.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 2,
+        "bbox_canvas": [
+          433,
+          366,
+          32,
+          29
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "triggers_rule": false,
+        "max_delta_sobel": 114.8,
+        "max_sobel_return": 484.0,
+        "max_sobel_reference": 466.0,
+        "min_dL": -12.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 3,
+        "bbox_canvas": [
+          432,
+          334,
+          23,
+          19
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "triggers_rule": false,
+        "max_delta_sobel": 98.0,
+        "max_sobel_return": 458.9,
+        "max_sobel_reference": 415.8,
+        "min_dL": -7.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 4,
+        "bbox_canvas": [
+          644,
+          392,
+          20,
+          17
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "triggers_rule": false,
+        "max_delta_sobel": 108.0,
+        "max_sobel_return": 498.1,
+        "max_sobel_reference": 527.0,
+        "min_dL": -6.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 5,
+        "bbox_canvas": [
+          615,
+          424,
+          23,
+          18
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "triggers_rule": false,
+        "max_delta_sobel": 129.4,
+        "max_sobel_return": 470.9,
+        "max_sobel_reference": 417.4,
+        "min_dL": -13.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 6,
+        "bbox_canvas": [
+          654,
+          411,
+          12,
+          18
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "triggers_rule": false,
+        "max_delta_sobel": 146.8,
+        "max_sobel_return": 274.1,
+        "max_sobel_reference": 306.8,
+        "min_dL": -8.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 7,
+        "bbox_canvas": [
+          612,
+          401,
+          18,
+          14
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "triggers_rule": false,
+        "max_delta_sobel": 98.3,
+        "max_sobel_return": 499.2,
+        "max_sobel_reference": 442.2,
+        "min_dL": -12.0,
+        "p05_dL": -4.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 8,
+        "bbox_canvas": [
+          689,
+          499,
+          8,
+          10
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "triggers_rule": false,
+        "max_delta_sobel": 84.4,
+        "max_sobel_return": 444.3,
+        "max_sobel_reference": 458.7,
+        "min_dL": -6.0,
+        "p05_dL": -4.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 9,
+        "bbox_canvas": [
+          752,
+          794,
+          19,
+          38
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 418.5,
+        "max_sobel_return": 486.4,
+        "max_sobel_reference": 453.0,
+        "min_dL": -8.0,
+        "p05_dL": -5.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 10,
+        "bbox_canvas": [
+          228,
+          699,
+          9,
+          35
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 514.5,
+        "max_sobel_return": 413.9,
+        "max_sobel_reference": 523.3,
+        "min_dL": -8.0,
+        "p05_dL": -2.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 11,
+        "bbox_canvas": [
+          349,
+          117,
+          46,
+          47
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 475.3,
+        "max_sobel_return": 439.3,
+        "max_sobel_reference": 482.4,
+        "min_dL": -12.0,
+        "p05_dL": -5.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 12,
+        "bbox_canvas": [
+          742,
+          269,
+          11,
+          23
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 438.8,
+        "max_sobel_return": 407.9,
+        "max_sobel_reference": 478.4,
+        "min_dL": -11.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 13,
+        "bbox_canvas": [
+          215,
+          552,
+          2,
+          18
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 310.3,
+        "max_sobel_return": 389.1,
+        "max_sobel_reference": 106.7,
+        "min_dL": -6.0,
+        "p05_dL": -6.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 14,
+        "bbox_canvas": [
+          807,
+          505,
+          3,
+          22
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 367.2,
+        "max_sobel_return": 370.3,
+        "max_sobel_reference": 391.2,
+        "min_dL": -7.0,
+        "p05_dL": -6.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 15,
+        "bbox_canvas": [
+          786,
+          391,
+          5,
+          19
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 418.4,
+        "max_sobel_return": 422.2,
+        "max_sobel_reference": 418.4,
+        "min_dL": -4.0,
+        "p05_dL": -2.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 16,
+        "bbox_canvas": [
+          720,
+          228,
+          15,
+          26
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 418.2,
+        "max_sobel_return": 411.2,
+        "max_sobel_reference": 442.7,
+        "min_dL": -5.0,
+        "p05_dL": -4.6,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 17,
+        "bbox_canvas": [
+          681,
+          894,
+          16,
+          7
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 355.4,
+        "max_sobel_return": 437.4,
+        "max_sobel_reference": 421.2,
+        "min_dL": -14.0,
+        "p05_dL": -3.5,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 18,
+        "bbox_canvas": [
+          698,
+          884,
+          15,
+          10
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 350.2,
+        "max_sobel_return": 393.1,
+        "max_sobel_reference": 387.0,
+        "min_dL": -7.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 19,
+        "bbox_canvas": [
+          249,
+          771,
+          11,
+          26
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 514.2,
+        "max_sobel_return": 441.5,
+        "max_sobel_reference": 520.5,
+        "min_dL": -9.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 20,
+        "bbox_canvas": [
+          779,
+          755,
+          7,
+          19
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 358.4,
+        "max_sobel_return": 478.5,
+        "max_sobel_reference": 345.1,
+        "min_dL": -9.0,
+        "p05_dL": -5.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 21,
+        "bbox_canvas": [
+          223,
+          674,
+          5,
+          24
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "triggers_rule": true,
+        "max_delta_sobel": 425.2,
+        "max_sobel_return": 375.0,
+        "max_sobel_reference": 425.2,
+        "min_dL": -7.0,
+        "p05_dL": -2.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 22,
+        "bbox_canvas": [
+          796,
+          434,
+          5,
+          26
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 447.3,
+        "max_sobel_return": 381.0,
+        "max_sobel_reference": 447.3,
+        "min_dL": -15.0,
+        "p05_dL": -8.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 23,
+        "bbox_canvas": [
+          231,
+          407,
+          5,
+          21
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "DINO_HIGH_CONFIDENCE_STAIN",
+        "triggers_rule": true,
+        "max_delta_sobel": 446.6,
+        "max_sobel_return": 412.3,
+        "max_sobel_reference": 452.3,
+        "min_dL": -8.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 24,
+        "bbox_canvas": [
+          770,
+          339,
+          8,
+          23
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "triggers_rule": true,
+        "max_delta_sobel": 462.1,
+        "max_sobel_return": 400.6,
+        "max_sobel_reference": 480.0,
+        "min_dL": -8.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 25,
+        "bbox_canvas": [
+          763,
+          319,
+          7,
+          19
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "triggers_rule": true,
+        "max_delta_sobel": 431.8,
+        "max_sobel_return": 424.4,
+        "max_sobel_reference": 438.9,
+        "min_dL": -5.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_02_B1_back",
+        "fp_index": 26,
+        "bbox_canvas": [
+          753,
+          293,
+          7,
+          17
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 426.9,
+        "max_sobel_return": 372.1,
+        "max_sobel_reference": 464.0,
+        "min_dL": -5.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 0,
+        "bbox_canvas": [
+          435,
+          438,
+          59,
+          74
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "triggers_rule": false,
+        "max_delta_sobel": 101.1,
+        "max_sobel_return": 418.8,
+        "max_sobel_reference": 452.4,
+        "min_dL": -12.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 1,
+        "bbox_canvas": [
+          611,
+          312,
+          41,
+          55
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "triggers_rule": false,
+        "max_delta_sobel": 76.9,
+        "max_sobel_return": 403.8,
+        "max_sobel_reference": 414.2,
+        "min_dL": -10.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 2,
+        "bbox_canvas": [
+          306,
+          332,
+          47,
+          56
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "triggers_rule": false,
+        "max_delta_sobel": 101.8,
+        "max_sobel_return": 412.4,
+        "max_sobel_reference": 417.4,
+        "min_dL": -10.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 3,
+        "bbox_canvas": [
+          306,
+          873,
+          53,
+          52
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "DINO_HIGH_CONFIDENCE_STAIN",
+        "triggers_rule": true,
+        "max_delta_sobel": 892.8,
+        "max_sobel_return": 905.0,
+        "max_sobel_reference": 781.6,
+        "min_dL": -57.0,
+        "p05_dL": -1.0,
+        "max_groove_len": 1
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 4,
+        "bbox_canvas": [
+          466,
+          937,
+          169,
+          22
+        ],
+        "assigned_cat": "chip",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CHIP",
+        "triggers_rule": true,
+        "max_delta_sobel": 641.8,
+        "max_sobel_return": 916.8,
+        "max_sobel_reference": 581.2,
+        "min_dL": -79.0,
+        "p05_dL": -41.0,
+        "max_groove_len": 27
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 5,
+        "bbox_canvas": [
+          669,
+          874,
+          46,
+          55
+        ],
+        "assigned_cat": "chip",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CHIP",
+        "triggers_rule": true,
+        "max_delta_sobel": 690.7,
+        "max_sobel_return": 671.0,
+        "max_sobel_reference": 700.4,
+        "min_dL": -14.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 6,
+        "bbox_canvas": [
+          615,
+          287,
+          12,
+          19
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "triggers_rule": false,
+        "max_delta_sobel": 35.4,
+        "max_sobel_return": 190.2,
+        "max_sobel_reference": 189.6,
+        "min_dL": -6.0,
+        "p05_dL": -2.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 7,
+        "bbox_canvas": [
+          460,
+          430,
+          12,
+          13
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "triggers_rule": false,
+        "max_delta_sobel": 90.2,
+        "max_sobel_return": 180.2,
+        "max_sobel_reference": 220.0,
+        "min_dL": -6.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 8,
+        "bbox_canvas": [
+          578,
+          339,
+          21,
+          6
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "triggers_rule": false,
+        "max_delta_sobel": 51.5,
+        "max_sobel_return": 202.0,
+        "max_sobel_reference": 185.3,
+        "min_dL": -4.0,
+        "p05_dL": -2.8,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 9,
+        "bbox_canvas": [
+          694,
+          496,
+          7,
+          10
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "PHYSICAL_STAIN_CHROMATIC",
+        "triggers_rule": false,
+        "max_delta_sobel": 143.7,
+        "max_sobel_return": 509.0,
+        "max_sobel_reference": 560.4,
+        "min_dL": -6.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 10,
+        "bbox_canvas": [
+          458,
+          949,
+          11,
+          5
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 739.8,
+        "max_sobel_return": 904.4,
+        "max_sobel_reference": 550.1,
+        "min_dL": -90.0,
+        "p05_dL": -85.6,
+        "max_groove_len": 11
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 11,
+        "bbox_canvas": [
+          637,
+          928,
+          27,
+          10
+        ],
+        "assigned_cat": "chip",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CHIP",
+        "triggers_rule": true,
+        "max_delta_sobel": 653.8,
+        "max_sobel_return": 732.6,
+        "max_sobel_reference": 544.7,
+        "min_dL": -58.0,
+        "p05_dL": -36.0,
+        "max_groove_len": 5
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 12,
+        "bbox_canvas": [
+          215,
+          310,
+          14,
+          37
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "triggers_rule": true,
+        "max_delta_sobel": 337.1,
+        "max_sobel_return": 581.5,
+        "max_sobel_reference": 454.8,
+        "min_dL": -56.0,
+        "p05_dL": -30.0,
+        "max_groove_len": 2
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 13,
+        "bbox_canvas": [
+          775,
+          279,
+          10,
+          18
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 445.1,
+        "max_sobel_return": 655.8,
+        "max_sobel_reference": 388.0,
+        "min_dL": -81.0,
+        "p05_dL": -51.2,
+        "max_groove_len": 2
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 14,
+        "bbox_canvas": [
+          186,
+          440,
+          6,
+          40
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 313.5,
+        "max_sobel_return": 657.7,
+        "max_sobel_reference": 418.2,
+        "min_dL": -74.0,
+        "p05_dL": -50.0,
+        "max_groove_len": 5
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 15,
+        "bbox_canvas": [
+          677,
+          148,
+          20,
+          20
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "triggers_rule": true,
+        "max_delta_sobel": 518.9,
+        "max_sobel_return": 689.4,
+        "max_sobel_reference": 466.7,
+        "min_dL": -67.0,
+        "p05_dL": -43.0,
+        "max_groove_len": 11
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 16,
+        "bbox_canvas": [
+          739,
+          218,
+          13,
+          19
+        ],
+        "assigned_cat": "chip",
+        "decision_path": "PHYSICAL_CHIP_MATERIAL_LOSS",
+        "triggers_rule": true,
+        "max_delta_sobel": 358.0,
+        "max_sobel_return": 594.1,
+        "max_sobel_reference": 437.0,
+        "min_dL": -61.0,
+        "p05_dL": -28.0,
+        "max_groove_len": 1
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 17,
+        "bbox_canvas": [
+          643,
+          935,
+          17,
+          7
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "DINO_HIGH_CONFIDENCE_STAIN",
+        "triggers_rule": true,
+        "max_delta_sobel": 564.3,
+        "max_sobel_return": 720.4,
+        "max_sobel_reference": 564.3,
+        "min_dL": -51.0,
+        "p05_dL": -3.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 18,
+        "bbox_canvas": [
+          190,
+          635,
+          7,
+          29
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "DINO_HIGH_CONFIDENCE_STAIN",
+        "triggers_rule": true,
+        "max_delta_sobel": 484.2,
+        "max_sobel_return": 662.0,
+        "max_sobel_reference": 378.4,
+        "min_dL": -84.0,
+        "p05_dL": -65.7,
+        "max_groove_len": 16
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 19,
+        "bbox_canvas": [
+          759,
+          249,
+          10,
+          16
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "triggers_rule": true,
+        "max_delta_sobel": 435.9,
+        "max_sobel_return": 627.0,
+        "max_sobel_reference": 423.6,
+        "min_dL": -61.0,
+        "p05_dL": -39.0,
+        "max_groove_len": 4
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 20,
+        "bbox_canvas": [
+          283,
+          197,
+          10,
+          14
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "triggers_rule": true,
+        "max_delta_sobel": 343.4,
+        "max_sobel_return": 633.9,
+        "max_sobel_reference": 515.9,
+        "min_dL": -42.0,
+        "p05_dL": -29.0,
+        "max_groove_len": 1
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 21,
+        "bbox_canvas": [
+          810,
+          363,
+          8,
+          28
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "PHYSICAL_CRACK_FRACTURE",
+        "triggers_rule": true,
+        "max_delta_sobel": 426.6,
+        "max_sobel_return": 609.7,
+        "max_sobel_reference": 417.9,
+        "min_dL": -47.0,
+        "p05_dL": -32.8,
+        "max_groove_len": 3
+      },
+      {
+        "case_id": "intact_05_B5_front",
+        "fp_index": 22,
+        "bbox_canvas": [
+          318,
+          153,
+          15,
+          15
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "triggers_rule": true,
+        "max_delta_sobel": 362.9,
+        "max_sobel_return": 614.7,
+        "max_sobel_reference": 445.5,
+        "min_dL": -48.0,
+        "p05_dL": -25.8,
+        "max_groove_len": 6
+      },
+      {
+        "case_id": "intact_09_B14_front",
+        "fp_index": 0,
+        "bbox_canvas": [
+          349,
+          800,
+          43,
+          33
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "DINO_HIGH_CONFIDENCE_STAIN",
+        "triggers_rule": true,
+        "max_delta_sobel": 837.0,
+        "max_sobel_return": 733.5,
+        "max_sobel_reference": 879.0,
+        "min_dL": -80.0,
+        "p05_dL": -19.1,
+        "max_groove_len": 2
+      },
+      {
+        "case_id": "intact_09_B14_front",
+        "fp_index": 1,
+        "bbox_canvas": [
+          431,
+          841,
+          31,
+          10
+        ],
+        "assigned_cat": "crack",
+        "decision_path": "DINO_HIGH_CONFIDENCE_CRACK",
+        "triggers_rule": true,
+        "max_delta_sobel": 573.9,
+        "max_sobel_return": 254.0,
+        "max_sobel_reference": 592.3,
+        "min_dL": -13.0,
+        "p05_dL": 0.0,
+        "max_groove_len": 0
+      },
+      {
+        "case_id": "intact_09_B14_front",
+        "fp_index": 2,
+        "bbox_canvas": [
+          538,
+          798,
+          14,
+          12
+        ],
+        "assigned_cat": "stain",
+        "decision_path": "DINO_HIGH_CONFIDENCE_STAIN",
+        "triggers_rule": true,
+        "max_delta_sobel": 202.6,
+        "max_sobel_return": 210.2,
+        "max_sobel_reference": 13.3,
+        "min_dL": -24.0,
+        "p05_dL": -8.0,
+        "max_groove_len": 0
+      }
+    ],
+    "crack_gt_analysis": [
+      {
+        "case_id": "B1_01_front_crack_00",
+        "bbox_canvas": [
+          509,
+          52,
+          54,
+          182
+        ],
+        "max_delta_sobel": 900.9,
+        "max_sobel_return": 936.7,
+        "max_sobel_reference": 513.1,
+        "min_dL": -179.0,
+        "p05_dL": -129.0,
+        "max_groove_len": 508
+      },
+      {
+        "case_id": "B1_02_back_crack_00",
+        "bbox_canvas": [
+          471,
+          506,
+          191,
+          121
+        ],
+        "max_delta_sobel": 927.5,
+        "max_sobel_return": 927.5,
+        "max_sobel_reference": 728.1,
+        "min_dL": -199.0,
+        "p05_dL": -8.0,
+        "max_groove_len": 373
+      },
+      {
+        "case_id": "B5_01_front_crack_00",
+        "bbox_canvas": [
+          500,
+          52,
+          49,
+          179
+        ],
+        "max_delta_sobel": 872.0,
+        "max_sobel_return": 874.0,
+        "max_sobel_reference": 508.3,
+        "min_dL": -203.0,
+        "p05_dL": -128.0,
+        "max_groove_len": 386
+      },
+      {
+        "case_id": "B10_01_front_crack_00",
+        "bbox_canvas": [
+          531,
+          438,
+          189,
+          119
+        ],
+        "max_delta_sobel": 931.9,
+        "max_sobel_return": 935.9,
+        "max_sobel_reference": 611.3,
+        "min_dL": -210.0,
+        "p05_dL": -4.0,
+        "max_groove_len": 516
+      }
+    ]
+  },
+  "task_d_controlled_combinations": {
+    "1_baseline_v2": {
+      "config": "1_baseline_v2",
+      "normal_stats": {
+        "tn": 1,
+        "fp_images": 4,
+        "total_fp_boxes": 59,
+        "fpr": 80.0
+      },
+      "metrics": {
+        "crack": {
+          "tp_strict": 2,
+          "tp_proximity_only": 0,
+          "tp_total": 2,
+          "fp": 69,
+          "fn": 0,
+          "misclassified": 2,
+          "strict": {
+            "precision": 2.82,
+            "recall": 50.0,
+            "f1": 0.0534
+          },
+          "total_tp": {
+            "precision": 2.82,
+            "recall": 50.0,
+            "f1": 0.0534
+          }
+        },
+        "chip": {
+          "tp_strict": 2,
+          "tp_proximity_only": 1,
+          "tp_total": 3,
+          "fp": 49,
+          "fn": 3,
+          "misclassified": 0,
+          "strict": {
+            "precision": 3.92,
+            "recall": 33.33,
+            "f1": 0.0701
+          },
+          "total_tp": {
+            "precision": 5.77,
+            "recall": 50.0,
+            "f1": 0.1035
+          }
+        },
+        "stain": {
+          "tp_strict": 3,
+          "tp_proximity_only": 0,
+          "tp_total": 3,
+          "fp": 94,
+          "fn": 1,
+          "misclassified": 0,
+          "strict": {
+            "precision": 3.09,
+            "recall": 75.0,
+            "f1": 0.0594
+          },
+          "total_tp": {
+            "precision": 3.09,
+            "recall": 75.0,
+            "f1": 0.0594
+          }
+        }
+      },
+      "macro_f1_strict": 0.061,
+      "macro_f1_all_tp": 0.0721,
+      "case_records": [
+        {
+          "id": "intact_01_B1_front",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 6,
+          "status": "FP (6 boxes)"
+        },
+        {
+          "id": "intact_02_B1_back",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 27,
+          "status": "FP (27 boxes)"
+        },
+        {
+          "id": "intact_05_B5_front",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 23,
+          "status": "FP (23 boxes)"
+        },
+        {
+          "id": "intact_09_B14_front",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 3,
+          "status": "FP (3 boxes)"
+        },
+        {
+          "id": "intact_17_B22_front",
+          "gt_type": "normal",
+          "is_damaged": false,
+          "defects_count": 0,
+          "status": "TN"
+        },
+        {
+          "id": "B1_01_front_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 5,
+          "status": "TP_STRICT (IoU=0.881, d=1.4px)"
+        },
+        {
+          "id": "B1_02_back_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 9,
+          "status": "MISCLASSIFIED as stain (IoU=0.950, d=1.8px)"
+        },
+        {
+          "id": "B5_01_front_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 21,
+          "status": "TP_STRICT (IoU=0.876, d=0.5px)"
+        },
+        {
+          "id": "B10_01_front_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 13,
+          "status": "MISCLASSIFIED as chip (IoU=0.965, d=1.1px)"
+        },
+        {
+          "id": "B1_01_front_chip_00",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 5,
+          "status": "TP_PROXIMITY_ONLY (IoU=0.054, d=15.2px)"
+        },
+        {
+          "id": "B1_03_left_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 4,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B1_01_front_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 5,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B10_01_front_chip_00",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 12,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B1_02_back_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 9,
+          "status": "TP_STRICT (IoU=0.606, d=1.0px)"
+        },
+        {
+          "id": "B10_01_front_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 13,
+          "status": "TP_STRICT (IoU=0.297, d=7.4px)"
+        },
+        {
+          "id": "B1_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 6,
+          "status": "TP_STRICT (IoU=0.832, d=0.7px)"
+        },
+        {
+          "id": "B5_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 19,
+          "status": "TP_STRICT (IoU=0.784, d=0.0px)"
+        },
+        {
+          "id": "B14_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 33,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B10_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 13,
+          "status": "TP_STRICT (IoU=0.798, d=0.0px)"
+        }
+      ]
+    },
+    "2_option_e": {
+      "config": "2_option_e",
+      "normal_stats": {
+        "tn": 1,
+        "fp_images": 4,
+        "total_fp_boxes": 56,
+        "fpr": 80.0
+      },
+      "metrics": {
+        "crack": {
+          "tp_strict": 2,
+          "tp_proximity_only": 0,
+          "tp_total": 2,
+          "fp": 66,
+          "fn": 0,
+          "misclassified": 2,
+          "strict": {
+            "precision": 2.94,
+            "recall": 50.0,
+            "f1": 0.0555
+          },
+          "total_tp": {
+            "precision": 2.94,
+            "recall": 50.0,
+            "f1": 0.0555
+          }
+        },
+        "chip": {
+          "tp_strict": 2,
+          "tp_proximity_only": 1,
+          "tp_total": 3,
+          "fp": 49,
+          "fn": 3,
+          "misclassified": 0,
+          "strict": {
+            "precision": 3.92,
+            "recall": 33.33,
+            "f1": 0.0701
+          },
+          "total_tp": {
+            "precision": 5.77,
+            "recall": 50.0,
+            "f1": 0.1035
+          }
+        },
+        "stain": {
+          "tp_strict": 3,
+          "tp_proximity_only": 0,
+          "tp_total": 3,
+          "fp": 94,
+          "fn": 1,
+          "misclassified": 0,
+          "strict": {
+            "precision": 3.09,
+            "recall": 75.0,
+            "f1": 0.0594
+          },
+          "total_tp": {
+            "precision": 3.09,
+            "recall": 75.0,
+            "f1": 0.0594
+          }
+        }
+      },
+      "macro_f1_strict": 0.0617,
+      "macro_f1_all_tp": 0.0728,
+      "case_records": [
+        {
+          "id": "intact_01_B1_front",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 6,
+          "status": "FP (6 boxes)"
+        },
+        {
+          "id": "intact_02_B1_back",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 24,
+          "status": "FP (24 boxes)"
+        },
+        {
+          "id": "intact_05_B5_front",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 23,
+          "status": "FP (23 boxes)"
+        },
+        {
+          "id": "intact_09_B14_front",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 3,
+          "status": "FP (3 boxes)"
+        },
+        {
+          "id": "intact_17_B22_front",
+          "gt_type": "normal",
+          "is_damaged": false,
+          "defects_count": 0,
+          "status": "TN"
+        },
+        {
+          "id": "B1_01_front_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 5,
+          "status": "TP_STRICT (IoU=0.881, d=1.4px)"
+        },
+        {
+          "id": "B1_02_back_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 9,
+          "status": "MISCLASSIFIED as stain (IoU=0.950, d=1.8px)"
+        },
+        {
+          "id": "B5_01_front_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 21,
+          "status": "TP_STRICT (IoU=0.876, d=0.5px)"
+        },
+        {
+          "id": "B10_01_front_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 13,
+          "status": "MISCLASSIFIED as chip (IoU=0.965, d=1.1px)"
+        },
+        {
+          "id": "B1_01_front_chip_00",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 5,
+          "status": "TP_PROXIMITY_ONLY (IoU=0.054, d=15.2px)"
+        },
+        {
+          "id": "B1_03_left_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 4,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B1_01_front_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 5,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B10_01_front_chip_00",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 12,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B1_02_back_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 9,
+          "status": "TP_STRICT (IoU=0.606, d=1.0px)"
+        },
+        {
+          "id": "B10_01_front_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 13,
+          "status": "TP_STRICT (IoU=0.297, d=7.4px)"
+        },
+        {
+          "id": "B1_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 6,
+          "status": "TP_STRICT (IoU=0.832, d=0.7px)"
+        },
+        {
+          "id": "B5_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 19,
+          "status": "TP_STRICT (IoU=0.784, d=0.0px)"
+        },
+        {
+          "id": "B14_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 33,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B10_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 13,
+          "status": "TP_STRICT (IoU=0.798, d=0.0px)"
+        }
+      ]
+    },
+    "3_option_e_plus_context_exp": {
+      "config": "3_option_e_plus_context_exp",
+      "normal_stats": {
+        "tn": 1,
+        "fp_images": 4,
+        "total_fp_boxes": 39,
+        "fpr": 80.0
+      },
+      "metrics": {
+        "crack": {
+          "tp_strict": 2,
+          "tp_proximity_only": 0,
+          "tp_total": 2,
+          "fp": 49,
+          "fn": 0,
+          "misclassified": 2,
+          "strict": {
+            "precision": 3.92,
+            "recall": 50.0,
+            "f1": 0.0727
+          },
+          "total_tp": {
+            "precision": 3.92,
+            "recall": 50.0,
+            "f1": 0.0727
+          }
+        },
+        "chip": {
+          "tp_strict": 2,
+          "tp_proximity_only": 1,
+          "tp_total": 3,
+          "fp": 25,
+          "fn": 3,
+          "misclassified": 0,
+          "strict": {
+            "precision": 7.41,
+            "recall": 33.33,
+            "f1": 0.1212
+          },
+          "total_tp": {
+            "precision": 10.71,
+            "recall": 50.0,
+            "f1": 0.1764
+          }
+        },
+        "stain": {
+          "tp_strict": 3,
+          "tp_proximity_only": 0,
+          "tp_total": 3,
+          "fp": 117,
+          "fn": 1,
+          "misclassified": 0,
+          "strict": {
+            "precision": 2.5,
+            "recall": 75.0,
+            "f1": 0.0484
+          },
+          "total_tp": {
+            "precision": 2.5,
+            "recall": 75.0,
+            "f1": 0.0484
+          }
+        }
+      },
+      "macro_f1_strict": 0.0808,
+      "macro_f1_all_tp": 0.0992,
+      "case_records": [
+        {
+          "id": "intact_01_B1_front",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 5,
+          "status": "FP (5 boxes)"
+        },
+        {
+          "id": "intact_02_B1_back",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 8,
+          "status": "FP (8 boxes)"
+        },
+        {
+          "id": "intact_05_B5_front",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 23,
+          "status": "FP (23 boxes)"
+        },
+        {
+          "id": "intact_09_B14_front",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 3,
+          "status": "FP (3 boxes)"
+        },
+        {
+          "id": "intact_17_B22_front",
+          "gt_type": "normal",
+          "is_damaged": false,
+          "defects_count": 0,
+          "status": "TN"
+        },
+        {
+          "id": "B1_01_front_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 5,
+          "status": "TP_STRICT (IoU=0.881, d=1.4px)"
+        },
+        {
+          "id": "B1_02_back_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 9,
+          "status": "MISCLASSIFIED as stain (IoU=0.950, d=1.8px)"
+        },
+        {
+          "id": "B5_01_front_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 21,
+          "status": "TP_STRICT (IoU=0.876, d=0.5px)"
+        },
+        {
+          "id": "B10_01_front_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 13,
+          "status": "MISCLASSIFIED as chip (IoU=0.965, d=1.1px)"
+        },
+        {
+          "id": "B1_01_front_chip_00",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 5,
+          "status": "TP_PROXIMITY_ONLY (IoU=0.054, d=15.2px)"
+        },
+        {
+          "id": "B1_03_left_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 4,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B1_01_front_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 5,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B10_01_front_chip_00",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 12,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B1_02_back_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 8,
+          "status": "TP_STRICT (IoU=0.606, d=1.0px)"
+        },
+        {
+          "id": "B10_01_front_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 13,
+          "status": "TP_STRICT (IoU=0.297, d=7.4px)"
+        },
+        {
+          "id": "B1_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 6,
+          "status": "TP_STRICT (IoU=0.832, d=0.7px)"
+        },
+        {
+          "id": "B5_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 19,
+          "status": "TP_STRICT (IoU=0.784, d=0.0px)"
+        },
+        {
+          "id": "B14_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 33,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B10_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 13,
+          "status": "TP_STRICT (IoU=0.798, d=0.0px)"
+        }
+      ]
+    },
+    "4_option_e_plus_verified_crack_override": {
+      "config": "4_option_e_plus_verified_crack_override",
+      "normal_stats": {
+        "tn": 1,
+        "fp_images": 4,
+        "total_fp_boxes": 56,
+        "fpr": 80.0
+      },
+      "metrics": {
+        "crack": {
+          "tp_strict": 2,
+          "tp_proximity_only": 0,
+          "tp_total": 2,
+          "fp": 62,
+          "fn": 0,
+          "misclassified": 2,
+          "strict": {
+            "precision": 3.12,
+            "recall": 50.0,
+            "f1": 0.0587
+          },
+          "total_tp": {
+            "precision": 3.12,
+            "recall": 50.0,
+            "f1": 0.0587
+          }
+        },
+        "chip": {
+          "tp_strict": 2,
+          "tp_proximity_only": 1,
+          "tp_total": 3,
+          "fp": 51,
+          "fn": 3,
+          "misclassified": 0,
+          "strict": {
+            "precision": 3.77,
+            "recall": 33.33,
+            "f1": 0.0677
+          },
+          "total_tp": {
+            "precision": 5.56,
+            "recall": 50.0,
+            "f1": 0.1001
+          }
+        },
+        "stain": {
+          "tp_strict": 3,
+          "tp_proximity_only": 0,
+          "tp_total": 3,
+          "fp": 96,
+          "fn": 1,
+          "misclassified": 0,
+          "strict": {
+            "precision": 3.03,
+            "recall": 75.0,
+            "f1": 0.0582
+          },
+          "total_tp": {
+            "precision": 3.03,
+            "recall": 75.0,
+            "f1": 0.0582
+          }
+        }
+      },
+      "macro_f1_strict": 0.0615,
+      "macro_f1_all_tp": 0.0723,
+      "case_records": [
+        {
+          "id": "intact_01_B1_front",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 6,
+          "status": "FP (6 boxes)"
+        },
+        {
+          "id": "intact_02_B1_back",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 24,
+          "status": "FP (24 boxes)"
+        },
+        {
+          "id": "intact_05_B5_front",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 23,
+          "status": "FP (23 boxes)"
+        },
+        {
+          "id": "intact_09_B14_front",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 3,
+          "status": "FP (3 boxes)"
+        },
+        {
+          "id": "intact_17_B22_front",
+          "gt_type": "normal",
+          "is_damaged": false,
+          "defects_count": 0,
+          "status": "TN"
+        },
+        {
+          "id": "B1_01_front_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 5,
+          "status": "TP_STRICT (IoU=0.881, d=1.4px)"
+        },
+        {
+          "id": "B1_02_back_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 9,
+          "status": "MISCLASSIFIED as stain (IoU=0.950, d=1.8px)"
+        },
+        {
+          "id": "B5_01_front_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 21,
+          "status": "TP_STRICT (IoU=0.876, d=0.5px)"
+        },
+        {
+          "id": "B10_01_front_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 13,
+          "status": "MISCLASSIFIED as chip (IoU=0.965, d=1.1px)"
+        },
+        {
+          "id": "B1_01_front_chip_00",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 5,
+          "status": "TP_PROXIMITY_ONLY (IoU=0.054, d=15.2px)"
+        },
+        {
+          "id": "B1_03_left_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 4,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B1_01_front_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 5,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B10_01_front_chip_00",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 12,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B1_02_back_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 9,
+          "status": "TP_STRICT (IoU=0.606, d=1.0px)"
+        },
+        {
+          "id": "B10_01_front_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 13,
+          "status": "TP_STRICT (IoU=0.297, d=7.4px)"
+        },
+        {
+          "id": "B1_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 6,
+          "status": "TP_STRICT (IoU=0.832, d=0.7px)"
+        },
+        {
+          "id": "B5_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 19,
+          "status": "TP_STRICT (IoU=0.784, d=0.0px)"
+        },
+        {
+          "id": "B14_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 33,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B10_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 13,
+          "status": "TP_STRICT (IoU=0.798, d=0.0px)"
+        }
+      ]
+    },
+    "5_option_e_all_combined": {
+      "config": "5_option_e_all_combined",
+      "normal_stats": {
+        "tn": 1,
+        "fp_images": 4,
+        "total_fp_boxes": 39,
+        "fpr": 80.0
+      },
+      "metrics": {
+        "crack": {
+          "tp_strict": 2,
+          "tp_proximity_only": 0,
+          "tp_total": 2,
+          "fp": 45,
+          "fn": 0,
+          "misclassified": 2,
+          "strict": {
+            "precision": 4.26,
+            "recall": 50.0,
+            "f1": 0.0785
+          },
+          "total_tp": {
+            "precision": 4.26,
+            "recall": 50.0,
+            "f1": 0.0785
+          }
+        },
+        "chip": {
+          "tp_strict": 2,
+          "tp_proximity_only": 1,
+          "tp_total": 3,
+          "fp": 27,
+          "fn": 3,
+          "misclassified": 0,
+          "strict": {
+            "precision": 6.9,
+            "recall": 33.33,
+            "f1": 0.1143
+          },
+          "total_tp": {
+            "precision": 10.0,
+            "recall": 50.0,
+            "f1": 0.1667
+          }
+        },
+        "stain": {
+          "tp_strict": 3,
+          "tp_proximity_only": 0,
+          "tp_total": 3,
+          "fp": 119,
+          "fn": 1,
+          "misclassified": 0,
+          "strict": {
+            "precision": 2.46,
+            "recall": 75.0,
+            "f1": 0.0476
+          },
+          "total_tp": {
+            "precision": 2.46,
+            "recall": 75.0,
+            "f1": 0.0476
+          }
+        }
+      },
+      "macro_f1_strict": 0.0801,
+      "macro_f1_all_tp": 0.0976,
+      "case_records": [
+        {
+          "id": "intact_01_B1_front",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 5,
+          "status": "FP (5 boxes)"
+        },
+        {
+          "id": "intact_02_B1_back",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 8,
+          "status": "FP (8 boxes)"
+        },
+        {
+          "id": "intact_05_B5_front",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 23,
+          "status": "FP (23 boxes)"
+        },
+        {
+          "id": "intact_09_B14_front",
+          "gt_type": "normal",
+          "is_damaged": true,
+          "defects_count": 3,
+          "status": "FP (3 boxes)"
+        },
+        {
+          "id": "intact_17_B22_front",
+          "gt_type": "normal",
+          "is_damaged": false,
+          "defects_count": 0,
+          "status": "TN"
+        },
+        {
+          "id": "B1_01_front_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 5,
+          "status": "TP_STRICT (IoU=0.881, d=1.4px)"
+        },
+        {
+          "id": "B1_02_back_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 9,
+          "status": "MISCLASSIFIED as stain (IoU=0.950, d=1.8px)"
+        },
+        {
+          "id": "B5_01_front_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 21,
+          "status": "TP_STRICT (IoU=0.876, d=0.5px)"
+        },
+        {
+          "id": "B10_01_front_crack_00",
+          "gt_type": "crack",
+          "is_damaged": true,
+          "defects_count": 13,
+          "status": "MISCLASSIFIED as chip (IoU=0.965, d=1.1px)"
+        },
+        {
+          "id": "B1_01_front_chip_00",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 5,
+          "status": "TP_PROXIMITY_ONLY (IoU=0.054, d=15.2px)"
+        },
+        {
+          "id": "B1_03_left_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 4,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B1_01_front_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 5,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B10_01_front_chip_00",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 12,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B1_02_back_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 8,
+          "status": "TP_STRICT (IoU=0.606, d=1.0px)"
+        },
+        {
+          "id": "B10_01_front_chip_01",
+          "gt_type": "chip",
+          "is_damaged": true,
+          "defects_count": 13,
+          "status": "TP_STRICT (IoU=0.297, d=7.4px)"
+        },
+        {
+          "id": "B1_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 6,
+          "status": "TP_STRICT (IoU=0.832, d=0.7px)"
+        },
+        {
+          "id": "B5_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 19,
+          "status": "TP_STRICT (IoU=0.784, d=0.0px)"
+        },
+        {
+          "id": "B14_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 33,
+          "status": "FN (MISSED)"
+        },
+        {
+          "id": "B10_01_front_stain_00",
+          "gt_type": "stain",
+          "is_damaged": true,
+          "defects_count": 13,
+          "status": "TP_STRICT (IoU=0.798, d=0.0px)"
+        }
+      ]
+    }
+  }
+}

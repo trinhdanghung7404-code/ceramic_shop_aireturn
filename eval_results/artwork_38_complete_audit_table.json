@@ -1,0 +1,762 @@
+[
+  {
+    "img": "intact_01_B1_front",
+    "cid": "PROP_7878",
+    "med_skel": 61.0,
+    "phi_135": 0.0072,
+    "orig_crack_raw": 0.9602,
+    "sim_crack_raw": 0.6156,
+    "fused_c0_crack": 0.9405,
+    "fused_c2_crack": 0.6668,
+    "other_scores_c2": {
+      "chip": 0.0474,
+      "stain": 0.0808,
+      "other": 0.0529
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "CONFIRMED_DEFECT",
+    "status_c2": "CONFIRMED_DEFECT",
+    "cat_c2": "CRACK",
+    "rule_c2": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+  },
+  {
+    "img": "intact_01_B1_front",
+    "cid": "PROP_6038",
+    "med_skel": 97.5,
+    "phi_135": 0.0759,
+    "orig_crack_raw": 0.6734,
+    "sim_crack_raw": 0.3566,
+    "fused_c0_crack": 0.7389,
+    "fused_c2_crack": 0.2973,
+    "other_scores_c2": {
+      "chip": 0.098,
+      "stain": 0.0708,
+      "other": 0.0854
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "CONFIRMED_DEFECT",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_01_B1_front",
+    "cid": "PROP_5342",
+    "med_skel": 84.0,
+    "phi_135": 0.0323,
+    "orig_crack_raw": 0.7424,
+    "sim_crack_raw": 0.4513,
+    "fused_c0_crack": 0.8107,
+    "fused_c2_crack": 0.4275,
+    "other_scores_c2": {
+      "chip": 0.0774,
+      "stain": 0.0754,
+      "other": 0.0999
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "CONFIRMED_DEFECT",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_01_B1_front",
+    "cid": "PROP_0282",
+    "med_skel": 90.0,
+    "phi_135": 0.0474,
+    "orig_crack_raw": 0.2936,
+    "sim_crack_raw": 0.0166,
+    "fused_c0_crack": 0.2247,
+    "fused_c2_crack": 0.0521,
+    "other_scores_c2": {
+      "chip": 0.1432,
+      "stain": 0.0727,
+      "other": 0.1566
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_01_B1_front",
+    "cid": "PROP_7177",
+    "med_skel": 79.0,
+    "phi_135": 0.0234,
+    "orig_crack_raw": 0.8323,
+    "sim_crack_raw": 0.4942,
+    "fused_c0_crack": 0.8801,
+    "fused_c2_crack": 0.4913,
+    "other_scores_c2": {
+      "chip": 0.079,
+      "stain": 0.0761,
+      "other": 0.0695
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "CONFIRMED_DEFECT",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_01_B1_front",
+    "cid": "PROP_2271",
+    "med_skel": 84.5,
+    "phi_135": 0.0334,
+    "orig_crack_raw": 0.3492,
+    "sim_crack_raw": 0.0117,
+    "fused_c0_crack": 0.2881,
+    "fused_c2_crack": 0.0507,
+    "other_scores_c2": {
+      "chip": 0.1124,
+      "stain": 0.0665,
+      "other": 0.2204
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_01_B1_front",
+    "cid": "PROP_6588",
+    "med_skel": 52.5,
+    "phi_135": 0.0041,
+    "orig_crack_raw": 0.6745,
+    "sim_crack_raw": 0.3564,
+    "fused_c0_crack": 0.7402,
+    "fused_c2_crack": 0.297,
+    "other_scores_c2": {
+      "chip": 0.0474,
+      "stain": 0.0763,
+      "other": 0.1379
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "CONFIRMED_DEFECT",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_01_B1_front",
+    "cid": "PROP_9567",
+    "med_skel": 106.5,
+    "phi_135": 0.1301,
+    "orig_crack_raw": 0.348,
+    "sim_crack_raw": 0.0455,
+    "fused_c0_crack": 0.2866,
+    "fused_c2_crack": 0.0614,
+    "other_scores_c2": {
+      "chip": 0.0617,
+      "stain": 0.0764,
+      "other": 0.22
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_01_B1_front",
+    "cid": "PROP_9307",
+    "med_skel": 75.0,
+    "phi_135": 0.018,
+    "orig_crack_raw": 0.3465,
+    "sim_crack_raw": 0.0063,
+    "fused_c0_crack": 0.2848,
+    "fused_c2_crack": 0.0492,
+    "other_scores_c2": {
+      "chip": 0.0879,
+      "stain": 0.0758,
+      "other": 0.1838
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_01_B1_front",
+    "cid": "PROP_9891",
+    "med_skel": 91.0,
+    "phi_135": 0.0505,
+    "orig_crack_raw": 0.3493,
+    "sim_crack_raw": 0.0177,
+    "fused_c0_crack": 0.2882,
+    "fused_c2_crack": 0.0525,
+    "other_scores_c2": {
+      "chip": 0.1091,
+      "stain": 0.0703,
+      "other": 0.1657
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_01_B1_front",
+    "cid": "PROP_3509",
+    "med_skel": 33.5,
+    "phi_135": 0.0012,
+    "orig_crack_raw": 0.0874,
+    "sim_crack_raw": 0.0004,
+    "fused_c0_crack": 0.0776,
+    "fused_c2_crack": 0.0475,
+    "other_scores_c2": {
+      "chip": 0.6746,
+      "stain": 0.1095,
+      "other": 0.2245
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "CONFIRMED_DEFECT",
+    "status_c2": "CONFIRMED_DEFECT",
+    "cat_c2": "CHIP",
+    "rule_c2": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+  },
+  {
+    "img": "intact_01_B1_front",
+    "cid": "PROP_9726",
+    "med_skel": 120.5,
+    "phi_135": 0.2755,
+    "orig_crack_raw": 0.348,
+    "sim_crack_raw": 0.0964,
+    "fused_c0_crack": 0.2866,
+    "fused_c2_crack": 0.0815,
+    "other_scores_c2": {
+      "chip": 0.1091,
+      "stain": 0.0758,
+      "other": 0.1631
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_10093",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0253,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0548,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.1644,
+      "stain": 0.0666,
+      "other": 0.1702
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_10152",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0266,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0552,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.1273,
+      "stain": 0.071,
+      "other": 0.2408
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_10070",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0253,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0548,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.1353,
+      "stain": 0.0728,
+      "other": 0.1485
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_1811",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.021,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0535,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.4118,
+      "stain": 0.0861,
+      "other": 0.2483
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_0544",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0201,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0532,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.5133,
+      "stain": 0.0861,
+      "other": 0.1569
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "CONFIRMED_DEFECT",
+    "status_c2": "CONFIRMED_DEFECT",
+    "cat_c2": "CHIP",
+    "rule_c2": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_6157",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0365,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0584,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.4912,
+      "stain": 0.0861,
+      "other": 0.1688
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_10013",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0183,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0526,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.4226,
+      "stain": 0.0728,
+      "other": 0.2405
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_0297",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0166,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0521,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.383,
+      "stain": 0.0815,
+      "other": 0.2531
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_9658",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0476,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0621,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.5133,
+      "stain": 0.0815,
+      "other": 0.1543
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "CONFIRMED_DEFECT",
+    "status_c2": "CONFIRMED_DEFECT",
+    "cat_c2": "CHIP",
+    "rule_c2": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_0157",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0191,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0529,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.2498,
+      "stain": 0.0728,
+      "other": 0.2774
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_1663",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.021,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0535,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.5133,
+      "stain": 0.0759,
+      "other": 0.1617
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "CONFIRMED_DEFECT",
+    "status_c2": "CONFIRMED_DEFECT",
+    "cat_c2": "CHIP",
+    "rule_c2": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_10095",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0174,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0524,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.1127,
+      "stain": 0.0861,
+      "other": 0.2381
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_0220",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0174,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0524,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.415,
+      "stain": 0.0765,
+      "other": 0.2498
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_10208",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0191,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0529,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.1469,
+      "stain": 0.0765,
+      "other": 0.2357
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_0141",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0166,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0521,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.1151,
+      "stain": 0.0685,
+      "other": 0.3137
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_10012",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0183,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0526,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.1023,
+      "stain": 0.0666,
+      "other": 0.2254
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_9920",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.021,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0535,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.1213,
+      "stain": 0.0759,
+      "other": 0.2425
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_3060",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0174,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0524,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.3894,
+      "stain": 0.0861,
+      "other": 0.2295
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_3504",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0291,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.056,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.3894,
+      "stain": 0.0861,
+      "other": 0.2259
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_8637",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0201,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0532,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.3894,
+      "stain": 0.0728,
+      "other": 0.2361
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "UNCERTAIN_LOW_CONFIDENCE",
+    "rule_c2": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_7201",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0721,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0713,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.7419,
+      "stain": 0.0759,
+      "other": 0.2064
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "CONFIRMED_DEFECT",
+    "status_c2": "CONFIRMED_DEFECT",
+    "cat_c2": "CHIP",
+    "rule_c2": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+  },
+  {
+    "img": "intact_02_B1_back",
+    "cid": "PROP_3072",
+    "med_skel": 29.0,
+    "phi_135": 0.0009,
+    "orig_crack_raw": 0.0941,
+    "sim_crack_raw": 0.0003,
+    "fused_c0_crack": 0.0805,
+    "fused_c2_crack": 0.0475,
+    "other_scores_c2": {
+      "chip": 0.5,
+      "stain": 0.1094,
+      "other": 0.3335
+    },
+    "status_c0": "CONFIRMED_DEFECT",
+    "status_c1": "CONFIRMED_DEFECT",
+    "status_c2": "CONFIRMED_DEFECT",
+    "cat_c2": "CHIP",
+    "rule_c2": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+  },
+  {
+    "img": "intact_05_B5_front",
+    "cid": "PROP_7123",
+    "med_skel": 34.0,
+    "phi_135": 0.0012,
+    "orig_crack_raw": 0.67,
+    "sim_crack_raw": 0.4046,
+    "fused_c0_crack": 0.735,
+    "fused_c2_crack": 0.3607,
+    "other_scores_c2": {
+      "chip": 0.5,
+      "stain": 0.112,
+      "other": 0.1153
+    },
+    "status_c0": "NEEDS_HUMAN_REVIEW",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "AMBIGUOUS_EVIDENCE",
+    "rule_c2": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+  },
+  {
+    "img": "intact_05_B5_front",
+    "cid": "PROP_5770",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0564,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0653,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.7465,
+      "stain": 0.0789,
+      "other": 0.2884
+    },
+    "status_c0": "NEEDS_HUMAN_REVIEW",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "CHIP",
+    "rule_c2": "LEVEL_5_DOMINANT_SINGLE_DEFECT_DEGRADED_HOLD"
+  },
+  {
+    "img": "intact_05_B5_front",
+    "cid": "PROP_6368",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0588,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0662,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.7675,
+      "stain": 0.0698,
+      "other": 0.2959
+    },
+    "status_c0": "NEEDS_HUMAN_REVIEW",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "CHIP",
+    "rule_c2": "LEVEL_5_DOMINANT_SINGLE_DEFECT_DEGRADED_HOLD"
+  },
+  {
+    "img": "intact_05_B5_front",
+    "cid": "PROP_7074",
+    "med_skel": 0.0,
+    "phi_135": 0.0001,
+    "orig_crack_raw": 0.0476,
+    "sim_crack_raw": 0.0,
+    "fused_c0_crack": 0.0621,
+    "fused_c2_crack": 0.0474,
+    "other_scores_c2": {
+      "chip": 0.6726,
+      "stain": 0.0687,
+      "other": 0.3827
+    },
+    "status_c0": "NEEDS_HUMAN_REVIEW",
+    "status_c1": "NEEDS_HUMAN_REVIEW",
+    "status_c2": "NEEDS_HUMAN_REVIEW",
+    "cat_c2": "CHIP",
+    "rule_c2": "LEVEL_5_DOMINANT_SINGLE_DEFECT_DEGRADED_HOLD"
+  }
+]

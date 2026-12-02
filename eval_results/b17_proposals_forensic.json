@@ -1,0 +1,1842 @@
+{
+  "baseline": {
+    "best_gt_match": {
+      "rank": 390,
+      "id": "PROP_1480",
+      "A_total": 1.833,
+      "area_px": 58831,
+      "iou": 0.027152305036752585,
+      "coverage": 1.0,
+      "rbox": [
+        49,
+        468,
+        459,
+        337
+      ],
+      "pool": "Reserve"
+    },
+    "top_60": [
+      {
+        "rank": 0,
+        "id": "PROP_0010",
+        "A_total": 1.509,
+        "area_px": 9,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          266,
+          4,
+          8,
+          9
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 1,
+        "id": "PROP_0014",
+        "A_total": 1.958,
+        "area_px": 5,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          319,
+          4,
+          9,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 2,
+        "id": "PROP_0019",
+        "A_total": 1.18,
+        "area_px": 8,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          235,
+          6,
+          8,
+          9
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 3,
+        "id": "PROP_0022",
+        "A_total": 1.583,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          256,
+          6,
+          8,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 4,
+        "id": "PROP_0028",
+        "A_total": 1.741,
+        "area_px": 9,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          286,
+          8,
+          11,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 5,
+        "id": "PROP_0039",
+        "A_total": 1.779,
+        "area_px": 5,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          273,
+          13,
+          8,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 6,
+        "id": "PROP_0040",
+        "A_total": 1.789,
+        "area_px": 11,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          277,
+          13,
+          13,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 7,
+        "id": "PROP_0041",
+        "A_total": 1.957,
+        "area_px": 15,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          305,
+          13,
+          14,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 8,
+        "id": "PROP_0042",
+        "A_total": 1.596,
+        "area_px": 11,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          316,
+          13,
+          11,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 9,
+        "id": "PROP_0043",
+        "A_total": 1.662,
+        "area_px": 20,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          324,
+          13,
+          20,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 10,
+        "id": "PROP_0044",
+        "A_total": 2.04,
+        "area_px": 3897,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          188,
+          12,
+          220,
+          46
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 11,
+        "id": "PROP_0045",
+        "A_total": 1.43,
+        "area_px": 8,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          232,
+          15,
+          10,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 12,
+        "id": "PROP_0046",
+        "A_total": 1.647,
+        "area_px": 42,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          240,
+          14,
+          36,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 13,
+        "id": "PROP_0050",
+        "A_total": 1.86,
+        "area_px": 5,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          299,
+          14,
+          9,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 14,
+        "id": "PROP_0051",
+        "A_total": 1.619,
+        "area_px": 7,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          341,
+          14,
+          9,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 15,
+        "id": "PROP_0052",
+        "A_total": 1.777,
+        "area_px": 9,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          347,
+          15,
+          9,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 16,
+        "id": "PROP_0065",
+        "A_total": 8.824,
+        "area_px": 210,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          180,
+          22,
+          37,
+          26
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 17,
+        "id": "PROP_0069",
+        "A_total": 1.199,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          316,
+          29,
+          7,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 18,
+        "id": "PROP_0070",
+        "A_total": 2.221,
+        "area_px": 51,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          401,
+          38,
+          16,
+          39
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 19,
+        "id": "PROP_0075",
+        "A_total": 1.613,
+        "area_px": 25,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          318,
+          48,
+          19,
+          9
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 20,
+        "id": "PROP_0076",
+        "A_total": 1.465,
+        "area_px": 9,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          180,
+          50,
+          5,
+          13
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 21,
+        "id": "PROP_0078",
+        "A_total": 1.494,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          307,
+          51,
+          8,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 22,
+        "id": "PROP_0084",
+        "A_total": 1.177,
+        "area_px": 5,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          365,
+          52,
+          7,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 23,
+        "id": "PROP_0086",
+        "A_total": 1.596,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          277,
+          55,
+          8,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 24,
+        "id": "PROP_0088",
+        "A_total": 1.593,
+        "area_px": 6,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          286,
+          55,
+          10,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 25,
+        "id": "PROP_0090",
+        "A_total": 1.425,
+        "area_px": 16,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          299,
+          55,
+          9,
+          10
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 26,
+        "id": "PROP_0098",
+        "A_total": 1.33,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          261,
+          56,
+          8,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 27,
+        "id": "PROP_0104",
+        "A_total": 1.998,
+        "area_px": 108,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          210,
+          60,
+          37,
+          12
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 28,
+        "id": "PROP_0105",
+        "A_total": 1.546,
+        "area_px": 50,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          245,
+          60,
+          23,
+          14
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 29,
+        "id": "PROP_0106",
+        "A_total": 1.269,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          265,
+          60,
+          7,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 30,
+        "id": "PROP_0107",
+        "A_total": 1.351,
+        "area_px": 12,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          270,
+          60,
+          9,
+          8
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 31,
+        "id": "PROP_0111",
+        "A_total": 1.888,
+        "area_px": 18,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          289,
+          60,
+          14,
+          8
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 32,
+        "id": "PROP_0113",
+        "A_total": 1.397,
+        "area_px": 12,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          311,
+          60,
+          12,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 33,
+        "id": "PROP_0114",
+        "A_total": 2.037,
+        "area_px": 32,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          321,
+          60,
+          19,
+          8
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 34,
+        "id": "PROP_0115",
+        "A_total": 1.579,
+        "area_px": 41,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          341,
+          61,
+          14,
+          14
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 35,
+        "id": "PROP_0116",
+        "A_total": 1.202,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          348,
+          61,
+          8,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 36,
+        "id": "PROP_0117",
+        "A_total": 1.596,
+        "area_px": 12,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          175,
+          63,
+          9,
+          10
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 37,
+        "id": "PROP_0118",
+        "A_total": 1.839,
+        "area_px": 359,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          150,
+          62,
+          61,
+          45
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 38,
+        "id": "PROP_0123",
+        "A_total": 1.174,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          355,
+          62,
+          7,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 39,
+        "id": "PROP_0124",
+        "A_total": 1.728,
+        "area_px": 227,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          356,
+          63,
+          39,
+          20
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 40,
+        "id": "PROP_0125",
+        "A_total": 1.794,
+        "area_px": 10,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          386,
+          63,
+          9,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 41,
+        "id": "PROP_0126",
+        "A_total": 2.736,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          170,
+          65,
+          8,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 42,
+        "id": "PROP_0127",
+        "A_total": 1.545,
+        "area_px": 27,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          258,
+          64,
+          13,
+          10
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 43,
+        "id": "PROP_0129",
+        "A_total": 1.55,
+        "area_px": 14,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          393,
+          65,
+          10,
+          9
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 44,
+        "id": "PROP_0130",
+        "A_total": 1.934,
+        "area_px": 5,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          402,
+          65,
+          7,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 45,
+        "id": "PROP_0135",
+        "A_total": 1.382,
+        "area_px": 11,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          288,
+          66,
+          14,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 46,
+        "id": "PROP_0136",
+        "A_total": 1.423,
+        "area_px": 6,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          304,
+          67,
+          10,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 47,
+        "id": "PROP_0142",
+        "A_total": 1.92,
+        "area_px": 11,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          163,
+          69,
+          8,
+          10
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 48,
+        "id": "PROP_0144",
+        "A_total": 1.668,
+        "area_px": 5,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          179,
+          68,
+          8,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 49,
+        "id": "PROP_0145",
+        "A_total": 1.678,
+        "area_px": 6,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          206,
+          68,
+          10,
+          9
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 50,
+        "id": "PROP_0147",
+        "A_total": 1.632,
+        "area_px": 17,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          234,
+          69,
+          14,
+          8
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 51,
+        "id": "PROP_0148",
+        "A_total": 1.554,
+        "area_px": 7,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          245,
+          69,
+          9,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 52,
+        "id": "PROP_0150",
+        "A_total": 1.501,
+        "area_px": 11,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          321,
+          68,
+          15,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 53,
+        "id": "PROP_0159",
+        "A_total": 1.341,
+        "area_px": 5,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          229,
+          71,
+          8,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 54,
+        "id": "PROP_0163",
+        "A_total": 2.168,
+        "area_px": 12,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          299,
+          71,
+          16,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 55,
+        "id": "PROP_0166",
+        "A_total": 2.317,
+        "area_px": 31,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          397,
+          70,
+          12,
+          13
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 56,
+        "id": "PROP_0167",
+        "A_total": 1.616,
+        "area_px": 53,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          409,
+          70,
+          25,
+          15
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 57,
+        "id": "PROP_0168",
+        "A_total": 2.573,
+        "area_px": 31,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          151,
+          72,
+          15,
+          12
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 58,
+        "id": "PROP_0170",
+        "A_total": 1.802,
+        "area_px": 6,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          255,
+          73,
+          10,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 59,
+        "id": "PROP_0171",
+        "A_total": 1.402,
+        "area_px": 5,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          267,
+          72,
+          9,
+          5
+        ],
+        "pool": "Primary"
+      }
+    ]
+  },
+  "method_a": {
+    "best_gt_match": {
+      "rank": 757,
+      "id": "PROP_2668",
+      "A_total": 54.81,
+      "area_px": 1615,
+      "iou": 0.9399538106235565,
+      "coverage": 0.969047619047619,
+      "rbox": [
+        234,
+        512,
+        75,
+        56
+      ],
+      "pool": "Reserve"
+    },
+    "top_60": [
+      {
+        "rank": 0,
+        "id": "PROP_0001",
+        "A_total": 1.541,
+        "area_px": 37,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          256,
+          6,
+          18,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 1,
+        "id": "PROP_0003",
+        "A_total": 1.325,
+        "area_px": 19,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          234,
+          8,
+          18,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 2,
+        "id": "PROP_0006",
+        "A_total": 1.768,
+        "area_px": 11,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          287,
+          8,
+          15,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 3,
+        "id": "PROP_0007",
+        "A_total": 1.326,
+        "area_px": 6,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          300,
+          9,
+          10,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 4,
+        "id": "PROP_0009",
+        "A_total": 1.686,
+        "area_px": 11,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          312,
+          8,
+          14,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 5,
+        "id": "PROP_0010",
+        "A_total": 1.23,
+        "area_px": 5,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          329,
+          8,
+          9,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 6,
+        "id": "PROP_0012",
+        "A_total": 1.149,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          345,
+          9,
+          8,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 7,
+        "id": "PROP_0014",
+        "A_total": 1.086,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          308,
+          13,
+          8,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 8,
+        "id": "PROP_0021",
+        "A_total": 1.467,
+        "area_px": 46,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          329,
+          29,
+          13,
+          18
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 9,
+        "id": "PROP_0022",
+        "A_total": 1.491,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          227,
+          31,
+          5,
+          8
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 10,
+        "id": "PROP_0024",
+        "A_total": 1.321,
+        "area_px": 7,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          281,
+          30,
+          8,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 11,
+        "id": "PROP_0025",
+        "A_total": 1.449,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          329,
+          31,
+          7,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 12,
+        "id": "PROP_0033",
+        "A_total": 1.301,
+        "area_px": 8,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          203,
+          34,
+          7,
+          9
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 13,
+        "id": "PROP_0034",
+        "A_total": 1.207,
+        "area_px": 38,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          203,
+          35,
+          12,
+          18
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 14,
+        "id": "PROP_0035",
+        "A_total": 1.141,
+        "area_px": 10,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          211,
+          35,
+          12,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 15,
+        "id": "PROP_0040",
+        "A_total": 1.364,
+        "area_px": 105,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          384,
+          35,
+          17,
+          22
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 16,
+        "id": "PROP_0041",
+        "A_total": 1.376,
+        "area_px": 21,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          190,
+          37,
+          12,
+          10
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 17,
+        "id": "PROP_0042",
+        "A_total": 1.355,
+        "area_px": 9,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          199,
+          36,
+          7,
+          10
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 18,
+        "id": "PROP_0047",
+        "A_total": 1.202,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          220,
+          39,
+          7,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 19,
+        "id": "PROP_0048",
+        "A_total": 1.31,
+        "area_px": 38,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          230,
+          39,
+          15,
+          12
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 20,
+        "id": "PROP_0049",
+        "A_total": 1.31,
+        "area_px": 10,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          377,
+          38,
+          10,
+          10
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 21,
+        "id": "PROP_0054",
+        "A_total": 1.299,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          221,
+          43,
+          6,
+          8
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 22,
+        "id": "PROP_0055",
+        "A_total": 1.308,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          253,
+          42,
+          6,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 23,
+        "id": "PROP_0057",
+        "A_total": 1.254,
+        "area_px": 6,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          258,
+          43,
+          10,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 24,
+        "id": "PROP_0060",
+        "A_total": 1.309,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          298,
+          42,
+          7,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 25,
+        "id": "PROP_0065",
+        "A_total": 2.178,
+        "area_px": 16,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          179,
+          44,
+          6,
+          19
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 26,
+        "id": "PROP_0066",
+        "A_total": 1.249,
+        "area_px": 7,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          191,
+          44,
+          8,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 27,
+        "id": "PROP_0067",
+        "A_total": 1.123,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          214,
+          44,
+          6,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 28,
+        "id": "PROP_0072",
+        "A_total": 1.673,
+        "area_px": 5,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          330,
+          44,
+          7,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 29,
+        "id": "PROP_0074",
+        "A_total": 1.197,
+        "area_px": 6,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          198,
+          46,
+          7,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 30,
+        "id": "PROP_0079",
+        "A_total": 1.197,
+        "area_px": 9,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          382,
+          46,
+          8,
+          9
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 31,
+        "id": "PROP_0086",
+        "A_total": 1.373,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          404,
+          55,
+          5,
+          8
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 32,
+        "id": "PROP_0088",
+        "A_total": 1.426,
+        "area_px": 5,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          216,
+          61,
+          9,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 33,
+        "id": "PROP_0090",
+        "A_total": 1.176,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          236,
+          60,
+          8,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 34,
+        "id": "PROP_0096",
+        "A_total": 1.745,
+        "area_px": 5,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          405,
+          60,
+          7,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 35,
+        "id": "PROP_0097",
+        "A_total": 1.423,
+        "area_px": 5,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          194,
+          63,
+          9,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 36,
+        "id": "PROP_0098",
+        "A_total": 1.419,
+        "area_px": 10,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          201,
+          62,
+          14,
+          5
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 37,
+        "id": "PROP_0107",
+        "A_total": 2.215,
+        "area_px": 8,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          410,
+          64,
+          9,
+          8
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 38,
+        "id": "PROP_0108",
+        "A_total": 1.592,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          168,
+          66,
+          8,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 39,
+        "id": "PROP_0110",
+        "A_total": 1.334,
+        "area_px": 10,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          386,
+          69,
+          9,
+          8
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 40,
+        "id": "PROP_0116",
+        "A_total": 2.03,
+        "area_px": 8,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          194,
+          76,
+          8,
+          8
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 41,
+        "id": "PROP_0120",
+        "A_total": 1.917,
+        "area_px": 62,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          365,
+          92,
+          14,
+          16
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 42,
+        "id": "PROP_0149",
+        "A_total": 2.707,
+        "area_px": 24,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          369,
+          111,
+          10,
+          11
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 43,
+        "id": "PROP_0151",
+        "A_total": 1.414,
+        "area_px": 21,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          347,
+          116,
+          13,
+          11
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 44,
+        "id": "PROP_0152",
+        "A_total": 1.536,
+        "area_px": 12,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          365,
+          118,
+          9,
+          10
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 45,
+        "id": "PROP_0159",
+        "A_total": 1.27,
+        "area_px": 5,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          237,
+          122,
+          9,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 46,
+        "id": "PROP_0160",
+        "A_total": 1.187,
+        "area_px": 5,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          282,
+          122,
+          8,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 47,
+        "id": "PROP_0162",
+        "A_total": 1.662,
+        "area_px": 11,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          303,
+          122,
+          8,
+          10
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 48,
+        "id": "PROP_0164",
+        "A_total": 2.242,
+        "area_px": 5,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          324,
+          122,
+          7,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 49,
+        "id": "PROP_0172",
+        "A_total": 1.41,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          232,
+          123,
+          7,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 50,
+        "id": "PROP_0176",
+        "A_total": 1.921,
+        "area_px": 11,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          348,
+          124,
+          10,
+          8
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 51,
+        "id": "PROP_0177",
+        "A_total": 1.959,
+        "area_px": 7,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          371,
+          123,
+          7,
+          9
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 52,
+        "id": "PROP_0178",
+        "A_total": 1.512,
+        "area_px": 4,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          484,
+          123,
+          7,
+          6
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 53,
+        "id": "PROP_0197",
+        "A_total": 1.425,
+        "area_px": 15,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          220,
+          133,
+          11,
+          9
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 54,
+        "id": "PROP_0204",
+        "A_total": 1.268,
+        "area_px": 5,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          273,
+          135,
+          7,
+          7
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 55,
+        "id": "PROP_0206",
+        "A_total": 1.733,
+        "area_px": 973,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          173,
+          138,
+          63,
+          68
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 56,
+        "id": "PROP_0207",
+        "A_total": 1.453,
+        "area_px": 9,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          209,
+          137,
+          9,
+          10
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 57,
+        "id": "PROP_0210",
+        "A_total": 1.656,
+        "area_px": 6,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          231,
+          138,
+          7,
+          8
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 58,
+        "id": "PROP_0216",
+        "A_total": 1.251,
+        "area_px": 6,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          227,
+          139,
+          7,
+          8
+        ],
+        "pool": "Primary"
+      },
+      {
+        "rank": 59,
+        "id": "PROP_0218",
+        "A_total": 1.68,
+        "area_px": 9,
+        "iou": 0.0,
+        "coverage": 0.0,
+        "rbox": [
+          245,
+          140,
+          11,
+          8
+        ],
+        "pool": "Primary"
+      }
+    ],
+    "border_count": 14,
+    "interior_count": 46
+  }
+}

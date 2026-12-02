@@ -1,0 +1,104 @@
+{
+  "product_id": "B1_02_back",
+  "image_name": "B1_02_back_crack_00.png",
+  "is_damaged": true,
+  "defect_count": 2,
+  "damage_percentage": 0.192,
+  "severity": "DEFECTIVE",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\eval_results\\ORIGINAL_PIPELINE_REPLAY_2026_11_20\\visualizations\\B1_02_back_B1_02_back_crack_00_result.jpg",
+  "vase_bbox": [
+    199,
+    48,
+    625,
+    927
+  ],
+  "ablation_mode": "B",
+  "local_search_k": 7,
+  "artwork_penalty": 40.0,
+  "candidate_audit": [
+    {
+      "bbox": [
+        572,
+        568,
+        92,
+        63
+      ],
+      "area": 489.0,
+      "max_sob": 921.1968383789062,
+      "p95_sob": 798.6930541992188,
+      "min_dL": -201.0,
+      "mean_chroma": 4.765604496002197,
+      "is_crack": true,
+      "is_chip": false,
+      "is_stain": false,
+      "pred_class": 1,
+      "probs": [
+        0.001,
+        0.9908,
+        0.002,
+        0.0062
+      ],
+      "veto_triggered": false,
+      "override_eligible": true,
+      "veto_rejected": false,
+      "ablation_mode": "B"
+    },
+    {
+      "bbox": [
+        472,
+        505,
+        94,
+        69
+      ],
+      "area": 402.5,
+      "max_sob": 871.0557250976562,
+      "p95_sob": 756.960205078125,
+      "min_dL": -202.0,
+      "mean_chroma": 5.84218168258667,
+      "is_crack": true,
+      "is_chip": false,
+      "is_stain": false,
+      "pred_class": 3,
+      "probs": [
+        0.0037,
+        0.2504,
+        0.0137,
+        0.7322
+      ],
+      "veto_triggered": false,
+      "override_eligible": true,
+      "veto_rejected": false,
+      "ablation_mode": "B"
+    }
+  ],
+  "defects": [
+    {
+      "category": "crack",
+      "label": "CRACK (99%)",
+      "bbox": [
+        572,
+        568,
+        92,
+        63
+      ],
+      "area_pixels": 489.0,
+      "x_norm": 0.6715,
+      "y_norm": 0.5953,
+      "h_norm": 0.0678
+    },
+    {
+      "category": "crack",
+      "label": "CRACK (98%)",
+      "bbox": [
+        472,
+        505,
+        94,
+        69
+      ],
+      "area_pixels": 402.5,
+      "x_norm": 0.5128,
+      "y_norm": 0.5307,
+      "h_norm": 0.0743
+    }
+  ]
+}

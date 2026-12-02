@@ -1,0 +1,17 @@
+sku,total_images,certified_normal_images,defect_gt_images,unlabelled_session_images,gt_count,gt_detected_proposals,gt_confirmed_defect,gt_correct_class_confirmed,gt_needs_human_review,gt_missed,gt_detection_recall,gt_confirmed_recall,gt_correct_class_recall,total_primary_candidates,matched_gt_candidates,secondary_gt_overlap_candidates,verified_fp_on_certified_normal,unmatched_noise_on_defect_images,unlabelled_session_candidates,verified_fp_per_normal_image
+B1,11,4,7,0,7,7,4,2,3,0,100.00%,57.14%,28.57%,640,7,0,236,397,0,59.00
+B2,1,1,0,0,0,0,0,0,0,0,N/A,N/A,N/A,37,0,0,37,0,0,37.00
+B3,1,1,0,0,0,0,0,0,0,0,N/A,N/A,N/A,45,0,0,45,0,0,45.00
+B4,1,1,0,0,0,0,0,0,0,0,N/A,N/A,N/A,32,0,0,32,0,0,32.00
+B5,6,4,2,0,2,2,0,0,2,0,100.00%,0.00%,0.00%,360,2,0,240,118,0,60.00
+B6,9,1,0,8,0,0,0,0,0,0,N/A,N/A,N/A,448,0,0,39,0,409,39.00
+B7,1,1,0,0,0,0,0,0,0,0,N/A,N/A,N/A,60,0,0,60,0,0,60.00
+B8,1,1,0,0,0,0,0,0,0,0,N/A,N/A,N/A,47,0,0,47,0,0,47.00
+B9,1,1,0,0,0,0,0,0,0,0,N/A,N/A,N/A,51,0,0,51,0,0,51.00
+B10,54,1,53,0,53,51,0,0,51,2,96.23%,0.00%,0.00%,3239,52,5,59,3123,0,59.00
+B11,1,1,0,0,0,0,0,0,0,0,N/A,N/A,N/A,60,0,0,60,0,0,60.00
+B12,1,1,0,0,0,0,0,0,0,0,N/A,N/A,N/A,45,0,0,45,0,0,45.00
+B14,5,4,1,0,1,1,0,0,1,0,100.00%,0.00%,0.00%,288,1,0,228,59,0,57.00
+B21,4,4,0,0,0,0,0,0,0,0,N/A,N/A,N/A,237,0,0,237,0,0,59.25
+B22,32,4,0,28,0,0,0,0,0,0,N/A,N/A,N/A,935,0,0,118,0,817,29.50
+TOTAL,129,30,63,36,63,61,4,2,57,2,96.83%,6.35%,3.17%,6524,62,5,1534,3697,1226,51.13

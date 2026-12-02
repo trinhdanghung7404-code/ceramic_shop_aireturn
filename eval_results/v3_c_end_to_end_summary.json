@@ -1,0 +1,2048 @@
+{
+  "pipeline": "V3-C",
+  "defect_detection_rate": 1.0,
+  "defect_results": [
+    {
+      "id": "B1_01_front_crack_00",
+      "expected_type": "crack",
+      "verdict": "FAIL",
+      "gt_bbox": [
+        311,
+        4,
+        54,
+        181
+      ],
+      "detected": true,
+      "best_iou": 0.8038,
+      "best_iog": 1.0,
+      "best_dist_px": 1.12,
+      "assigned_category": "CHIP_WITH_FRACTURE",
+      "decision_status": "CONFIRMED_DEFECT",
+      "rule_triggered": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP",
+      "confidence_score": 0.944,
+      "fused_scores": {
+        "crack": 0.944,
+        "chip": 0.8598,
+        "stain": 0.0777,
+        "other": 0.0489
+      },
+      "total_confirmed_in_image": 29,
+      "total_review_in_image": 31
+    },
+    {
+      "id": "B1_02_back_crack_00",
+      "expected_type": "crack",
+      "verdict": "FAIL",
+      "gt_bbox": [
+        272,
+        458,
+        191,
+        121
+      ],
+      "detected": true,
+      "best_iou": 0.789,
+      "best_iog": 1.0,
+      "best_dist_px": 8.02,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "decision_status": "NEEDS_HUMAN_REVIEW",
+      "rule_triggered": "LEVEL_1_COMPLEX_MULTI_DEFECT",
+      "confidence_score": 0.9416,
+      "fused_scores": {
+        "crack": 0.9416,
+        "chip": 0.5,
+        "stain": 0.7237,
+        "other": 0.0491
+      },
+      "total_confirmed_in_image": 33,
+      "total_review_in_image": 27
+    },
+    {
+      "id": "B5_01_front_crack_00",
+      "expected_type": "crack",
+      "verdict": "FAIL",
+      "gt_bbox": [
+        330,
+        4,
+        49,
+        177
+      ],
+      "detected": true,
+      "best_iou": 0.7856,
+      "best_iog": 1.0,
+      "best_dist_px": 1.58,
+      "assigned_category": "DISCOLORED_CRACK",
+      "decision_status": "CONFIRMED_DEFECT",
+      "rule_triggered": "LEVEL_2_DUAL_PHYSICAL_CRACK_STAIN",
+      "confidence_score": 0.943,
+      "fused_scores": {
+        "crack": 0.943,
+        "chip": 0.3865,
+        "stain": 0.6948,
+        "other": 0.0493
+      },
+      "total_confirmed_in_image": 40,
+      "total_review_in_image": 20
+    },
+    {
+      "id": "B10_01_front_crack_00",
+      "expected_type": "crack",
+      "verdict": "FAIL",
+      "gt_bbox": [
+        307,
+        386,
+        187,
+        118
+      ],
+      "detected": true,
+      "best_iou": 0.8865,
+      "best_iog": 1.0,
+      "best_dist_px": 1.58,
+      "assigned_category": "CRACK",
+      "decision_status": "CONFIRMED_DEFECT",
+      "rule_triggered": "LEVEL_5_DOMINANT_SINGLE_DEFECT",
+      "confidence_score": 0.9405,
+      "fused_scores": {
+        "crack": 0.9405,
+        "chip": 0.4016,
+        "stain": 0.085,
+        "other": 0.0532
+      },
+      "total_confirmed_in_image": 40,
+      "total_review_in_image": 20
+    },
+    {
+      "id": "B1_01_front_chip_00",
+      "expected_type": "chip",
+      "verdict": "FAIL",
+      "gt_bbox": [
+        358,
+        5,
+        44,
+        34
+      ],
+      "detected": true,
+      "best_iou": 0.7754,
+      "best_iog": 0.7754,
+      "best_dist_px": 3.2,
+      "assigned_category": "CHIP_WITH_FRACTURE",
+      "decision_status": "CONFIRMED_DEFECT",
+      "rule_triggered": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP",
+      "confidence_score": 0.8909,
+      "fused_scores": {
+        "crack": 0.8201,
+        "chip": 0.8909,
+        "stain": 0.0683,
+        "other": 0.0578
+      },
+      "total_confirmed_in_image": 27,
+      "total_review_in_image": 33
+    },
+    {
+      "id": "B1_03_left_chip_01",
+      "expected_type": "chip",
+      "verdict": "FAIL",
+      "gt_bbox": [
+        365,
+        5,
+        40,
+        31
+      ],
+      "detected": true,
+      "best_iou": 0.5847,
+      "best_iog": 0.5847,
+      "best_dist_px": 5.41,
+      "assigned_category": "CHIP",
+      "decision_status": "CONFIRMED_DEFECT",
+      "rule_triggered": "LEVEL_5_DOMINANT_SINGLE_DEFECT",
+      "confidence_score": 0.8909,
+      "fused_scores": {
+        "crack": 0.0991,
+        "chip": 0.8909,
+        "stain": 0.0833,
+        "other": 0.0913
+      },
+      "total_confirmed_in_image": 14,
+      "total_review_in_image": 30
+    },
+    {
+      "id": "B1_01_front_chip_01",
+      "expected_type": "chip",
+      "verdict": "FAIL",
+      "gt_bbox": [
+        395,
+        495,
+        45,
+        35
+      ],
+      "detected": true,
+      "best_iou": 0.8451,
+      "best_iog": 0.9111,
+      "best_dist_px": 2.5,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "decision_status": "NEEDS_HUMAN_REVIEW",
+      "rule_triggered": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION",
+      "confidence_score": 0.5,
+      "fused_scores": {
+        "crack": 0.0671,
+        "chip": 0.5,
+        "stain": 0.0685,
+        "other": 0.4092
+      },
+      "total_confirmed_in_image": 26,
+      "total_review_in_image": 34
+    },
+    {
+      "id": "B10_01_front_chip_00",
+      "expected_type": "chip",
+      "verdict": "FAIL",
+      "gt_bbox": [
+        292,
+        357,
+        37,
+        27
+      ],
+      "detected": true,
+      "best_iou": 0.8763,
+      "best_iog": 1.0,
+      "best_dist_px": 1.58,
+      "assigned_category": "UNCERTAIN_LOW_CONFIDENCE",
+      "decision_status": "NEEDS_HUMAN_REVIEW",
+      "rule_triggered": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE",
+      "confidence_score": 0.5794,
+      "fused_scores": {
+        "crack": 0.0569,
+        "chip": 0.3559,
+        "stain": 0.0614,
+        "other": 0.5794
+      },
+      "total_confirmed_in_image": 37,
+      "total_review_in_image": 23
+    },
+    {
+      "id": "B1_02_back_chip_01",
+      "expected_type": "chip",
+      "verdict": "FAIL",
+      "gt_bbox": [
+        58,
+        784,
+        33,
+        40
+      ],
+      "detected": true,
+      "best_iou": 0.7111,
+      "best_iog": 0.9455,
+      "best_dist_px": 6.58,
+      "assigned_category": "CHIP",
+      "decision_status": "CONFIRMED_DEFECT",
+      "rule_triggered": "LEVEL_5_DOMINANT_SINGLE_DEFECT",
+      "confidence_score": 0.8909,
+      "fused_scores": {
+        "crack": 0.0776,
+        "chip": 0.8909,
+        "stain": 0.0977,
+        "other": 0.0924
+      },
+      "total_confirmed_in_image": 35,
+      "total_review_in_image": 25
+    },
+    {
+      "id": "B10_01_front_chip_01",
+      "expected_type": "chip",
+      "verdict": "FAIL",
+      "gt_bbox": [
+        442,
+        779,
+        40,
+        40
+      ],
+      "detected": true,
+      "best_iou": 0.8115,
+      "best_iog": 0.8287,
+      "best_dist_px": 3.16,
+      "assigned_category": "CHIP",
+      "decision_status": "CONFIRMED_DEFECT",
+      "rule_triggered": "LEVEL_5_DOMINANT_SINGLE_DEFECT",
+      "confidence_score": 0.8909,
+      "fused_scores": {
+        "crack": 0.2839,
+        "chip": 0.8909,
+        "stain": 0.1015,
+        "other": 0.0764
+      },
+      "total_confirmed_in_image": 36,
+      "total_review_in_image": 24
+    },
+    {
+      "id": "B1_01_front_stain_00",
+      "expected_type": "stain",
+      "verdict": "FAIL",
+      "gt_bbox": [
+        314,
+        416,
+        85,
+        75
+      ],
+      "detected": true,
+      "best_iou": 0.8966,
+      "best_iog": 1.0,
+      "best_dist_px": 1.5,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "decision_status": "NEEDS_HUMAN_REVIEW",
+      "rule_triggered": "LEVEL_1_COMPLEX_MULTI_DEFECT",
+      "confidence_score": 0.9247,
+      "fused_scores": {
+        "crack": 0.9247,
+        "chip": 0.53,
+        "stain": 0.8312,
+        "other": 0.05
+      },
+      "total_confirmed_in_image": 26,
+      "total_review_in_image": 34
+    },
+    {
+      "id": "B5_01_front_stain_00",
+      "expected_type": "stain",
+      "verdict": "FAIL",
+      "gt_bbox": [
+        381,
+        435,
+        70,
+        70
+      ],
+      "detected": true,
+      "best_iou": 0.6402,
+      "best_iog": 1.0,
+      "best_dist_px": 0.5,
+      "assigned_category": "DISCOLORED_CRACK",
+      "decision_status": "CONFIRMED_DEFECT",
+      "rule_triggered": "LEVEL_2_DUAL_PHYSICAL_CRACK_STAIN",
+      "confidence_score": 0.8254,
+      "fused_scores": {
+        "crack": 0.7756,
+        "chip": 0.4016,
+        "stain": 0.8254,
+        "other": 0.0596
+      },
+      "total_confirmed_in_image": 39,
+      "total_review_in_image": 21
+    },
+    {
+      "id": "B14_01_front_stain_00",
+      "expected_type": "stain",
+      "verdict": "FAIL",
+      "gt_bbox": [
+        333,
+        533,
+        80,
+        67
+      ],
+      "detected": true,
+      "best_iou": 0.2298,
+      "best_iog": 0.975,
+      "best_dist_px": 38.92,
+      "assigned_category": "STAIN",
+      "decision_status": "CONFIRMED_DEFECT",
+      "rule_triggered": "LEVEL_5_DOMINANT_SINGLE_DEFECT",
+      "confidence_score": 0.7892,
+      "fused_scores": {
+        "crack": 0.2462,
+        "chip": 0.4388,
+        "stain": 0.7892,
+        "other": 0.085
+      },
+      "total_confirmed_in_image": 38,
+      "total_review_in_image": 22
+    },
+    {
+      "id": "B10_01_front_stain_00",
+      "expected_type": "stain",
+      "verdict": "FAIL",
+      "gt_bbox": [
+        186,
+        392,
+        82,
+        69
+      ],
+      "detected": true,
+      "best_iou": 0.9346,
+      "best_iog": 0.9592,
+      "best_dist_px": 1.8,
+      "assigned_category": "DISCOLORED_CRACK",
+      "decision_status": "CONFIRMED_DEFECT",
+      "rule_triggered": "LEVEL_2_DUAL_PHYSICAL_CRACK_STAIN",
+      "confidence_score": 0.9092,
+      "fused_scores": {
+        "crack": 0.9092,
+        "chip": 0.3894,
+        "stain": 0.8377,
+        "other": 0.0517
+      },
+      "total_confirmed_in_image": 40,
+      "total_review_in_image": 20
+    }
+  ],
+  "normal_results": [
+    {
+      "id": "intact_01_B1_front",
+      "verdict": "FAIL",
+      "confirmed_count": 12,
+      "review_count": 48,
+      "normal_count": 0,
+      "confirmed_details": [
+        {
+          "id": "PROP_7878",
+          "cat": "CRACK",
+          "score": 0.9405,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_6038",
+          "cat": "CHIP_WITH_FRACTURE",
+          "score": 0.7389,
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        {
+          "id": "PROP_5342",
+          "cat": "CRACK",
+          "score": 0.8107,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0282",
+          "cat": "CHIP",
+          "score": 0.7109,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_7177",
+          "cat": "CRACK",
+          "score": 0.8801,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_2271",
+          "cat": "CHIP",
+          "score": 0.5371,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_6588",
+          "cat": "CRACK",
+          "score": 0.7402,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_9567",
+          "cat": "CHIP",
+          "score": 0.5232,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_9307",
+          "cat": "CHIP",
+          "score": 0.6165,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_9891",
+          "cat": "CHIP",
+          "score": 0.6713,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_3509",
+          "cat": "CHIP",
+          "score": 0.6746,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_9726",
+          "cat": "CHIP",
+          "score": 0.6713,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      ],
+      "review_details": [
+        {
+          "id": "PROP_9172",
+          "cat": "UNCERTAIN_LOW_CONFIDENCE",
+          "score": 0.4966,
+          "rule": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+        },
+        {
+          "id": "PROP_4930",
+          "cat": "UNCERTAIN_LOW_CONFIDENCE",
+          "score": 0.4697,
+          "rule": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+        },
+        {
+          "id": "PROP_5082",
+          "cat": "UNCERTAIN_LOW_CONFIDENCE",
+          "score": 0.3449,
+          "rule": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+        },
+        {
+          "id": "PROP_6469",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4385,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_6301",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4966,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_7572",
+          "cat": "UNCERTAIN_LOW_CONFIDENCE",
+          "score": 0.4536,
+          "rule": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+        },
+        {
+          "id": "PROP_8883",
+          "cat": "UNCERTAIN_LOW_CONFIDENCE",
+          "score": 0.4536,
+          "rule": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+        },
+        {
+          "id": "PROP_10568",
+          "cat": "UNCERTAIN_LOW_CONFIDENCE",
+          "score": 0.4554,
+          "rule": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+        },
+        {
+          "id": "PROP_8247",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_7695",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_4197",
+          "cat": "UNCERTAIN_LOW_CONFIDENCE",
+          "score": 0.4942,
+          "rule": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+        },
+        {
+          "id": "PROP_10644",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_1736",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8913,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_1893",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_3658",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_5302",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_5449",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_5467",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_5735",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_5837",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_6122",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_6446",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_6545",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_6814",
+          "cat": "UNCERTAIN_LOW_CONFIDENCE",
+          "score": 0.5858,
+          "rule": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+        },
+        {
+          "id": "PROP_0679",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_0719",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_0927",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.6827,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0551",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8986,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0745",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5328,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_0919",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8955,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0947",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8623,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0613",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4999,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_7675",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_4683",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_6934",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_8179",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_3259",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_5795",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_7624",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_7543",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_7442",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_7108",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.6095,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_3519",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_8327",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_10457",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_9817",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5225,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_9791",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_10540",
+          "cat": "UNCERTAIN_LOW_CONFIDENCE",
+          "score": 0.4536,
+          "rule": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+        }
+      ]
+    },
+    {
+      "id": "intact_02_B1_back",
+      "verdict": "FAIL",
+      "confirmed_count": 34,
+      "review_count": 26,
+      "normal_count": 0,
+      "confirmed_details": [
+        {
+          "id": "PROP_0010",
+          "cat": "CHIP",
+          "score": 0.7704,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0002",
+          "cat": "CHIP",
+          "score": 0.8866,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0014",
+          "cat": "CHIP",
+          "score": 0.8793,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0091",
+          "cat": "CHIP",
+          "score": 0.8793,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_1075",
+          "cat": "CHIP",
+          "score": 0.6967,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_10093",
+          "cat": "CHIP",
+          "score": 0.8107,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_10152",
+          "cat": "CHIP",
+          "score": 0.6993,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0679",
+          "cat": "CHIP",
+          "score": 0.8018,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0598",
+          "cat": "CHIP",
+          "score": 0.7746,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_10070",
+          "cat": "CHIP",
+          "score": 0.8107,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_1811",
+          "cat": "CHIP",
+          "score": 0.6835,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0544",
+          "cat": "CHIP",
+          "score": 0.8107,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_6157",
+          "cat": "CHIP",
+          "score": 0.7869,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_10013",
+          "cat": "CHIP",
+          "score": 0.6993,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0297",
+          "cat": "CHIP",
+          "score": 0.688,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0376",
+          "cat": "CHIP",
+          "score": 0.8053,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_9658",
+          "cat": "CHIP",
+          "score": 0.8107,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0157",
+          "cat": "CHIP",
+          "score": 0.6425,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_1118",
+          "cat": "CHIP",
+          "score": 0.6575,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_1663",
+          "cat": "CHIP",
+          "score": 0.8107,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_10095",
+          "cat": "CHIP",
+          "score": 0.6953,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0220",
+          "cat": "CHIP",
+          "score": 0.6883,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0545",
+          "cat": "CHIP",
+          "score": 0.7366,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_10208",
+          "cat": "CHIP",
+          "score": 0.6719,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_1059",
+          "cat": "CHIP",
+          "score": 0.6522,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0141",
+          "cat": "CHIP",
+          "score": 0.5903,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_10012",
+          "cat": "CHIP",
+          "score": 0.7109,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_9920",
+          "cat": "CHIP",
+          "score": 0.7109,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_3060",
+          "cat": "CHIP",
+          "score": 0.7109,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_3504",
+          "cat": "CHIP",
+          "score": 0.7109,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_8637",
+          "cat": "CHIP",
+          "score": 0.7109,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_3272",
+          "cat": "CHIP",
+          "score": 0.5761,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_7201",
+          "cat": "CHIP",
+          "score": 0.7419,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_3072",
+          "cat": "CHIP",
+          "score": 0.5,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      ],
+      "review_details": [
+        {
+          "id": "PROP_0114",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.521,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_0315",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5133,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_5796",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5154,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_0517",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8844,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0343",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.887,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0135",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8937,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0638",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8963,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0439",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8832,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0154",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8874,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0455",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8863,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0054",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8235,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_2498",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_7961",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_2760",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_2339",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_2729",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_2148",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_5147",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_4802",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_1574",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4994,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_1647",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4915,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_10026",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_10198",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8154,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_9642",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.6235,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_9392",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8721,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_10318",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8597,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        }
+      ]
+    },
+    {
+      "id": "intact_05_B5_front",
+      "verdict": "FAIL",
+      "confirmed_count": 28,
+      "review_count": 32,
+      "normal_count": 0,
+      "confirmed_details": [
+        {
+          "id": "PROP_9279",
+          "cat": "CHIP",
+          "score": 0.8659,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_9278",
+          "cat": "CHIP_WITH_FRACTURE",
+          "score": 0.9475,
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        {
+          "id": "PROP_9256",
+          "cat": "CHIP",
+          "score": 0.9355,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_8959",
+          "cat": "CHIP",
+          "score": 0.8909,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_8999",
+          "cat": "CHIP",
+          "score": 0.8909,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_9271",
+          "cat": "CHIP_WITH_FRACTURE",
+          "score": 0.9099,
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        {
+          "id": "PROP_8876",
+          "cat": "CHIP",
+          "score": 0.79,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_9248",
+          "cat": "CHIP_WITH_FRACTURE",
+          "score": 0.9372,
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        {
+          "id": "PROP_8875",
+          "cat": "CHIP",
+          "score": 0.797,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_9071",
+          "cat": "CHIP",
+          "score": 0.8909,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_9193",
+          "cat": "CHIP",
+          "score": 0.8771,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_9176",
+          "cat": "CHIP",
+          "score": 0.8909,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_8920",
+          "cat": "CHIP",
+          "score": 0.8909,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_8957",
+          "cat": "CHIP",
+          "score": 0.8909,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_8590",
+          "cat": "CHIP",
+          "score": 0.8909,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_8799",
+          "cat": "CHIP",
+          "score": 0.9068,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_8778",
+          "cat": "CHIP",
+          "score": 0.897,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0114",
+          "cat": "CHIP_WITH_FRACTURE",
+          "score": 0.9044,
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        {
+          "id": "PROP_0743",
+          "cat": "CHIP_WITH_FRACTURE",
+          "score": 0.8627,
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        {
+          "id": "PROP_0289",
+          "cat": "CHIP",
+          "score": 0.5067,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_1462",
+          "cat": "CHIP",
+          "score": 0.5413,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_7123",
+          "cat": "CRACK",
+          "score": 0.735,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_5770",
+          "cat": "CHIP",
+          "score": 0.6149,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_6368",
+          "cat": "CHIP",
+          "score": 0.6375,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_7074",
+          "cat": "CHIP",
+          "score": 0.5404,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0046",
+          "cat": "CHIP",
+          "score": 0.5677,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0212",
+          "cat": "CHIP",
+          "score": 0.5019,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0058",
+          "cat": "CHIP",
+          "score": 0.5752,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      ],
+      "review_details": [
+        {
+          "id": "PROP_2887",
+          "cat": "UNCERTAIN_LOW_CONFIDENCE",
+          "score": 0.3847,
+          "rule": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+        },
+        {
+          "id": "PROP_7126",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.47,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_5044",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.459,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_8376",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4805,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_9244",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5118,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_9245",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5157,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_6343",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4709,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_1373",
+          "cat": "UNCERTAIN_LOW_CONFIDENCE",
+          "score": 0.5253,
+          "rule": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+        },
+        {
+          "id": "PROP_3159",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4688,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_3796",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4709,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_0724",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8946,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0248",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8891,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0070",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8821,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0762",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8873,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0399",
+          "cat": "UNCERTAIN_LOW_CONFIDENCE",
+          "score": 0.3879,
+          "rule": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+        },
+        {
+          "id": "PROP_7983",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4388,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_8004",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4263,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_5652",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4294,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_5456",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4874,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_6687",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5009,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_5534",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4514,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_5531",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4862,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_4952",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4871,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_5500",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4831,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_5616",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4694,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_5192",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5168,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_6489",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4113,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_8311",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5109,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_9213",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5178,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_9133",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5322,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_9212",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5228,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_9180",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5168,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        }
+      ]
+    },
+    {
+      "id": "intact_09_B14_front",
+      "verdict": "FAIL",
+      "confirmed_count": 35,
+      "review_count": 25,
+      "normal_count": 0,
+      "confirmed_details": [
+        {
+          "id": "PROP_3349",
+          "cat": "CHIP_WITH_FRACTURE",
+          "score": 0.9501,
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        {
+          "id": "PROP_5205",
+          "cat": "CHIP",
+          "score": 0.7996,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_5198",
+          "cat": "CHIP",
+          "score": 0.9526,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_4107",
+          "cat": "CHIP_WITH_FRACTURE",
+          "score": 0.902,
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        {
+          "id": "PROP_5296",
+          "cat": "CHIP",
+          "score": 0.816,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_5310",
+          "cat": "CHIP",
+          "score": 0.8551,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_5270",
+          "cat": "CHIP",
+          "score": 0.8909,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_5268",
+          "cat": "CHIP",
+          "score": 0.7897,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_5382",
+          "cat": "CHIP",
+          "score": 0.8713,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_5343",
+          "cat": "CHIP",
+          "score": 0.8551,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_5365",
+          "cat": "CHIP_WITH_FRACTURE",
+          "score": 0.9355,
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        {
+          "id": "PROP_5115",
+          "cat": "CHIP",
+          "score": 0.8909,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_5387",
+          "cat": "CHIP_WITH_FRACTURE",
+          "score": 0.9467,
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        {
+          "id": "PROP_5385",
+          "cat": "CHIP_WITH_FRACTURE",
+          "score": 0.8853,
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        {
+          "id": "PROP_5383",
+          "cat": "CHIP",
+          "score": 0.8378,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_5389",
+          "cat": "CHIP_WITH_FRACTURE",
+          "score": 0.9036,
+          "rule": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+        },
+        {
+          "id": "PROP_5390",
+          "cat": "CHIP",
+          "score": 0.8019,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0001",
+          "cat": "CHIP",
+          "score": 0.7476,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0009",
+          "cat": "CHIP",
+          "score": 0.7,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0002",
+          "cat": "CHIP",
+          "score": 0.8908,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0113",
+          "cat": "CHIP",
+          "score": 0.8446,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0065",
+          "cat": "CHIP",
+          "score": 0.7291,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0257",
+          "cat": "CHIP",
+          "score": 0.8508,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0171",
+          "cat": "CHIP",
+          "score": 0.8543,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0373",
+          "cat": "CHIP",
+          "score": 0.8893,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0504",
+          "cat": "CHIP",
+          "score": 0.7874,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0596",
+          "cat": "CHIP",
+          "score": 0.8866,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0958",
+          "cat": "CHIP",
+          "score": 0.8866,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0023",
+          "cat": "CHIP",
+          "score": 0.8598,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0248",
+          "cat": "CHIP",
+          "score": 0.8598,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0014",
+          "cat": "CHIP",
+          "score": 0.8793,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0058",
+          "cat": "CHIP",
+          "score": 0.5325,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0277",
+          "cat": "CHIP",
+          "score": 0.8598,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_1208",
+          "cat": "CHIP",
+          "score": 0.777,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        },
+        {
+          "id": "PROP_0091",
+          "cat": "CHIP",
+          "score": 0.5406,
+          "rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+        }
+      ],
+      "review_details": [
+        {
+          "id": "PROP_0369",
+          "cat": "UNCERTAIN_LOW_CONFIDENCE",
+          "score": 0.534,
+          "rule": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+        },
+        {
+          "id": "PROP_0100",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8951,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0368",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5198,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_0270",
+          "cat": "UNCERTAIN_LOW_CONFIDENCE",
+          "score": 0.581,
+          "rule": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+        },
+        {
+          "id": "PROP_0288",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.9103,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0036",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8939,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0355",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8973,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0104",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8918,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_4603",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4991,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_1665",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5004,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_0868",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5058,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_4773",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.6119,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_3835",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4841,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_3718",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5207,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_0861",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4618,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_4698",
+          "cat": "UNCERTAIN_LOW_CONFIDENCE",
+          "score": 0.4961,
+          "rule": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+        },
+        {
+          "id": "PROP_4686",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.9009,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_3694",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.9108,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_1666",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4882,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_4755",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.4615,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_5020",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.9089,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_5358",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.912,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_5001",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8978,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_5126",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.9045,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_4969",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8921,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        }
+      ]
+    },
+    {
+      "id": "intact_17_B22_front",
+      "verdict": "NEEDS_HUMAN_REVIEW",
+      "confirmed_count": 0,
+      "review_count": 28,
+      "normal_count": 0,
+      "confirmed_details": [],
+      "review_details": [
+        {
+          "id": "PROP_0136",
+          "cat": "UNCERTAIN_LOW_CONFIDENCE",
+          "score": 0.4967,
+          "rule": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+        },
+        {
+          "id": "PROP_0944",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5165,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_1107",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_0486",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8993,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0432",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8985,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0070",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8965,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0757",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.897,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0038",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8834,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0344",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8798,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0077",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8911,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_0423",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8866,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_1457",
+          "cat": "AMBIGUOUS_EVIDENCE",
+          "score": 0.5,
+          "rule": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+        },
+        {
+          "id": "PROP_4178",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8825,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_2091",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8963,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_1726",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8956,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_4148",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8929,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_4126",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8911,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_2349",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.6521,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_1081",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.9063,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_3437",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8953,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_4132",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8782,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_2987",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8995,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_3861",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.8843,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_4857",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.9017,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_4889",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.904,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_4964",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.6433,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_4806",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.9032,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        },
+        {
+          "id": "PROP_4967",
+          "cat": "UNKNOWN_HIGH_ANOMALY",
+          "score": 0.89,
+          "rule": "LEVEL_6_ISOLATED_HIGH_OTHER"
+        }
+      ]
+    }
+  ]
+}

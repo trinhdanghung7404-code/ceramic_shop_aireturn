@@ -1,0 +1,302 @@
+[
+  {
+    "image": "intact_01_B1_front",
+    "bbox_canvas": [
+      258,
+      302,
+      6,
+      11
+    ],
+    "bbox_raw": [
+      247,
+      294,
+      6,
+      11
+    ],
+    "contour_area": 8.0,
+    "bbox_area": 66,
+    "category": "crack",
+    "confidence": 0.95,
+    "decision_path": "PHYSICAL_CRACK"
+  },
+  {
+    "image": "intact_01_B1_front",
+    "bbox_canvas": [
+      354,
+      138,
+      13,
+      13
+    ],
+    "bbox_raw": [
+      347,
+      123,
+      14,
+      14
+    ],
+    "contour_area": 1.5,
+    "bbox_area": 169,
+    "category": "crack",
+    "confidence": 0.9924,
+    "decision_path": "DINO_HIGH_CRACK"
+  },
+  {
+    "image": "intact_02_B1_back",
+    "bbox_canvas": [
+      215,
+      591,
+      2,
+      15
+    ],
+    "bbox_raw": [
+      199,
+      595,
+      2,
+      16
+    ],
+    "contour_area": 8.0,
+    "bbox_area": 30,
+    "category": "stain",
+    "confidence": 0.8238,
+    "decision_path": "DINO_HIGH_STAIN"
+  },
+  {
+    "image": "intact_02_B1_back",
+    "bbox_canvas": [
+      740,
+      841,
+      8,
+      12
+    ],
+    "bbox_raw": [
+      749,
+      857,
+      8,
+      13
+    ],
+    "contour_area": 1.0,
+    "bbox_area": 96,
+    "category": "crack",
+    "confidence": 0.95,
+    "decision_path": "PHYSICAL_CRACK"
+  },
+  {
+    "image": "intact_02_B1_back",
+    "bbox_canvas": [
+      779,
+      366,
+      4,
+      13
+    ],
+    "bbox_raw": [
+      790,
+      359,
+      4,
+      14
+    ],
+    "contour_area": 0.0,
+    "bbox_area": 52,
+    "category": "crack",
+    "confidence": 0.9569,
+    "decision_path": "DINO_HIGH_CRACK"
+  },
+  {
+    "image": "intact_02_B1_back",
+    "bbox_canvas": [
+      252,
+      336,
+      5,
+      15
+    ],
+    "bbox_raw": [
+      238,
+      328,
+      5,
+      16
+    ],
+    "contour_area": 0.0,
+    "bbox_area": 75,
+    "category": "crack",
+    "confidence": 0.95,
+    "decision_path": "PHYSICAL_CRACK"
+  },
+  {
+    "image": "intact_02_B1_back",
+    "bbox_canvas": [
+      664,
+      150,
+      11,
+      13
+    ],
+    "bbox_raw": [
+      669,
+      133,
+      12,
+      14
+    ],
+    "contour_area": 0.0,
+    "bbox_area": 143,
+    "category": "crack",
+    "confidence": 0.95,
+    "decision_path": "PHYSICAL_CRACK"
+  },
+  {
+    "image": "intact_05_B5_front",
+    "bbox_canvas": [
+      706,
+      521,
+      6,
+      8
+    ],
+    "bbox_raw": [
+      713,
+      520,
+      6,
+      8
+    ],
+    "contour_area": 23.0,
+    "bbox_area": 48,
+    "category": "stain",
+    "confidence": 0.92,
+    "decision_path": "PHYSICAL_STAIN"
+  },
+  {
+    "image": "intact_05_B5_front",
+    "bbox_canvas": [
+      393,
+      480,
+      10,
+      9
+    ],
+    "bbox_raw": [
+      389,
+      477,
+      10,
+      9
+    ],
+    "contour_area": 22.0,
+    "bbox_area": 90,
+    "category": "stain",
+    "confidence": 0.92,
+    "decision_path": "PHYSICAL_STAIN"
+  },
+  {
+    "image": "intact_05_B5_front",
+    "bbox_canvas": [
+      430,
+      792,
+      14,
+      3
+    ],
+    "bbox_raw": [
+      427,
+      801,
+      15,
+      3
+    ],
+    "contour_area": 18.0,
+    "bbox_area": 42,
+    "category": "crack",
+    "confidence": 0.95,
+    "decision_path": "PHYSICAL_CRACK"
+  },
+  {
+    "image": "intact_05_B5_front",
+    "bbox_canvas": [
+      512,
+      459,
+      13,
+      5
+    ],
+    "bbox_raw": [
+      512,
+      456,
+      13,
+      5
+    ],
+    "contour_area": 14.0,
+    "bbox_area": 65,
+    "category": "stain",
+    "confidence": 0.92,
+    "decision_path": "PHYSICAL_STAIN"
+  },
+  {
+    "image": "intact_05_B5_front",
+    "bbox_canvas": [
+      418,
+      89,
+      13,
+      7
+    ],
+    "bbox_raw": [
+      415,
+      72,
+      13,
+      7
+    ],
+    "contour_area": 7.5,
+    "bbox_area": 91,
+    "category": "crack",
+    "confidence": 0.95,
+    "decision_path": "PHYSICAL_CRACK"
+  },
+  {
+    "image": "intact_05_B5_front",
+    "bbox_canvas": [
+      251,
+      249,
+      8,
+      12
+    ],
+    "bbox_raw": [
+      241,
+      238,
+      8,
+      12
+    ],
+    "contour_area": 5.5,
+    "bbox_area": 96,
+    "category": "crack",
+    "confidence": 0.9124,
+    "decision_path": "DINO_HIGH_CRACK"
+  },
+  {
+    "image": "intact_05_B5_front",
+    "bbox_canvas": [
+      574,
+      85,
+      14,
+      6
+    ],
+    "bbox_raw": [
+      576,
+      67,
+      15,
+      6
+    ],
+    "contour_area": 5.0,
+    "bbox_area": 84,
+    "category": "crack",
+    "confidence": 0.95,
+    "decision_path": "PHYSICAL_CRACK"
+  },
+  {
+    "image": "intact_05_B5_front",
+    "bbox_canvas": [
+      714,
+      185,
+      8,
+      11
+    ],
+    "bbox_raw": [
+      722,
+      171,
+      8,
+      11
+    ],
+    "contour_area": 1.5,
+    "bbox_area": 88,
+    "category": "chip",
+    "confidence": 0.9,
+    "decision_path": "PHYSICAL_CHIP"
+  }
+]

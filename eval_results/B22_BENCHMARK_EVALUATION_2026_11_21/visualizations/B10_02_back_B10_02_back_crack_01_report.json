@@ -1,0 +1,116 @@
+{
+  "product_id": "B10_02_back",
+  "image_name": "B10_02_back_crack_01.png",
+  "is_damaged": true,
+  "defect_count": 9,
+  "damage_percentage": 1.085,
+  "severity": "Hư hỏng nặng",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\eval_results\\B22_BENCHMARK_EVALUATION_2026_11_21\\visualizations\\B10_02_back_B10_02_back_crack_01_result.jpg",
+  "vase_bbox": [
+    221,
+    48,
+    582,
+    928
+  ],
+  "defects": [
+    {
+      "category": "stain",
+      "label": "VET O (90%)",
+      "bbox": [
+        407,
+        568,
+        17,
+        18
+      ],
+      "area_pixels": 56.5
+    },
+    {
+      "category": "stain",
+      "label": "VET O (96%)",
+      "bbox": [
+        449,
+        534,
+        16,
+        12
+      ],
+      "area_pixels": 61.0
+    },
+    {
+      "category": "stain",
+      "label": "VET O (99%)",
+      "bbox": [
+        625,
+        514,
+        11,
+        10
+      ],
+      "area_pixels": 33.5
+    },
+    {
+      "category": "stain",
+      "label": "VET O (99%)",
+      "bbox": [
+        478,
+        487,
+        57,
+        36
+      ],
+      "area_pixels": 427.0
+    },
+    {
+      "category": "crack",
+      "label": "VET NUT (97%)",
+      "bbox": [
+        728,
+        465,
+        63,
+        24
+      ],
+      "area_pixels": 310.0
+    },
+    {
+      "category": "stain",
+      "label": "VET O (99%)",
+      "bbox": [
+        699,
+        426,
+        7,
+        8
+      ],
+      "area_pixels": 25.5
+    },
+    {
+      "category": "stain",
+      "label": "VET O (99%)",
+      "bbox": [
+        710,
+        420,
+        47,
+        29
+      ],
+      "area_pixels": 625.0
+    },
+    {
+      "category": "stain",
+      "label": "VET O (99%)",
+      "bbox": [
+        553,
+        411,
+        144,
+        45
+      ],
+      "area_pixels": 2575.0
+    },
+    {
+      "category": "chip",
+      "label": "VET ME (90%)",
+      "bbox": [
+        670,
+        165,
+        15,
+        6
+      ],
+      "area_pixels": 34.0
+    }
+  ]
+}

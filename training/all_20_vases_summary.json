@@ -1,0 +1,1692 @@
+{
+  "total_vases": 20,
+  "total_sessions": 60,
+  "total_views": 240,
+  "total_duration_sec": 823.9296927452087,
+  "global_recall": 83.33333333333334,
+  "global_fpr": 0.0,
+  "global_accuracy": 95.83333333333334,
+  "session_damage_recall": 100.0,
+  "total_tp": 50,
+  "total_tn": 180,
+  "total_fp": 0,
+  "total_fn": 10,
+  "vase_summaries": {
+    "B1": {
+      "duration_sec": 41.37,
+      "tp": 3,
+      "tn": 9,
+      "fp": 0,
+      "fn": 0,
+      "fpr": 0.0,
+      "recall": 100.0,
+      "accuracy": 100.0
+    },
+    "B2": {
+      "duration_sec": 40.82,
+      "tp": 3,
+      "tn": 9,
+      "fp": 0,
+      "fn": 0,
+      "fpr": 0.0,
+      "recall": 100.0,
+      "accuracy": 100.0
+    },
+    "B3": {
+      "duration_sec": 42.18,
+      "tp": 2,
+      "tn": 9,
+      "fp": 0,
+      "fn": 1,
+      "fpr": 0.0,
+      "recall": 66.67,
+      "accuracy": 91.67
+    },
+    "B4": {
+      "duration_sec": 42.6,
+      "tp": 3,
+      "tn": 9,
+      "fp": 0,
+      "fn": 0,
+      "fpr": 0.0,
+      "recall": 100.0,
+      "accuracy": 100.0
+    },
+    "B5": {
+      "duration_sec": 41.86,
+      "tp": 3,
+      "tn": 9,
+      "fp": 0,
+      "fn": 0,
+      "fpr": 0.0,
+      "recall": 100.0,
+      "accuracy": 100.0
+    },
+    "B6": {
+      "duration_sec": 40.86,
+      "tp": 3,
+      "tn": 9,
+      "fp": 0,
+      "fn": 0,
+      "fpr": 0.0,
+      "recall": 100.0,
+      "accuracy": 100.0
+    },
+    "B7": {
+      "duration_sec": 42.27,
+      "tp": 3,
+      "tn": 9,
+      "fp": 0,
+      "fn": 0,
+      "fpr": 0.0,
+      "recall": 100.0,
+      "accuracy": 100.0
+    },
+    "B8": {
+      "duration_sec": 42.15,
+      "tp": 2,
+      "tn": 9,
+      "fp": 0,
+      "fn": 1,
+      "fpr": 0.0,
+      "recall": 66.67,
+      "accuracy": 91.67
+    },
+    "B9": {
+      "duration_sec": 42.69,
+      "tp": 3,
+      "tn": 9,
+      "fp": 0,
+      "fn": 0,
+      "fpr": 0.0,
+      "recall": 100.0,
+      "accuracy": 100.0
+    },
+    "B10": {
+      "duration_sec": 39.65,
+      "tp": 2,
+      "tn": 9,
+      "fp": 0,
+      "fn": 1,
+      "fpr": 0.0,
+      "recall": 66.67,
+      "accuracy": 91.67
+    },
+    "B11": {
+      "duration_sec": 42.87,
+      "tp": 2,
+      "tn": 9,
+      "fp": 0,
+      "fn": 1,
+      "fpr": 0.0,
+      "recall": 66.67,
+      "accuracy": 91.67
+    },
+    "B12": {
+      "duration_sec": 40.11,
+      "tp": 2,
+      "tn": 9,
+      "fp": 0,
+      "fn": 1,
+      "fpr": 0.0,
+      "recall": 66.67,
+      "accuracy": 91.67
+    },
+    "B13": {
+      "duration_sec": 40.49,
+      "tp": 2,
+      "tn": 9,
+      "fp": 0,
+      "fn": 1,
+      "fpr": 0.0,
+      "recall": 66.67,
+      "accuracy": 91.67
+    },
+    "B14": {
+      "duration_sec": 43.21,
+      "tp": 3,
+      "tn": 9,
+      "fp": 0,
+      "fn": 0,
+      "fpr": 0.0,
+      "recall": 100.0,
+      "accuracy": 100.0
+    },
+    "B15": {
+      "duration_sec": 44.07,
+      "tp": 2,
+      "tn": 9,
+      "fp": 0,
+      "fn": 1,
+      "fpr": 0.0,
+      "recall": 66.67,
+      "accuracy": 91.67
+    },
+    "B17": {
+      "duration_sec": 40.72,
+      "tp": 3,
+      "tn": 9,
+      "fp": 0,
+      "fn": 0,
+      "fpr": 0.0,
+      "recall": 100.0,
+      "accuracy": 100.0
+    },
+    "B19": {
+      "duration_sec": 41.28,
+      "tp": 2,
+      "tn": 9,
+      "fp": 0,
+      "fn": 1,
+      "fpr": 0.0,
+      "recall": 66.67,
+      "accuracy": 91.67
+    },
+    "B20": {
+      "duration_sec": 38.09,
+      "tp": 2,
+      "tn": 9,
+      "fp": 0,
+      "fn": 1,
+      "fpr": 0.0,
+      "recall": 66.67,
+      "accuracy": 91.67
+    },
+    "B21": {
+      "duration_sec": 34.67,
+      "tp": 3,
+      "tn": 9,
+      "fp": 0,
+      "fn": 0,
+      "fpr": 0.0,
+      "recall": 100.0,
+      "accuracy": 100.0
+    },
+    "B22": {
+      "duration_sec": 41.82,
+      "tp": 2,
+      "tn": 9,
+      "fp": 0,
+      "fn": 1,
+      "fpr": 0.0,
+      "recall": 66.67,
+      "accuracy": 91.67
+    }
+  },
+  "records": [
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B1",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 8.51,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B1",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 7.69,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B1",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 2,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 2,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [
+          "stain"
+        ],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1,
+        "stain": 1
+      },
+      "duration_sec": 7.83,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B2",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 7.82,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B2",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 2,
+      "detected_cats": {
+        "front": [
+          "crack",
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 2
+      },
+      "duration_sec": 7.98,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B2",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "SEVERE_DAMAGE",
+      "severity_matched": false,
+      "tp_views": 2,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 3,
+      "detected_cats": {
+        "front": [
+          "crack",
+          "crack"
+        ],
+        "back": [],
+        "left": [
+          "stain"
+        ],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 2,
+        "stain": 1
+      },
+      "duration_sec": 7.91,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B3",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 7.92,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B3",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 7.86,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B3",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 1,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 7.99,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B4",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 8.39,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B4",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 7.88,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B4",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 2,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 2,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [
+          "stain"
+        ],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1,
+        "stain": 1
+      },
+      "duration_sec": 8.1,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B5",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 8.02,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B5",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 7.91,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B5",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 2,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 2,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [
+          "stain"
+        ],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1,
+        "stain": 1
+      },
+      "duration_sec": 7.81,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B6",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 7.87,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B6",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "SEVERE_DAMAGE",
+      "severity_matched": false,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 4,
+      "detected_cats": {
+        "front": [
+          "crack",
+          "crack",
+          "crack",
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 4
+      },
+      "duration_sec": 8.04,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B6",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "SEVERE_DAMAGE",
+      "severity_matched": false,
+      "tp_views": 2,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 7,
+      "detected_cats": {
+        "front": [
+          "crack",
+          "crack",
+          "crack",
+          "crack",
+          "crack",
+          "crack"
+        ],
+        "back": [],
+        "left": [
+          "stain"
+        ],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 6,
+        "stain": 1
+      },
+      "duration_sec": 8.24,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B7",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 7.94,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B7",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 7.74,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B7",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 2,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 2,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [
+          "stain"
+        ],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1,
+        "stain": 1
+      },
+      "duration_sec": 8.09,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B8",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 8.06,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B8",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 8.1,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B8",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 1,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 8.05,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B9",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 8.1,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B9",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 2,
+      "detected_cats": {
+        "front": [
+          "crack",
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 2
+      },
+      "duration_sec": 8.19,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B9",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "SEVERE_DAMAGE",
+      "severity_matched": false,
+      "tp_views": 2,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 3,
+      "detected_cats": {
+        "front": [
+          "crack",
+          "crack"
+        ],
+        "back": [],
+        "left": [
+          "stain"
+        ],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 2,
+        "stain": 1
+      },
+      "duration_sec": 8.21,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B10",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 7.99,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B10",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 2,
+      "detected_cats": {
+        "front": [
+          "crack",
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 2
+      },
+      "duration_sec": 8.05,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B10",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 1,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 8.01,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B11",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 8.25,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B11",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 2,
+      "detected_cats": {
+        "front": [
+          "crack",
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 2
+      },
+      "duration_sec": 8.21,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B11",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 1,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 8.3,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B12",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 8.09,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B12",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 2,
+      "detected_cats": {
+        "front": [
+          "crack",
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 2
+      },
+      "duration_sec": 8.11,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B12",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 1,
+      "unique_defects": 2,
+      "detected_cats": {
+        "front": [
+          "crack",
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 2
+      },
+      "duration_sec": 8.23,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B13",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 8.27,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B13",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 8.16,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B13",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "SEVERE_DAMAGE",
+      "severity_matched": false,
+      "tp_views": 1,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 1,
+      "unique_defects": 3,
+      "detected_cats": {
+        "front": [
+          "crack",
+          "crack",
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 3
+      },
+      "duration_sec": 8.15,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B14",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 8.1,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B14",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 2,
+      "detected_cats": {
+        "front": [
+          "crack",
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 2
+      },
+      "duration_sec": 7.96,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B14",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "SEVERE_DAMAGE",
+      "severity_matched": false,
+      "tp_views": 2,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 3,
+      "detected_cats": {
+        "front": [
+          "crack",
+          "crack"
+        ],
+        "back": [],
+        "left": [
+          "stain"
+        ],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 2,
+        "stain": 1
+      },
+      "duration_sec": 7.95,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B15",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 8.31,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B15",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 8.19,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B15",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 1,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 8.19,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B17",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 8.19,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B17",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "stain"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "stain": 1
+      },
+      "duration_sec": 8.17,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B17",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "SEVERE_DAMAGE",
+      "severity_matched": false,
+      "tp_views": 2,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 3,
+      "detected_cats": {
+        "front": [
+          "crack",
+          "crack"
+        ],
+        "back": [],
+        "left": [
+          "stain"
+        ],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 2,
+        "stain": 1
+      },
+      "duration_sec": 8.28,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B19",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 8.29,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B19",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 8.24,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B19",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 1,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 8.03,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B20",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 8.11,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B20",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 8.08,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B20",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 1,
+      "unique_defects": 2,
+      "detected_cats": {
+        "front": [
+          "crack",
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 2
+      },
+      "duration_sec": 8.12,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B21",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 7.89,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B21",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 2,
+      "detected_cats": {
+        "front": [
+          "crack",
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 2
+      },
+      "duration_sec": 7.65,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B21",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "SEVERE_DAMAGE",
+      "severity_matched": false,
+      "tp_views": 2,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 3,
+      "detected_cats": {
+        "front": [
+          "crack",
+          "crack"
+        ],
+        "back": [],
+        "left": [
+          "stain"
+        ],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 2,
+        "stain": 1
+      },
+      "duration_sec": 7.99,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    },
+    {
+      "scenario_id": "scen_1_displaced_intact",
+      "vase_id": "B22",
+      "expected_severity": "INTACT",
+      "actual_severity": "INTACT",
+      "severity_matched": true,
+      "tp_views": 0,
+      "tn_views": 4,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 0,
+      "detected_cats": {
+        "front": [],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {},
+      "duration_sec": 8.22,
+      "sc_name": "4 Displaced Intact Views (FPR Check)"
+    },
+    {
+      "scenario_id": "scen_2_single_defect_crack",
+      "vase_id": "B22",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 3,
+      "fp_views": 0,
+      "fn_views": 0,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 8.12,
+      "sc_name": "1 Defective View (Crack) + 3 Intact Views"
+    },
+    {
+      "scenario_id": "scen_3_multi_defect_indep",
+      "vase_id": "B22",
+      "expected_severity": "DEFECTIVE",
+      "actual_severity": "DEFECTIVE",
+      "severity_matched": true,
+      "tp_views": 1,
+      "tn_views": 2,
+      "fp_views": 0,
+      "fn_views": 1,
+      "unique_defects": 1,
+      "detected_cats": {
+        "front": [
+          "crack"
+        ],
+        "back": [],
+        "left": [],
+        "right": []
+      },
+      "category_counts": {
+        "crack": 1
+      },
+      "duration_sec": 8.13,
+      "sc_name": "2 Defective Views (Crack, Stain) + 2 Intact Views"
+    }
+  ]
+}

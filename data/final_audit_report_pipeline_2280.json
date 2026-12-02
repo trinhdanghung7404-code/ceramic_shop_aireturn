@@ -1,0 +1,312 @@
+{
+  "D1": {
+    "completed": true,
+    "scenario": "D1",
+    "name": "D1 (Standard Benchmark - Chuẩn)",
+    "total_images": 456,
+    "processed": 456,
+    "failed_execution": 0,
+    "damage_detection_rate": 52.63157894736842,
+    "tp": {
+      "crack": 92,
+      "chip": 0,
+      "stain": 102
+    },
+    "fp": {
+      "crack": 62,
+      "chip": 35,
+      "stain": 114,
+      "ribbon": 8,
+      "thread": 27
+    },
+    "fn": {
+      "crack": 60,
+      "chip": 152,
+      "stain": 50
+    },
+    "gt_counts": {
+      "crack": 152,
+      "chip": 152,
+      "stain": 152
+    },
+    "misclassified": 36,
+    "off_target_fp": 210,
+    "mean_latency_ms": 2584.663866446933,
+    "p95_latency_ms": 2857.6133999958984,
+    "per_class": {
+      "crack": {
+        "precision": 59.74,
+        "recall": 60.53,
+        "f1": 0.6013,
+        "tp": 92,
+        "fp": 62,
+        "fn": 60
+      },
+      "chip": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 35,
+        "fn": 152
+      },
+      "stain": {
+        "precision": 47.22,
+        "recall": 67.11,
+        "f1": 0.5543,
+        "tp": 102,
+        "fp": 114,
+        "fn": 50
+      }
+    },
+    "macro_f1": 0.3852
+  },
+  "D2": {
+    "completed": true,
+    "scenario": "D2",
+    "name": "D2 (Specular Glare - Lóa sáng)",
+    "total_images": 456,
+    "processed": 456,
+    "failed_execution": 0,
+    "damage_detection_rate": 53.289473684210535,
+    "tp": {
+      "crack": 92,
+      "chip": 0,
+      "stain": 102
+    },
+    "fp": {
+      "crack": 67,
+      "chip": 34,
+      "stain": 143,
+      "ribbon": 8,
+      "thread": 27
+    },
+    "fn": {
+      "crack": 60,
+      "chip": 152,
+      "stain": 50
+    },
+    "gt_counts": {
+      "crack": 152,
+      "chip": 152,
+      "stain": 152
+    },
+    "misclassified": 36,
+    "off_target_fp": 243,
+    "mean_latency_ms": 2515.091459868512,
+    "p95_latency_ms": 2722.1104749842198,
+    "per_class": {
+      "crack": {
+        "precision": 57.86,
+        "recall": 60.53,
+        "f1": 0.5916,
+        "tp": 92,
+        "fp": 67,
+        "fn": 60
+      },
+      "chip": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 34,
+        "fn": 152
+      },
+      "stain": {
+        "precision": 41.63,
+        "recall": 67.11,
+        "f1": 0.5139,
+        "tp": 102,
+        "fp": 143,
+        "fn": 50
+      }
+    },
+    "macro_f1": 0.3685
+  },
+  "D3": {
+    "completed": true,
+    "scenario": "D3",
+    "name": "D3 (Illumination - Ánh sáng)",
+    "total_images": 456,
+    "processed": 456,
+    "failed_execution": 0,
+    "damage_detection_rate": 62.06140350877193,
+    "tp": {
+      "crack": 82,
+      "chip": 2,
+      "stain": 100
+    },
+    "fp": {
+      "crack": 49,
+      "chip": 52,
+      "stain": 632,
+      "ribbon": 8,
+      "thread": 14
+    },
+    "fn": {
+      "crack": 70,
+      "chip": 150,
+      "stain": 52
+    },
+    "gt_counts": {
+      "crack": 152,
+      "chip": 152,
+      "stain": 152
+    },
+    "misclassified": 46,
+    "off_target_fp": 709,
+    "mean_latency_ms": 2713.809549999975,
+    "p95_latency_ms": 3293.604199992842,
+    "per_class": {
+      "crack": {
+        "precision": 62.6,
+        "recall": 53.95,
+        "f1": 0.5795,
+        "tp": 82,
+        "fp": 49,
+        "fn": 70
+      },
+      "chip": {
+        "precision": 3.7,
+        "recall": 1.32,
+        "f1": 0.0194,
+        "tp": 2,
+        "fp": 52,
+        "fn": 150
+      },
+      "stain": {
+        "precision": 13.66,
+        "recall": 65.79,
+        "f1": 0.2262,
+        "tp": 100,
+        "fp": 632,
+        "fn": 52
+      }
+    },
+    "macro_f1": 0.2751
+  },
+  "D4": {
+    "completed": true,
+    "scenario": "D4",
+    "name": "D4 (Perspective Tilt - Rung/Lệch)",
+    "total_images": 456,
+    "processed": 456,
+    "failed_execution": 0,
+    "damage_detection_rate": 55.04385964912281,
+    "tp": {
+      "crack": 88,
+      "chip": 0,
+      "stain": 100
+    },
+    "fp": {
+      "crack": 63,
+      "chip": 55,
+      "stain": 124,
+      "ribbon": 10,
+      "thread": 31
+    },
+    "fn": {
+      "crack": 64,
+      "chip": 152,
+      "stain": 52
+    },
+    "gt_counts": {
+      "crack": 152,
+      "chip": 152,
+      "stain": 152
+    },
+    "misclassified": 38,
+    "off_target_fp": 245,
+    "mean_latency_ms": 2747.2051208334738,
+    "p95_latency_ms": 3075.4263250055374,
+    "per_class": {
+      "crack": {
+        "precision": 58.28,
+        "recall": 57.89,
+        "f1": 0.5809,
+        "tp": 88,
+        "fp": 63,
+        "fn": 64
+      },
+      "chip": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 55,
+        "fn": 152
+      },
+      "stain": {
+        "precision": 44.64,
+        "recall": 65.79,
+        "f1": 0.5319,
+        "tp": 100,
+        "fp": 124,
+        "fn": 52
+      }
+    },
+    "macro_f1": 0.3709
+  },
+  "D5": {
+    "completed": true,
+    "scenario": "D5",
+    "name": "D5 (Intricate Artistry - Hoa văn)",
+    "total_images": 456,
+    "processed": 456,
+    "failed_execution": 0,
+    "damage_detection_rate": 96.9298245614035,
+    "tp": {
+      "crack": 20,
+      "chip": 3,
+      "stain": 87
+    },
+    "fp": {
+      "crack": 52,
+      "chip": 66,
+      "stain": 521,
+      "ribbon": 82,
+      "thread": 131
+    },
+    "fn": {
+      "crack": 132,
+      "chip": 149,
+      "stain": 65
+    },
+    "gt_counts": {
+      "crack": 152,
+      "chip": 152,
+      "stain": 152
+    },
+    "misclassified": 301,
+    "off_target_fp": 551,
+    "mean_latency_ms": 2748.0360013169843,
+    "p95_latency_ms": 3034.0366500022355,
+    "per_class": {
+      "crack": {
+        "precision": 27.78,
+        "recall": 13.16,
+        "f1": 0.1786,
+        "tp": 20,
+        "fp": 52,
+        "fn": 132
+      },
+      "chip": {
+        "precision": 4.35,
+        "recall": 1.97,
+        "f1": 0.0271,
+        "tp": 3,
+        "fp": 66,
+        "fn": 149
+      },
+      "stain": {
+        "precision": 14.31,
+        "recall": 57.24,
+        "f1": 0.2289,
+        "tp": 87,
+        "fp": 521,
+        "fn": 65
+      }
+    },
+    "macro_f1": 0.1449
+  }
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "defect_id": 242,
+    "sku": "B20",
+    "view": "front",
+    "defect_type": "crack",
+    "class_id": 1,
+    "bbox_xywh": [
+      380,
+      576,
+      18,
+      68
+    ],
+    "image_size": [
+      542,
+      924
+    ],
+    "filename": "defect_242_B20_01_front_crack_01.png",
+    "src_path": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\training\\synthetic_images\\B20_01_front_crack_01.png"
+  },
+  {
+    "defect_id": 362,
+    "sku": "B6",
+    "view": "front",
+    "defect_type": "crack",
+    "class_id": 1,
+    "bbox_xywh": [
+      118,
+      345,
+      51,
+      76
+    ],
+    "image_size": [
+      642,
+      920
+    ],
+    "filename": "defect_362_B6_01_front_crack_01.png",
+    "src_path": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\training\\synthetic_images\\B6_01_front_crack_01.png"
+  }
+]

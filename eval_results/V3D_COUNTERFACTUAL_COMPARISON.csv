@@ -1,0 +1,6 @@
+Config_ID,Config_Name,Description,Normal_Cands_Review,Normal_Cands_Normal,Normal_Cands_Fail,Normal_Image_Pass_Count,Normal_Image_Review_Count,Normal_Image_Fail_Count,Autonomous_Pass_Rate,Normal_Image_Non_Pass_Rate,Defect_GT_Confirmed,Defect_GT_Review,Defect_GT_Missed,Defect_Gross_Recall_Pct,Defect_Pure_Confirmed_Recall_Pct,Correct_Class_Confirmed_Recall_Pct
+A0,Baseline Production,Full consensus hierarchy with OtherExpert and Platt scaling,130,0,0,0/5,5/5,0/5,0.0%,100.0%,70,25,1,98.96%,72.92%,37.50%
+A1,No OtherExpert in Consensus,Completely remove Other from fused scores; physical experts only,128,0,2,0/5,4/5,1/5,0.0%,100.0%,76,19,1,98.96%,79.17%,41.67%
+A2,Energy Factor Only,Set Suppression Product P=1.0 (isolate energy saturation effect),128,0,2,0/5,4/5,1/5,0.0%,100.0%,93,2,1,98.96%,96.88%,30.21%
+A3,Suppression Product Only,Set Energy Factor E=1.0 (isolate physical suppression effect),130,0,0,0/5,5/5,0/5,0.0%,100.0%,70,25,1,98.96%,72.92%,37.50%
+A4,Linear Calibration (No Platt),Use raw scores directly as fused scores without Platt scaling,130,0,0,0/5,5/5,0/5,0.0%,100.0%,69,26,1,98.96%,71.88%,37.50%

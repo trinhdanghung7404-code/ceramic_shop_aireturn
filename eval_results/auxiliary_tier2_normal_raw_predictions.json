@@ -1,0 +1,130 @@
+{
+  "intact_21_B2_front_raw.jpg": {
+    "sku": "B2",
+    "filename": "intact_21_B2_front_raw.jpg",
+    "alignment_status": "ALIGNMENT_DEGRADED",
+    "metrics": {
+      "hausdorff_dist_px": 194.62,
+      "ncc": 0.9753,
+      "gdc": 0.97,
+      "edge_pixels_evaluated": 181212
+    },
+    "product_verdict": "NEEDS_HUMAN_REVIEW",
+    "confirmed_count": 0,
+    "review_count": 37,
+    "normal_count": 0,
+    "total_proposals": 37
+  },
+  "intact_22_B3_front_raw.jpg": {
+    "sku": "B3",
+    "filename": "intact_22_B3_front_raw.jpg",
+    "alignment_status": "ALIGNMENT_DEGRADED",
+    "metrics": {
+      "hausdorff_dist_px": 191.21,
+      "ncc": 0.9309,
+      "gdc": 0.9454,
+      "edge_pixels_evaluated": 132510
+    },
+    "product_verdict": "NEEDS_HUMAN_REVIEW",
+    "confirmed_count": 0,
+    "review_count": 45,
+    "normal_count": 0,
+    "total_proposals": 45
+  },
+  "intact_23_B4_front_raw.jpg": {
+    "sku": "B4",
+    "filename": "intact_23_B4_front_raw.jpg",
+    "alignment_status": "ALIGNMENT_DEGRADED",
+    "metrics": {
+      "hausdorff_dist_px": 189.51,
+      "ncc": 0.7605,
+      "gdc": 0.2775,
+      "edge_pixels_evaluated": 45217
+    },
+    "product_verdict": "NEEDS_HUMAN_REVIEW",
+    "confirmed_count": 0,
+    "review_count": 32,
+    "normal_count": 0,
+    "total_proposals": 32
+  },
+  "intact_25_B7_front_raw.jpg": {
+    "sku": "B7",
+    "filename": "intact_25_B7_front_raw.jpg",
+    "alignment_status": "ALIGNMENT_DEGRADED",
+    "metrics": {
+      "hausdorff_dist_px": 203.38,
+      "ncc": 0.9604,
+      "gdc": 0.9194,
+      "edge_pixels_evaluated": 119723
+    },
+    "product_verdict": "NEEDS_HUMAN_REVIEW",
+    "confirmed_count": 0,
+    "review_count": 60,
+    "normal_count": 0,
+    "total_proposals": 60
+  },
+  "intact_26_B8_front_raw.jpg": {
+    "sku": "B8",
+    "filename": "intact_26_B8_front_raw.jpg",
+    "alignment_status": "ALIGNMENT_DEGRADED",
+    "metrics": {
+      "hausdorff_dist_px": 225.51,
+      "ncc": 0.953,
+      "gdc": 0.8792,
+      "edge_pixels_evaluated": 82215
+    },
+    "product_verdict": "NEEDS_HUMAN_REVIEW",
+    "confirmed_count": 0,
+    "review_count": 47,
+    "normal_count": 0,
+    "total_proposals": 47
+  },
+  "intact_27_B9_front_raw.jpg": {
+    "sku": "B9",
+    "filename": "intact_27_B9_front_raw.jpg",
+    "alignment_status": "ALIGNMENT_DEGRADED",
+    "metrics": {
+      "hausdorff_dist_px": 181.04,
+      "ncc": -0.0743,
+      "gdc": 0.1912,
+      "edge_pixels_evaluated": 129839
+    },
+    "product_verdict": "NEEDS_HUMAN_REVIEW",
+    "confirmed_count": 0,
+    "review_count": 51,
+    "normal_count": 0,
+    "total_proposals": 51
+  },
+  "intact_29_B11_front_raw.jpg": {
+    "sku": "B11",
+    "filename": "intact_29_B11_front_raw.jpg",
+    "alignment_status": "ALIGNMENT_DEGRADED",
+    "metrics": {
+      "hausdorff_dist_px": 207.29,
+      "ncc": 0.96,
+      "gdc": 0.9207,
+      "edge_pixels_evaluated": 177677
+    },
+    "product_verdict": "NEEDS_HUMAN_REVIEW",
+    "confirmed_count": 0,
+    "review_count": 60,
+    "normal_count": 0,
+    "total_proposals": 60
+  },
+  "intact_30_B12_front_raw.jpg": {
+    "sku": "B12",
+    "filename": "intact_30_B12_front_raw.jpg",
+    "alignment_status": "ALIGNMENT_DEGRADED",
+    "metrics": {
+      "hausdorff_dist_px": 247.68,
+      "ncc": 0.9693,
+      "gdc": 0.9632,
+      "edge_pixels_evaluated": 187074
+    },
+    "product_verdict": "NEEDS_HUMAN_REVIEW",
+    "confirmed_count": 0,
+    "review_count": 45,
+    "normal_count": 0,
+    "total_proposals": 45
+  }
+}

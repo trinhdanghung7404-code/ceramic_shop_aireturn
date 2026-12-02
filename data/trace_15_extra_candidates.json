@@ -1,0 +1,884 @@
+[
+  {
+    "image": "intact_01_B1_front",
+    "bbox_canvas": [
+      258,
+      302,
+      6,
+      11
+    ],
+    "bbox_raw": [
+      247,
+      294,
+      6,
+      11
+    ],
+    "contour_area": 8.0,
+    "bbox_area": 66,
+    "arc_length": 25.97,
+    "max_dim": 11,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_01_B1_front",
+    "bbox_canvas": [
+      354,
+      138,
+      13,
+      13
+    ],
+    "bbox_raw": [
+      347,
+      123,
+      14,
+      14
+    ],
+    "contour_area": 1.5,
+    "bbox_area": 169,
+    "arc_length": 33.53,
+    "max_dim": 13,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_02_B1_back",
+    "bbox_canvas": [
+      740,
+      841,
+      8,
+      12
+    ],
+    "bbox_raw": [
+      749,
+      857,
+      8,
+      13
+    ],
+    "contour_area": 1.0,
+    "bbox_area": 96,
+    "arc_length": 26.38,
+    "max_dim": 12,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_02_B1_back",
+    "bbox_canvas": [
+      215,
+      591,
+      2,
+      15
+    ],
+    "bbox_raw": [
+      199,
+      595,
+      2,
+      16
+    ],
+    "contour_area": 8.0,
+    "bbox_area": 30,
+    "arc_length": 28.66,
+    "max_dim": 15,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_02_B1_back",
+    "bbox_canvas": [
+      779,
+      366,
+      4,
+      13
+    ],
+    "bbox_raw": [
+      790,
+      359,
+      4,
+      14
+    ],
+    "contour_area": 0.0,
+    "bbox_area": 52,
+    "arc_length": 24.49,
+    "max_dim": 13,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_02_B1_back",
+    "bbox_canvas": [
+      252,
+      336,
+      5,
+      15
+    ],
+    "bbox_raw": [
+      238,
+      328,
+      5,
+      16
+    ],
+    "contour_area": 0.0,
+    "bbox_area": 75,
+    "arc_length": 29.31,
+    "max_dim": 15,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_02_B1_back",
+    "bbox_canvas": [
+      664,
+      150,
+      11,
+      13
+    ],
+    "bbox_raw": [
+      669,
+      133,
+      12,
+      14
+    ],
+    "contour_area": 0.0,
+    "bbox_area": 143,
+    "arc_length": 31.28,
+    "max_dim": 13,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_05_B5_front",
+    "bbox_canvas": [
+      430,
+      792,
+      14,
+      3
+    ],
+    "bbox_raw": [
+      427,
+      801,
+      15,
+      3
+    ],
+    "contour_area": 18.0,
+    "bbox_area": 42,
+    "arc_length": 19.66,
+    "max_dim": 14,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_05_B5_front",
+    "bbox_canvas": [
+      706,
+      521,
+      6,
+      8
+    ],
+    "bbox_raw": [
+      713,
+      520,
+      6,
+      8
+    ],
+    "contour_area": 23.0,
+    "bbox_area": 48,
+    "arc_length": 20.49,
+    "max_dim": 8,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_05_B5_front",
+    "bbox_canvas": [
+      430,
+      485,
+      14,
+      5
+    ],
+    "bbox_raw": [
+      427,
+      482,
+      15,
+      5
+    ],
+    "contour_area": 19.0,
+    "bbox_area": 70,
+    "arc_length": 27.31,
+    "max_dim": 14,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_05_B5_front",
+    "bbox_canvas": [
+      393,
+      480,
+      10,
+      9
+    ],
+    "bbox_raw": [
+      389,
+      477,
+      10,
+      9
+    ],
+    "contour_area": 22.0,
+    "bbox_area": 90,
+    "arc_length": 26.38,
+    "max_dim": 10,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_05_B5_front",
+    "bbox_canvas": [
+      512,
+      459,
+      13,
+      5
+    ],
+    "bbox_raw": [
+      512,
+      456,
+      13,
+      5
+    ],
+    "contour_area": 14.0,
+    "bbox_area": 65,
+    "arc_length": 26.31,
+    "max_dim": 13,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_05_B5_front",
+    "bbox_canvas": [
+      251,
+      249,
+      8,
+      12
+    ],
+    "bbox_raw": [
+      241,
+      238,
+      8,
+      12
+    ],
+    "contour_area": 5.5,
+    "bbox_area": 96,
+    "arc_length": 26.97,
+    "max_dim": 12,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_05_B5_front",
+    "bbox_canvas": [
+      714,
+      185,
+      8,
+      11
+    ],
+    "bbox_raw": [
+      722,
+      171,
+      8,
+      11
+    ],
+    "contour_area": 1.5,
+    "bbox_area": 88,
+    "arc_length": 25.38,
+    "max_dim": 11,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_05_B5_front",
+    "bbox_canvas": [
+      418,
+      89,
+      13,
+      7
+    ],
+    "bbox_raw": [
+      415,
+      72,
+      13,
+      7
+    ],
+    "contour_area": 7.5,
+    "bbox_area": 91,
+    "arc_length": 28.38,
+    "max_dim": 13,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_05_B5_front",
+    "bbox_canvas": [
+      574,
+      85,
+      14,
+      6
+    ],
+    "bbox_raw": [
+      576,
+      67,
+      15,
+      6
+    ],
+    "contour_area": 5.0,
+    "bbox_area": 84,
+    "arc_length": 27.97,
+    "max_dim": 14,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      639,
+      895,
+      19,
+      3
+    ],
+    "bbox_raw": [
+      623,
+      801,
+      16,
+      3
+    ],
+    "contour_area": 15.0,
+    "bbox_area": 57,
+    "arc_length": 26.66,
+    "max_dim": 19,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      619,
+      883,
+      16,
+      3
+    ],
+    "bbox_raw": [
+      606,
+      791,
+      14,
+      3
+    ],
+    "contour_area": 15.5,
+    "bbox_area": 48,
+    "arc_length": 27.9,
+    "max_dim": 16,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      438,
+      877,
+      11,
+      4
+    ],
+    "bbox_raw": [
+      452,
+      786,
+      9,
+      3
+    ],
+    "contour_area": 13.5,
+    "bbox_area": 44,
+    "arc_length": 32.97,
+    "max_dim": 11,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      434,
+      871,
+      14,
+      4
+    ],
+    "bbox_raw": [
+      448,
+      781,
+      12,
+      3
+    ],
+    "contour_area": 12.0,
+    "bbox_area": 56,
+    "arc_length": 26.49,
+    "max_dim": 14,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      679,
+      816,
+      5,
+      12
+    ],
+    "bbox_raw": [
+      657,
+      734,
+      4,
+      10
+    ],
+    "contour_area": 18.0,
+    "bbox_area": 60,
+    "arc_length": 28.38,
+    "max_dim": 12,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      511,
+      769,
+      9,
+      10
+    ],
+    "bbox_raw": [
+      514,
+      694,
+      8,
+      9
+    ],
+    "contour_area": 11.0,
+    "bbox_area": 90,
+    "arc_length": 39.28,
+    "max_dim": 10,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      580,
+      760,
+      12,
+      6
+    ],
+    "bbox_raw": [
+      573,
+      686,
+      10,
+      5
+    ],
+    "contour_area": 6.0,
+    "bbox_area": 72,
+    "arc_length": 25.56,
+    "max_dim": 12,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      408,
+      754,
+      12,
+      10
+    ],
+    "bbox_raw": [
+      426,
+      681,
+      10,
+      9
+    ],
+    "contour_area": 20.5,
+    "bbox_area": 120,
+    "arc_length": 35.21,
+    "max_dim": 12,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      623,
+      747,
+      12,
+      7
+    ],
+    "bbox_raw": [
+      609,
+      675,
+      10,
+      6
+    ],
+    "contour_area": 16.5,
+    "bbox_area": 84,
+    "arc_length": 28.38,
+    "max_dim": 12,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      587,
+      746,
+      7,
+      13
+    ],
+    "bbox_raw": [
+      578,
+      674,
+      6,
+      11
+    ],
+    "contour_area": 18.5,
+    "bbox_area": 91,
+    "arc_length": 31.8,
+    "max_dim": 13,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      617,
+      726,
+      6,
+      6
+    ],
+    "bbox_raw": [
+      604,
+      657,
+      5,
+      5
+    ],
+    "contour_area": 19.0,
+    "bbox_area": 36,
+    "arc_length": 15.49,
+    "max_dim": 6,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      369,
+      715,
+      13,
+      13
+    ],
+    "bbox_raw": [
+      393,
+      648,
+      11,
+      11
+    ],
+    "contour_area": 12.5,
+    "bbox_area": 169,
+    "arc_length": 37.53,
+    "max_dim": 13,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      396,
+      713,
+      10,
+      10
+    ],
+    "bbox_raw": [
+      416,
+      646,
+      9,
+      9
+    ],
+    "contour_area": 10.0,
+    "bbox_area": 100,
+    "arc_length": 25.63,
+    "max_dim": 10,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      326,
+      702,
+      13,
+      10
+    ],
+    "bbox_raw": [
+      356,
+      637,
+      11,
+      9
+    ],
+    "contour_area": 1.5,
+    "bbox_area": 130,
+    "arc_length": 31.04,
+    "max_dim": 13,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      305,
+      699,
+      5,
+      13
+    ],
+    "bbox_raw": [
+      338,
+      634,
+      4,
+      11
+    ],
+    "contour_area": 4.0,
+    "bbox_area": 65,
+    "arc_length": 26.31,
+    "max_dim": 13,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      491,
+      697,
+      11,
+      9
+    ],
+    "bbox_raw": [
+      497,
+      632,
+      9,
+      8
+    ],
+    "contour_area": 9.5,
+    "bbox_area": 99,
+    "arc_length": 27.8,
+    "max_dim": 11,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      403,
+      689,
+      12,
+      8
+    ],
+    "bbox_raw": [
+      422,
+      626,
+      10,
+      7
+    ],
+    "contour_area": 6.5,
+    "bbox_area": 96,
+    "arc_length": 26.73,
+    "max_dim": 12,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      671,
+      666,
+      11,
+      12
+    ],
+    "bbox_raw": [
+      650,
+      606,
+      9,
+      10
+    ],
+    "contour_area": 8.0,
+    "bbox_area": 132,
+    "arc_length": 25.56,
+    "max_dim": 12,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      529,
+      665,
+      10,
+      6
+    ],
+    "bbox_raw": [
+      529,
+      605,
+      9,
+      5
+    ],
+    "contour_area": 16.0,
+    "bbox_area": 60,
+    "arc_length": 24.31,
+    "max_dim": 10,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      504,
+      611,
+      12,
+      7
+    ],
+    "bbox_raw": [
+      508,
+      559,
+      10,
+      6
+    ],
+    "contour_area": 13.0,
+    "bbox_area": 84,
+    "arc_length": 37.46,
+    "max_dim": 12,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      486,
+      610,
+      13,
+      10
+    ],
+    "bbox_raw": [
+      492,
+      558,
+      11,
+      9
+    ],
+    "contour_area": 19.0,
+    "bbox_area": 130,
+    "arc_length": 32.8,
+    "max_dim": 13,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      414,
+      598,
+      11,
+      9
+    ],
+    "bbox_raw": [
+      431,
+      548,
+      9,
+      8
+    ],
+    "contour_area": 15.5,
+    "bbox_area": 99,
+    "arc_length": 30.21,
+    "max_dim": 11,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      408,
+      597,
+      11,
+      12
+    ],
+    "bbox_raw": [
+      426,
+      547,
+      9,
+      10
+    ],
+    "contour_area": 14.0,
+    "bbox_area": 132,
+    "arc_length": 35.63,
+    "max_dim": 12,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      679,
+      546,
+      12,
+      12
+    ],
+    "bbox_raw": [
+      657,
+      504,
+      10,
+      10
+    ],
+    "contour_area": 13.5,
+    "bbox_area": 144,
+    "arc_length": 42.28,
+    "max_dim": 12,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      649,
+      163,
+      13,
+      9
+    ],
+    "bbox_raw": [
+      631,
+      178,
+      11,
+      8
+    ],
+    "contour_area": 15.5,
+    "bbox_area": 117,
+    "arc_length": 45.11,
+    "max_dim": 13,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  },
+  {
+    "image": "intact_09_B14_front",
+    "bbox_canvas": [
+      555,
+      107,
+      10,
+      8
+    ],
+    "bbox_raw": [
+      551,
+      130,
+      9,
+      7
+    ],
+    "contour_area": 6.5,
+    "bbox_area": 80,
+    "arc_length": 31.8,
+    "max_dim": 10,
+    "std_filter": "REJECTED (SPECK_NOISE)",
+    "suite_filter": "ACCEPTED (RELAXED_SPECK)"
+  }
+]

@@ -31,6 +31,7 @@ if hasattr(sys.stderr, "reconfigure"):
     sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
 from fastapi import FastAPI, Request, UploadFile, File, Form, Query
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import HTMLResponse, JSONResponse, Response, FileResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
@@ -74,6 +75,13 @@ async def lifespan(app: FastAPI):
 app = FastAPI(
     title="Ceramic Defect Inspection Server - Module4_AIReturn",
     lifespan=lifespan
+)
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 templates = Jinja2Templates(directory=TEMPLATES_DIR)
 
@@ -125,7 +133,7 @@ async def serve_ghost_image(product_id: str, filename: str):
                 break
 
     if not target_pdir or not os.path.isdir(target_pdir):
-        return JSONResponse({"error": f"Ghost directory not found for {product_id}"}, status_code=404)
+        return JSONResponse({"error": f"Không tìm thấy thư mục ảnh mẫu cho {product_id}"}, status_code=404)
 
     clean_name = os.path.basename(filename).lower()
     base_stem = clean_name.replace(".png", "").replace(".jpg", "").replace("_nb", "")
@@ -166,7 +174,7 @@ async def serve_ghost_image(product_id: str, filename: str):
     except Exception:
         pass
 
-    return JSONResponse({"error": f"Ghost file not found for {product_id}/{filename}"}, status_code=404)
+    return JSONResponse({"error": f"Không tìm thấy ảnh mẫu {product_id}/{filename}"}, status_code=404)
 
 
 # Serve ghost overlay images
@@ -470,7 +478,7 @@ async def upload_image(
 
     view = LEGACY_VIEW_MAP.get(view.lower(), view.lower())
     if view not in VIEWS:
-        return JSONResponse({"error": f"Invalid view: {view}. Allowed: {VIEWS}"}, status_code=400)
+        return JSONResponse({"error": f"Góc chụp không hợp lệ: {view}"}, status_code=400)
 
     image_bytes = await image.read()
 
@@ -725,7 +733,7 @@ def _execute_preprocess_sync(session_id: str) -> Dict[str, Any]:
     """
     session_dir = os.path.join(UPLOADS_DIR, session_id)
     if not os.path.isdir(session_dir):
-        return JSONResponse({"error": "Session directory không tồn tại"}, status_code=404)
+        return JSONResponse({"error": "Không tìm thấy thư mục phiên chụp"}, status_code=404)
 
     session = _get_or_recover_session(session_id)
     product_id = session.get("product_id", "B1") if session else "B1"
@@ -818,7 +826,7 @@ def _execute_detect_sync(session_id: str) -> Dict[str, Any]:
     """Hàm đồng bộ thực thi Soi lỗi đối chiếu vi sai ReferencePipeline."""
     session_dir = os.path.join(UPLOADS_DIR, session_id)
     if not os.path.isdir(session_dir):
-        return JSONResponse({"error": "Session directory không tồn tại"}, status_code=404)
+        return JSONResponse({"error": "Không tìm thấy thư mục phiên chụp"}, status_code=404)
 
     results = {}
     try:
@@ -872,7 +880,7 @@ def _execute_detect_sync(session_id: str) -> Dict[str, Any]:
                     "defects": report.get("defects", []),
                 }
             else:
-                view_res = {"status": "pending", "message": f"View {view} not captured or processed."}
+                view_res = {"status": "pending", "message": f"Góc {view} chưa được chụp hoặc xử lý."}
 
             results_views[view] = view_res
             results[view] = view_res  # Giữ backward-compatibility cho detect_meta.get(view)

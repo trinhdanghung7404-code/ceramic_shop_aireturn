@@ -1,0 +1,118 @@
+{
+  "product_id": "B10_02_back",
+  "image_name": "B10_02_back_crack_00.png",
+  "is_damaged": true,
+  "defect_count": 3,
+  "damage_percentage": 0.562,
+  "severity": "DEFECTIVE",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\eval_results\\ORIGINAL_PIPELINE_REPLAY_2026_11_20\\visualizations\\B10_02_back_B10_02_back_crack_00_result.jpg",
+  "vase_bbox": [
+    221,
+    57,
+    581,
+    918
+  ],
+  "ablation_mode": "B",
+  "local_search_k": 7,
+  "artwork_penalty": 40.0,
+  "candidate_audit": [
+    {
+      "bbox": [
+        668,
+        165,
+        17,
+        7
+      ],
+      "area": 42.5,
+      "max_sob": 453.8503723144531,
+      "p95_sob": 412.5328369140625,
+      "min_dL": -221.0,
+      "mean_chroma": 6.9360432624816895,
+      "is_crack": true,
+      "is_chip": false,
+      "is_stain": false,
+      "pred_class": 0,
+      "probs": [
+        0.7556,
+        0.0734,
+        0.0172,
+        0.1538
+      ],
+      "veto_triggered": true,
+      "override_eligible": false,
+      "veto_rejected": true,
+      "ablation_mode": "B"
+    },
+    {
+      "bbox": [
+        487,
+        65,
+        28,
+        102
+      ],
+      "area": 619.5,
+      "max_sob": 642.3786010742188,
+      "p95_sob": 147.78485107421875,
+      "min_dL": -210.0,
+      "mean_chroma": 18.36359214782715,
+      "is_crack": true,
+      "is_chip": true,
+      "is_stain": true,
+      "pred_class": 0,
+      "probs": [
+        0.7656,
+        0.0971,
+        0.0308,
+        0.1064
+      ],
+      "veto_triggered": true,
+      "override_eligible": true,
+      "veto_rejected": false,
+      "ablation_mode": "B"
+    }
+  ],
+  "defects": [
+    {
+      "category": "stain",
+      "label": "STAIN (94%)",
+      "bbox": [
+        547,
+        187,
+        17,
+        125
+      ],
+      "area_pixels": 245.0,
+      "x_norm": 0.5945,
+      "y_norm": 0.2168,
+      "h_norm": 0.1348
+    },
+    {
+      "category": "stain",
+      "label": "STAIN (94%)",
+      "bbox": [
+        438,
+        186,
+        83,
+        181
+      ],
+      "area_pixels": 1487.5,
+      "x_norm": 0.4308,
+      "y_norm": 0.246,
+      "h_norm": 0.1953
+    },
+    {
+      "category": "stain",
+      "label": "STAIN (10%)",
+      "bbox": [
+        487,
+        65,
+        28,
+        102
+      ],
+      "area_pixels": 619.5,
+      "x_norm": 0.45,
+      "y_norm": 0.0634,
+      "h_norm": 0.1097
+    }
+  ]
+}

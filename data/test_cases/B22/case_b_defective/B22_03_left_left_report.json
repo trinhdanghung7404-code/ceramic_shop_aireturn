@@ -1,0 +1,45 @@
+{
+  "product_id": "B22_03_left",
+  "image_name": "left.png",
+  "is_damaged": true,
+  "defect_count": 2,
+  "damage_percentage": 0.408,
+  "severity": "DEFECTIVE",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\data\\test_cases\\B22\\case_b_defective\\B22_03_left_left_result.jpg",
+  "vase_bbox": [
+    151,
+    52,
+    721,
+    919
+  ],
+  "defects": [
+    {
+      "category": "stain",
+      "label": "STAIN (99%)",
+      "bbox": [
+        547,
+        701,
+        51,
+        44
+      ],
+      "area_pixels": 1477.0,
+      "x_norm": 0.5924,
+      "y_norm": 0.7301,
+      "h_norm": 0.0479
+    },
+    {
+      "category": "chip",
+      "label": "CHIP (95%)",
+      "bbox": [
+        631,
+        95,
+        29,
+        20
+      ],
+      "area_pixels": 246.0,
+      "x_norm": 0.9248,
+      "y_norm": 0.0577,
+      "h_norm": 0.0218
+    }
+  ]
+}

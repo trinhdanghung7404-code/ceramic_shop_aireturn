@@ -1,0 +1,1139 @@
+{
+  "cfg0_baseline": {
+    "name": "Baseline Alone (T=450, K=7, P=40, Mode=B)",
+    "use_branch_b1": false,
+    "focal_case_242": {
+      "defect_id": 242,
+      "sku": "B20",
+      "view": "front",
+      "hit_strict": false,
+      "gt_bbox": [
+        622,
+        626,
+        18,
+        68
+      ],
+      "gt_bbox_area": 1224,
+      "raw_dE_px_ge_28": 320,
+      "raw_dE_px_density_pct": 26.14,
+      "gt_coverage_bbox": 0.0,
+      "center_in_candidate": false,
+      "matched_branch": null,
+      "matched_cand_bbox": null,
+      "inter_cand_mask_px": 0,
+      "base_candidate_count": 15,
+      "branch_b1_candidate_count": 0,
+      "total_candidate_count": 15,
+      "overlap_with_base": 0,
+      "added_from_branch": 0,
+      "b1_info": {
+        "pre_filter_count": 0,
+        "post_filter_count": 0
+      }
+    },
+    "case_b": {
+      "strict_anomaly_recall_pct": 50.0,
+      "strict_class_recall_pct": 50.0,
+      "strict_hits": 7,
+      "class_hits": 7,
+      "legacy_hits": 10,
+      "total_gt": 14,
+      "per_class_stats": {
+        "crack": {
+          "gt": 4,
+          "anom": 4,
+          "cls": 4
+        },
+        "chip": {
+          "gt": 5,
+          "anom": 0,
+          "cls": 0
+        },
+        "stain": {
+          "gt": 5,
+          "anom": 3,
+          "cls": 3
+        }
+      },
+      "total_branch_overlap": 0,
+      "total_branch_added": 0,
+      "coherence_rejected_by_orientation": {
+        "vertical": 0,
+        "horizontal": 0,
+        "diag_45": 0,
+        "diag_135": 0
+      },
+      "per_image": [
+        {
+          "sku": "B1",
+          "view": "front",
+          "gt_count": 1,
+          "base_cands": 1,
+          "b1_cands": 0,
+          "merged_cands": 1,
+          "strict_hits": 1
+        },
+        {
+          "sku": "B1",
+          "view": "back",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B1",
+          "view": "left",
+          "gt_count": 1,
+          "base_cands": 2,
+          "b1_cands": 0,
+          "merged_cands": 2,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B1",
+          "view": "right",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B5",
+          "view": "front",
+          "gt_count": 1,
+          "base_cands": 1,
+          "b1_cands": 0,
+          "merged_cands": 1,
+          "strict_hits": 1
+        },
+        {
+          "sku": "B5",
+          "view": "back",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B5",
+          "view": "left",
+          "gt_count": 1,
+          "base_cands": 1,
+          "b1_cands": 0,
+          "merged_cands": 1,
+          "strict_hits": 1
+        },
+        {
+          "sku": "B5",
+          "view": "right",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B14",
+          "view": "front",
+          "gt_count": 2,
+          "base_cands": 3,
+          "b1_cands": 0,
+          "merged_cands": 3,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B14",
+          "view": "back",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B14",
+          "view": "left",
+          "gt_count": 1,
+          "base_cands": 1,
+          "b1_cands": 0,
+          "merged_cands": 1,
+          "strict_hits": 1
+        },
+        {
+          "sku": "B14",
+          "view": "right",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B21",
+          "view": "front",
+          "gt_count": 2,
+          "base_cands": 1,
+          "b1_cands": 0,
+          "merged_cands": 1,
+          "strict_hits": 1
+        },
+        {
+          "sku": "B21",
+          "view": "back",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B21",
+          "view": "left",
+          "gt_count": 1,
+          "base_cands": 1,
+          "b1_cands": 0,
+          "merged_cands": 1,
+          "strict_hits": 1
+        },
+        {
+          "sku": "B21",
+          "view": "right",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B22",
+          "view": "front",
+          "gt_count": 2,
+          "base_cands": 1,
+          "b1_cands": 0,
+          "merged_cands": 1,
+          "strict_hits": 1
+        },
+        {
+          "sku": "B22",
+          "view": "back",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B22",
+          "view": "left",
+          "gt_count": 2,
+          "base_cands": 1,
+          "b1_cands": 0,
+          "merged_cands": 1,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B22",
+          "view": "right",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        }
+      ]
+    },
+    "intact_benchmark": {
+      "false_alarm_images": 0,
+      "false_alarm_rate_pct": 0.0,
+      "total_false_cands": 0,
+      "intact_branch_noise": {
+        "base_noise": 0,
+        "b1_noise": 0
+      },
+      "coherence_rejected_by_orientation": {
+        "vertical": 0,
+        "horizontal": 0,
+        "diag_45": 0,
+        "diag_135": 0
+      },
+      "per_image": [
+        {
+          "filename": "intact_01_B1_front.png",
+          "sku": "B1",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_02_B1_back.png",
+          "sku": "B1",
+          "view": "back",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_03_B1_left.png",
+          "sku": "B1",
+          "view": "left",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_04_B1_right.png",
+          "sku": "B1",
+          "view": "right",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_05_B5_front.png",
+          "sku": "B5",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_06_B5_back.png",
+          "sku": "B5",
+          "view": "back",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_07_B5_left.png",
+          "sku": "B5",
+          "view": "left",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_08_B5_right.png",
+          "sku": "B5",
+          "view": "right",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_09_B14_front.png",
+          "sku": "B14",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_10_B14_back.png",
+          "sku": "B14",
+          "view": "back",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_11_B14_left.png",
+          "sku": "B14",
+          "view": "left",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_12_B14_right.png",
+          "sku": "B14",
+          "view": "right",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_13_B21_front.png",
+          "sku": "B21",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_14_B21_back.png",
+          "sku": "B21",
+          "view": "back",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_15_B21_left.png",
+          "sku": "B21",
+          "view": "left",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_16_B21_right.png",
+          "sku": "B21",
+          "view": "right",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_17_B22_front.png",
+          "sku": "B22",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_18_B22_back.png",
+          "sku": "B22",
+          "view": "back",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_19_B22_left.png",
+          "sku": "B22",
+          "view": "left",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_20_B22_right.png",
+          "sku": "B22",
+          "view": "right",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_21_B2_front_raw.jpg",
+          "sku": "B2",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_22_B3_front_raw.jpg",
+          "sku": "B3",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_23_B4_front_raw.jpg",
+          "sku": "B4",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_24_B6_front_raw.jpg",
+          "sku": "B6",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_25_B7_front_raw.jpg",
+          "sku": "B7",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_26_B8_front_raw.jpg",
+          "sku": "B8",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_27_B9_front_raw.jpg",
+          "sku": "B9",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_28_B10_front_raw.jpg",
+          "sku": "B10",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_29_B11_front_raw.jpg",
+          "sku": "B11",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_30_B12_front_raw.jpg",
+          "sku": "B12",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        }
+      ]
+    },
+    "elapsed_seconds": 128.13
+  },
+  "cfg1_branch_b1": {
+    "name": "Baseline + Branch B1 (Directional Fissure Decoupling)",
+    "use_branch_b1": true,
+    "focal_case_242": {
+      "defect_id": 242,
+      "sku": "B20",
+      "view": "front",
+      "hit_strict": true,
+      "gt_bbox": [
+        622,
+        626,
+        18,
+        68
+      ],
+      "gt_bbox_area": 1224,
+      "raw_dE_px_ge_28": 320,
+      "raw_dE_px_density_pct": 26.14,
+      "gt_coverage_bbox": 0.4224,
+      "center_in_candidate": true,
+      "matched_branch": "branch_b1",
+      "matched_cand_bbox": [
+        619,
+        637,
+        14,
+        47
+      ],
+      "inter_cand_mask_px": 186,
+      "base_candidate_count": 15,
+      "branch_b1_candidate_count": 3,
+      "total_candidate_count": 18,
+      "overlap_with_base": 0,
+      "added_from_branch": 3,
+      "b1_info": {
+        "pre_filter_count": 1026,
+        "post_filter_count": 3
+      }
+    },
+    "case_b": {
+      "strict_anomaly_recall_pct": 50.0,
+      "strict_class_recall_pct": 50.0,
+      "strict_hits": 7,
+      "class_hits": 7,
+      "legacy_hits": 10,
+      "total_gt": 14,
+      "per_class_stats": {
+        "crack": {
+          "gt": 4,
+          "anom": 4,
+          "cls": 4
+        },
+        "chip": {
+          "gt": 5,
+          "anom": 0,
+          "cls": 0
+        },
+        "stain": {
+          "gt": 5,
+          "anom": 3,
+          "cls": 3
+        }
+      },
+      "total_branch_overlap": 0,
+      "total_branch_added": 3,
+      "coherence_rejected_by_orientation": {
+        "vertical": 7,
+        "horizontal": 8,
+        "diag_45": 2,
+        "diag_135": 15
+      },
+      "per_image": [
+        {
+          "sku": "B1",
+          "view": "front",
+          "gt_count": 1,
+          "base_cands": 1,
+          "b1_cands": 1,
+          "merged_cands": 2,
+          "strict_hits": 1
+        },
+        {
+          "sku": "B1",
+          "view": "back",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B1",
+          "view": "left",
+          "gt_count": 1,
+          "base_cands": 2,
+          "b1_cands": 0,
+          "merged_cands": 2,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B1",
+          "view": "right",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B5",
+          "view": "front",
+          "gt_count": 1,
+          "base_cands": 1,
+          "b1_cands": 0,
+          "merged_cands": 1,
+          "strict_hits": 1
+        },
+        {
+          "sku": "B5",
+          "view": "back",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B5",
+          "view": "left",
+          "gt_count": 1,
+          "base_cands": 1,
+          "b1_cands": 2,
+          "merged_cands": 3,
+          "strict_hits": 1
+        },
+        {
+          "sku": "B5",
+          "view": "right",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B14",
+          "view": "front",
+          "gt_count": 2,
+          "base_cands": 3,
+          "b1_cands": 0,
+          "merged_cands": 3,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B14",
+          "view": "back",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B14",
+          "view": "left",
+          "gt_count": 1,
+          "base_cands": 1,
+          "b1_cands": 0,
+          "merged_cands": 1,
+          "strict_hits": 1
+        },
+        {
+          "sku": "B14",
+          "view": "right",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B21",
+          "view": "front",
+          "gt_count": 2,
+          "base_cands": 1,
+          "b1_cands": 0,
+          "merged_cands": 1,
+          "strict_hits": 1
+        },
+        {
+          "sku": "B21",
+          "view": "back",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B21",
+          "view": "left",
+          "gt_count": 1,
+          "base_cands": 1,
+          "b1_cands": 0,
+          "merged_cands": 1,
+          "strict_hits": 1
+        },
+        {
+          "sku": "B21",
+          "view": "right",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B22",
+          "view": "front",
+          "gt_count": 2,
+          "base_cands": 1,
+          "b1_cands": 0,
+          "merged_cands": 1,
+          "strict_hits": 1
+        },
+        {
+          "sku": "B22",
+          "view": "back",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B22",
+          "view": "left",
+          "gt_count": 2,
+          "base_cands": 1,
+          "b1_cands": 0,
+          "merged_cands": 1,
+          "strict_hits": 0
+        },
+        {
+          "sku": "B22",
+          "view": "right",
+          "gt_count": 0,
+          "base_cands": 0,
+          "b1_cands": 0,
+          "merged_cands": 0,
+          "strict_hits": 0
+        }
+      ]
+    },
+    "intact_benchmark": {
+      "false_alarm_images": 0,
+      "false_alarm_rate_pct": 0.0,
+      "total_false_cands": 0,
+      "intact_branch_noise": {
+        "base_noise": 0,
+        "b1_noise": 0
+      },
+      "coherence_rejected_by_orientation": {
+        "vertical": 0,
+        "horizontal": 0,
+        "diag_45": 1,
+        "diag_135": 1
+      },
+      "per_image": [
+        {
+          "filename": "intact_01_B1_front.png",
+          "sku": "B1",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_02_B1_back.png",
+          "sku": "B1",
+          "view": "back",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_03_B1_left.png",
+          "sku": "B1",
+          "view": "left",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_04_B1_right.png",
+          "sku": "B1",
+          "view": "right",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_05_B5_front.png",
+          "sku": "B5",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_06_B5_back.png",
+          "sku": "B5",
+          "view": "back",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_07_B5_left.png",
+          "sku": "B5",
+          "view": "left",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_08_B5_right.png",
+          "sku": "B5",
+          "view": "right",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_09_B14_front.png",
+          "sku": "B14",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_10_B14_back.png",
+          "sku": "B14",
+          "view": "back",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_11_B14_left.png",
+          "sku": "B14",
+          "view": "left",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_12_B14_right.png",
+          "sku": "B14",
+          "view": "right",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_13_B21_front.png",
+          "sku": "B21",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_14_B21_back.png",
+          "sku": "B21",
+          "view": "back",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_15_B21_left.png",
+          "sku": "B21",
+          "view": "left",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_16_B21_right.png",
+          "sku": "B21",
+          "view": "right",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_17_B22_front.png",
+          "sku": "B22",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_18_B22_back.png",
+          "sku": "B22",
+          "view": "back",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_19_B22_left.png",
+          "sku": "B22",
+          "view": "left",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_20_B22_right.png",
+          "sku": "B22",
+          "view": "right",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_21_B2_front_raw.jpg",
+          "sku": "B2",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_22_B3_front_raw.jpg",
+          "sku": "B3",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_23_B4_front_raw.jpg",
+          "sku": "B4",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_24_B6_front_raw.jpg",
+          "sku": "B6",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_25_B7_front_raw.jpg",
+          "sku": "B7",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_26_B8_front_raw.jpg",
+          "sku": "B8",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_27_B9_front_raw.jpg",
+          "sku": "B9",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_28_B10_front_raw.jpg",
+          "sku": "B10",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_29_B11_front_raw.jpg",
+          "sku": "B11",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        },
+        {
+          "filename": "intact_30_B12_front_raw.jpg",
+          "sku": "B12",
+          "view": "front",
+          "base_cands": 0,
+          "b1_cands": 0,
+          "total_cands": 0,
+          "is_false_alarm": false,
+          "cands_detail": []
+        }
+      ]
+    },
+    "elapsed_seconds": 127.82
+  }
+}

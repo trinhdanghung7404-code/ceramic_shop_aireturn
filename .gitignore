@@ -20,3 +20,5 @@ uploads/*
 
 # Temporary synthetic generated images (re-generated on demand)
 training/synthetic_images/
+training/spatial_pairwise_dataset.pt
+

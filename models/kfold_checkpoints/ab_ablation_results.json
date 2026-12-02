@@ -1,0 +1,1397 @@
+{
+  "configurations": {
+    "A": {
+      "name": "Config A (Veto ON, Override OFF)",
+      "recall_defect_level": 64.29,
+      "false_alarm_images": 0,
+      "false_alarm_image_rate": 0.0,
+      "false_candidates_count": 0,
+      "detected_gt": 9,
+      "total_gt": 14
+    },
+    "B": {
+      "name": "Config B (Veto ON, Override ON - Baseline)",
+      "recall_defect_level": 71.43,
+      "false_alarm_images": 0,
+      "false_alarm_image_rate": 0.0,
+      "false_candidates_count": 0,
+      "detected_gt": 10,
+      "total_gt": 14
+    },
+    "C": {
+      "name": "Config C (Veto OFF, Override ON)",
+      "recall_defect_level": 71.43,
+      "false_alarm_images": 0,
+      "false_alarm_image_rate": 0.0,
+      "false_candidates_count": 0,
+      "detected_gt": 10,
+      "total_gt": 14
+    },
+    "D": {
+      "name": "Config D (Veto OFF, Override OFF)",
+      "recall_defect_level": 71.43,
+      "false_alarm_images": 0,
+      "false_alarm_image_rate": 0.0,
+      "false_candidates_count": 0,
+      "detected_gt": 10,
+      "total_gt": 14
+    }
+  },
+  "comparisons": {
+    "rescue_count_B_vs_A": 1,
+    "override_cost_candidates_B_vs_A": 0,
+    "override_cost_images_B_vs_A": 0
+  },
+  "focal_cases": {
+    "defect_242_B20": {
+      "A": {
+        "detected": true,
+        "total_defects_in_img": 14,
+        "matched_defects": [
+          {
+            "label": "STAIN (98%)",
+            "bbox": [
+              397,
+              549,
+              135,
+              55
+            ],
+            "inter": 28,
+            "iou": 0.0032
+          }
+        ],
+        "audit": [
+          {
+            "bbox": [
+              520,
+              835,
+              21,
+              15
+            ],
+            "area": 62.5,
+            "max_sob": 478.55413818359375,
+            "p95_sob": 390.4874572753906,
+            "min_dL": -171.0,
+            "mean_chroma": 3.6981730461120605,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": false,
+            "pred_class": 2,
+            "probs": [
+              0.0624,
+              0.005,
+              0.5421,
+              0.3905
+            ],
+            "veto_triggered": false,
+            "override_eligible": false,
+            "veto_rejected": false,
+            "ablation_mode": "A"
+          },
+          {
+            "bbox": [
+              346,
+              722,
+              305,
+              156
+            ],
+            "area": 19151.5,
+            "max_sob": 617.1865844726562,
+            "p95_sob": 413.1415100097656,
+            "min_dL": -211.0,
+            "mean_chroma": 5.198461055755615,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": false,
+            "pred_class": 3,
+            "probs": [
+              0.3785,
+              0.0062,
+              0.0625,
+              0.5528
+            ],
+            "veto_triggered": true,
+            "override_eligible": true,
+            "veto_rejected": true,
+            "ablation_mode": "A"
+          },
+          {
+            "bbox": [
+              397,
+              549,
+              135,
+              55
+            ],
+            "area": 2385.0,
+            "max_sob": 332.1382751464844,
+            "p95_sob": 0.0,
+            "min_dL": -50.0,
+            "mean_chroma": 17.608747482299805,
+            "is_crack": false,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 3,
+            "probs": [
+              0.0039,
+              0.0021,
+              0.04,
+              0.9539
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "A"
+          },
+          {
+            "bbox": [
+              439,
+              445,
+              72,
+              31
+            ],
+            "area": 675.0,
+            "max_sob": 386.88580322265625,
+            "p95_sob": 280.57220458984375,
+            "min_dL": -169.0,
+            "mean_chroma": 26.826547622680664,
+            "is_crack": false,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 1,
+            "probs": [
+              0.0032,
+              0.8972,
+              0.0032,
+              0.0964
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "A"
+          },
+          {
+            "bbox": [
+              648,
+              380,
+              17,
+              37
+            ],
+            "area": 127.5,
+            "max_sob": 493.72833251953125,
+            "p95_sob": 349.0713806152344,
+            "min_dL": -181.0,
+            "mean_chroma": 6.835742950439453,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": false,
+            "pred_class": 0,
+            "probs": [
+              0.9643,
+              0.0187,
+              0.0125,
+              0.0046
+            ],
+            "veto_triggered": true,
+            "override_eligible": false,
+            "veto_rejected": true,
+            "ablation_mode": "A"
+          },
+          {
+            "bbox": [
+              390,
+              373,
+              290,
+              171
+            ],
+            "area": 20315.5,
+            "max_sob": 702.83251953125,
+            "p95_sob": 361.50439453125,
+            "min_dL": -202.0,
+            "mean_chroma": 17.729537963867188,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 2,
+            "probs": [
+              0.2756,
+              0.0118,
+              0.5729,
+              0.1398
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "A"
+          },
+          {
+            "bbox": [
+              512,
+              290,
+              31,
+              32
+            ],
+            "area": 189.0,
+            "max_sob": 531.3995971679688,
+            "p95_sob": 456.7867431640625,
+            "min_dL": -161.0,
+            "mean_chroma": 6.378514766693115,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": false,
+            "pred_class": 2,
+            "probs": [
+              0.0013,
+              0.0023,
+              0.9946,
+              0.0019
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "A"
+          },
+          {
+            "bbox": [
+              255,
+              268,
+              238,
+              175
+            ],
+            "area": 20200.0,
+            "max_sob": 685.2835083007812,
+            "p95_sob": 287.69244384765625,
+            "min_dL": -215.0,
+            "mean_chroma": 18.34986114501953,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 2,
+            "probs": [
+              0.3336,
+              0.0642,
+              0.5919,
+              0.0102
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "A"
+          },
+          {
+            "bbox": [
+              581,
+              159,
+              27,
+              31
+            ],
+            "area": 360.5,
+            "max_sob": 265.69036865234375,
+            "p95_sob": 177.6556854248047,
+            "min_dL": 5.0,
+            "mean_chroma": 15.60202693939209,
+            "is_crack": false,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 0,
+            "probs": [
+              0.6234,
+              0.0488,
+              0.0235,
+              0.3044
+            ],
+            "veto_triggered": true,
+            "override_eligible": false,
+            "veto_rejected": true,
+            "ablation_mode": "A"
+          },
+          {
+            "bbox": [
+              473,
+              147,
+              42,
+              56
+            ],
+            "area": 1755.5,
+            "max_sob": 224.8997039794922,
+            "p95_sob": 10.918224334716797,
+            "min_dL": 69.0,
+            "mean_chroma": 15.091029167175293,
+            "is_crack": false,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 2,
+            "probs": [
+              0.0339,
+              0.0082,
+              0.8337,
+              0.1243
+            ],
+            "veto_triggered": false,
+            "override_eligible": false,
+            "veto_rejected": false,
+            "ablation_mode": "A"
+          },
+          {
+            "bbox": [
+              412,
+              134,
+              53,
+              37
+            ],
+            "area": 671.0,
+            "max_sob": 541.7724609375,
+            "p95_sob": 418.87384033203125,
+            "min_dL": -157.0,
+            "mean_chroma": 13.128700256347656,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 3,
+            "probs": [
+              0.0016,
+              0.0002,
+              0.0021,
+              0.9961
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "A"
+          }
+        ]
+      },
+      "B": {
+        "detected": true,
+        "total_defects_in_img": 15,
+        "matched_defects": [
+          {
+            "label": "STAIN (98%)",
+            "bbox": [
+              397,
+              549,
+              135,
+              55
+            ],
+            "inter": 28,
+            "iou": 0.0032
+          }
+        ],
+        "audit": [
+          {
+            "bbox": [
+              520,
+              835,
+              21,
+              15
+            ],
+            "area": 62.5,
+            "max_sob": 478.55413818359375,
+            "p95_sob": 390.4874572753906,
+            "min_dL": -171.0,
+            "mean_chroma": 3.6981730461120605,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": false,
+            "pred_class": 2,
+            "probs": [
+              0.0624,
+              0.005,
+              0.5421,
+              0.3905
+            ],
+            "veto_triggered": false,
+            "override_eligible": false,
+            "veto_rejected": false,
+            "ablation_mode": "B"
+          },
+          {
+            "bbox": [
+              346,
+              722,
+              305,
+              156
+            ],
+            "area": 19151.5,
+            "max_sob": 617.1865844726562,
+            "p95_sob": 413.1415100097656,
+            "min_dL": -211.0,
+            "mean_chroma": 5.198461055755615,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": false,
+            "pred_class": 3,
+            "probs": [
+              0.3785,
+              0.0062,
+              0.0625,
+              0.5528
+            ],
+            "veto_triggered": true,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "B"
+          },
+          {
+            "bbox": [
+              397,
+              549,
+              135,
+              55
+            ],
+            "area": 2385.0,
+            "max_sob": 332.1382751464844,
+            "p95_sob": 0.0,
+            "min_dL": -50.0,
+            "mean_chroma": 17.608747482299805,
+            "is_crack": false,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 3,
+            "probs": [
+              0.0039,
+              0.0021,
+              0.04,
+              0.9539
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "B"
+          },
+          {
+            "bbox": [
+              439,
+              445,
+              72,
+              31
+            ],
+            "area": 675.0,
+            "max_sob": 386.88580322265625,
+            "p95_sob": 280.57220458984375,
+            "min_dL": -169.0,
+            "mean_chroma": 26.826547622680664,
+            "is_crack": false,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 1,
+            "probs": [
+              0.0032,
+              0.8972,
+              0.0032,
+              0.0964
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "B"
+          },
+          {
+            "bbox": [
+              648,
+              380,
+              17,
+              37
+            ],
+            "area": 127.5,
+            "max_sob": 493.72833251953125,
+            "p95_sob": 349.0713806152344,
+            "min_dL": -181.0,
+            "mean_chroma": 6.835742950439453,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": false,
+            "pred_class": 0,
+            "probs": [
+              0.9643,
+              0.0187,
+              0.0125,
+              0.0046
+            ],
+            "veto_triggered": true,
+            "override_eligible": false,
+            "veto_rejected": true,
+            "ablation_mode": "B"
+          },
+          {
+            "bbox": [
+              390,
+              373,
+              290,
+              171
+            ],
+            "area": 20315.5,
+            "max_sob": 702.83251953125,
+            "p95_sob": 361.50439453125,
+            "min_dL": -202.0,
+            "mean_chroma": 17.729537963867188,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 2,
+            "probs": [
+              0.2756,
+              0.0118,
+              0.5729,
+              0.1398
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "B"
+          },
+          {
+            "bbox": [
+              512,
+              290,
+              31,
+              32
+            ],
+            "area": 189.0,
+            "max_sob": 531.3995971679688,
+            "p95_sob": 456.7867431640625,
+            "min_dL": -161.0,
+            "mean_chroma": 6.378514766693115,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": false,
+            "pred_class": 2,
+            "probs": [
+              0.0013,
+              0.0023,
+              0.9946,
+              0.0019
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "B"
+          },
+          {
+            "bbox": [
+              255,
+              268,
+              238,
+              175
+            ],
+            "area": 20200.0,
+            "max_sob": 685.2835083007812,
+            "p95_sob": 287.69244384765625,
+            "min_dL": -215.0,
+            "mean_chroma": 18.34986114501953,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 2,
+            "probs": [
+              0.3336,
+              0.0642,
+              0.5919,
+              0.0102
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "B"
+          },
+          {
+            "bbox": [
+              581,
+              159,
+              27,
+              31
+            ],
+            "area": 360.5,
+            "max_sob": 265.69036865234375,
+            "p95_sob": 177.6556854248047,
+            "min_dL": 5.0,
+            "mean_chroma": 15.60202693939209,
+            "is_crack": false,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 0,
+            "probs": [
+              0.6234,
+              0.0488,
+              0.0235,
+              0.3044
+            ],
+            "veto_triggered": true,
+            "override_eligible": false,
+            "veto_rejected": true,
+            "ablation_mode": "B"
+          },
+          {
+            "bbox": [
+              473,
+              147,
+              42,
+              56
+            ],
+            "area": 1755.5,
+            "max_sob": 224.8997039794922,
+            "p95_sob": 10.918224334716797,
+            "min_dL": 69.0,
+            "mean_chroma": 15.091029167175293,
+            "is_crack": false,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 2,
+            "probs": [
+              0.0339,
+              0.0082,
+              0.8337,
+              0.1243
+            ],
+            "veto_triggered": false,
+            "override_eligible": false,
+            "veto_rejected": false,
+            "ablation_mode": "B"
+          },
+          {
+            "bbox": [
+              412,
+              134,
+              53,
+              37
+            ],
+            "area": 671.0,
+            "max_sob": 541.7724609375,
+            "p95_sob": 418.87384033203125,
+            "min_dL": -157.0,
+            "mean_chroma": 13.128700256347656,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 3,
+            "probs": [
+              0.0016,
+              0.0002,
+              0.0021,
+              0.9961
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "B"
+          }
+        ]
+      },
+      "C": {
+        "detected": true,
+        "total_defects_in_img": 17,
+        "matched_defects": [
+          {
+            "label": "STAIN (98%)",
+            "bbox": [
+              397,
+              549,
+              135,
+              55
+            ],
+            "inter": 28,
+            "iou": 0.0032
+          }
+        ],
+        "audit": [
+          {
+            "bbox": [
+              520,
+              835,
+              21,
+              15
+            ],
+            "area": 62.5,
+            "max_sob": 478.55413818359375,
+            "p95_sob": 390.4874572753906,
+            "min_dL": -171.0,
+            "mean_chroma": 3.6981730461120605,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": false,
+            "pred_class": 2,
+            "probs": [
+              0.0624,
+              0.005,
+              0.5421,
+              0.3905
+            ],
+            "veto_triggered": false,
+            "override_eligible": false,
+            "veto_rejected": false,
+            "ablation_mode": "C"
+          },
+          {
+            "bbox": [
+              346,
+              722,
+              305,
+              156
+            ],
+            "area": 19151.5,
+            "max_sob": 617.1865844726562,
+            "p95_sob": 413.1415100097656,
+            "min_dL": -211.0,
+            "mean_chroma": 5.198461055755615,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": false,
+            "pred_class": 3,
+            "probs": [
+              0.3785,
+              0.0062,
+              0.0625,
+              0.5528
+            ],
+            "veto_triggered": true,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "C"
+          },
+          {
+            "bbox": [
+              397,
+              549,
+              135,
+              55
+            ],
+            "area": 2385.0,
+            "max_sob": 332.1382751464844,
+            "p95_sob": 0.0,
+            "min_dL": -50.0,
+            "mean_chroma": 17.608747482299805,
+            "is_crack": false,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 3,
+            "probs": [
+              0.0039,
+              0.0021,
+              0.04,
+              0.9539
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "C"
+          },
+          {
+            "bbox": [
+              439,
+              445,
+              72,
+              31
+            ],
+            "area": 675.0,
+            "max_sob": 386.88580322265625,
+            "p95_sob": 280.57220458984375,
+            "min_dL": -169.0,
+            "mean_chroma": 26.826547622680664,
+            "is_crack": false,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 1,
+            "probs": [
+              0.0032,
+              0.8972,
+              0.0032,
+              0.0964
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "C"
+          },
+          {
+            "bbox": [
+              648,
+              380,
+              17,
+              37
+            ],
+            "area": 127.5,
+            "max_sob": 493.72833251953125,
+            "p95_sob": 349.0713806152344,
+            "min_dL": -181.0,
+            "mean_chroma": 6.835742950439453,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": false,
+            "pred_class": 0,
+            "probs": [
+              0.9643,
+              0.0187,
+              0.0125,
+              0.0046
+            ],
+            "veto_triggered": true,
+            "override_eligible": false,
+            "veto_rejected": false,
+            "ablation_mode": "C"
+          },
+          {
+            "bbox": [
+              390,
+              373,
+              290,
+              171
+            ],
+            "area": 20315.5,
+            "max_sob": 702.83251953125,
+            "p95_sob": 361.50439453125,
+            "min_dL": -202.0,
+            "mean_chroma": 17.729537963867188,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 2,
+            "probs": [
+              0.2756,
+              0.0118,
+              0.5729,
+              0.1398
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "C"
+          },
+          {
+            "bbox": [
+              512,
+              290,
+              31,
+              32
+            ],
+            "area": 189.0,
+            "max_sob": 531.3995971679688,
+            "p95_sob": 456.7867431640625,
+            "min_dL": -161.0,
+            "mean_chroma": 6.378514766693115,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": false,
+            "pred_class": 2,
+            "probs": [
+              0.0013,
+              0.0023,
+              0.9946,
+              0.0019
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "C"
+          },
+          {
+            "bbox": [
+              255,
+              268,
+              238,
+              175
+            ],
+            "area": 20200.0,
+            "max_sob": 685.2835083007812,
+            "p95_sob": 287.69244384765625,
+            "min_dL": -215.0,
+            "mean_chroma": 18.34986114501953,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 2,
+            "probs": [
+              0.3336,
+              0.0642,
+              0.5919,
+              0.0102
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "C"
+          },
+          {
+            "bbox": [
+              581,
+              159,
+              27,
+              31
+            ],
+            "area": 360.5,
+            "max_sob": 265.69036865234375,
+            "p95_sob": 177.6556854248047,
+            "min_dL": 5.0,
+            "mean_chroma": 15.60202693939209,
+            "is_crack": false,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 0,
+            "probs": [
+              0.6234,
+              0.0488,
+              0.0235,
+              0.3044
+            ],
+            "veto_triggered": true,
+            "override_eligible": false,
+            "veto_rejected": false,
+            "ablation_mode": "C"
+          },
+          {
+            "bbox": [
+              473,
+              147,
+              42,
+              56
+            ],
+            "area": 1755.5,
+            "max_sob": 224.8997039794922,
+            "p95_sob": 10.918224334716797,
+            "min_dL": 69.0,
+            "mean_chroma": 15.091029167175293,
+            "is_crack": false,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 2,
+            "probs": [
+              0.0339,
+              0.0082,
+              0.8337,
+              0.1243
+            ],
+            "veto_triggered": false,
+            "override_eligible": false,
+            "veto_rejected": false,
+            "ablation_mode": "C"
+          },
+          {
+            "bbox": [
+              412,
+              134,
+              53,
+              37
+            ],
+            "area": 671.0,
+            "max_sob": 541.7724609375,
+            "p95_sob": 418.87384033203125,
+            "min_dL": -157.0,
+            "mean_chroma": 13.128700256347656,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 3,
+            "probs": [
+              0.0016,
+              0.0002,
+              0.0021,
+              0.9961
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "C"
+          }
+        ]
+      },
+      "D": {
+        "detected": true,
+        "total_defects_in_img": 17,
+        "matched_defects": [
+          {
+            "label": "STAIN (98%)",
+            "bbox": [
+              397,
+              549,
+              135,
+              55
+            ],
+            "inter": 28,
+            "iou": 0.0032
+          }
+        ],
+        "audit": [
+          {
+            "bbox": [
+              520,
+              835,
+              21,
+              15
+            ],
+            "area": 62.5,
+            "max_sob": 478.55413818359375,
+            "p95_sob": 390.4874572753906,
+            "min_dL": -171.0,
+            "mean_chroma": 3.6981730461120605,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": false,
+            "pred_class": 2,
+            "probs": [
+              0.0624,
+              0.005,
+              0.5421,
+              0.3905
+            ],
+            "veto_triggered": false,
+            "override_eligible": false,
+            "veto_rejected": false,
+            "ablation_mode": "D"
+          },
+          {
+            "bbox": [
+              346,
+              722,
+              305,
+              156
+            ],
+            "area": 19151.5,
+            "max_sob": 617.1865844726562,
+            "p95_sob": 413.1415100097656,
+            "min_dL": -211.0,
+            "mean_chroma": 5.198461055755615,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": false,
+            "pred_class": 3,
+            "probs": [
+              0.3785,
+              0.0062,
+              0.0625,
+              0.5528
+            ],
+            "veto_triggered": true,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "D"
+          },
+          {
+            "bbox": [
+              397,
+              549,
+              135,
+              55
+            ],
+            "area": 2385.0,
+            "max_sob": 332.1382751464844,
+            "p95_sob": 0.0,
+            "min_dL": -50.0,
+            "mean_chroma": 17.608747482299805,
+            "is_crack": false,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 3,
+            "probs": [
+              0.0039,
+              0.0021,
+              0.04,
+              0.9539
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "D"
+          },
+          {
+            "bbox": [
+              439,
+              445,
+              72,
+              31
+            ],
+            "area": 675.0,
+            "max_sob": 386.88580322265625,
+            "p95_sob": 280.57220458984375,
+            "min_dL": -169.0,
+            "mean_chroma": 26.826547622680664,
+            "is_crack": false,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 1,
+            "probs": [
+              0.0032,
+              0.8972,
+              0.0032,
+              0.0964
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "D"
+          },
+          {
+            "bbox": [
+              648,
+              380,
+              17,
+              37
+            ],
+            "area": 127.5,
+            "max_sob": 493.72833251953125,
+            "p95_sob": 349.0713806152344,
+            "min_dL": -181.0,
+            "mean_chroma": 6.835742950439453,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": false,
+            "pred_class": 0,
+            "probs": [
+              0.9643,
+              0.0187,
+              0.0125,
+              0.0046
+            ],
+            "veto_triggered": true,
+            "override_eligible": false,
+            "veto_rejected": false,
+            "ablation_mode": "D"
+          },
+          {
+            "bbox": [
+              390,
+              373,
+              290,
+              171
+            ],
+            "area": 20315.5,
+            "max_sob": 702.83251953125,
+            "p95_sob": 361.50439453125,
+            "min_dL": -202.0,
+            "mean_chroma": 17.729537963867188,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 2,
+            "probs": [
+              0.2756,
+              0.0118,
+              0.5729,
+              0.1398
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "D"
+          },
+          {
+            "bbox": [
+              512,
+              290,
+              31,
+              32
+            ],
+            "area": 189.0,
+            "max_sob": 531.3995971679688,
+            "p95_sob": 456.7867431640625,
+            "min_dL": -161.0,
+            "mean_chroma": 6.378514766693115,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": false,
+            "pred_class": 2,
+            "probs": [
+              0.0013,
+              0.0023,
+              0.9946,
+              0.0019
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "D"
+          },
+          {
+            "bbox": [
+              255,
+              268,
+              238,
+              175
+            ],
+            "area": 20200.0,
+            "max_sob": 685.2835083007812,
+            "p95_sob": 287.69244384765625,
+            "min_dL": -215.0,
+            "mean_chroma": 18.34986114501953,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 2,
+            "probs": [
+              0.3336,
+              0.0642,
+              0.5919,
+              0.0102
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "D"
+          },
+          {
+            "bbox": [
+              581,
+              159,
+              27,
+              31
+            ],
+            "area": 360.5,
+            "max_sob": 265.69036865234375,
+            "p95_sob": 177.6556854248047,
+            "min_dL": 5.0,
+            "mean_chroma": 15.60202693939209,
+            "is_crack": false,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 0,
+            "probs": [
+              0.6234,
+              0.0488,
+              0.0235,
+              0.3044
+            ],
+            "veto_triggered": true,
+            "override_eligible": false,
+            "veto_rejected": false,
+            "ablation_mode": "D"
+          },
+          {
+            "bbox": [
+              473,
+              147,
+              42,
+              56
+            ],
+            "area": 1755.5,
+            "max_sob": 224.8997039794922,
+            "p95_sob": 10.918224334716797,
+            "min_dL": 69.0,
+            "mean_chroma": 15.091029167175293,
+            "is_crack": false,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 2,
+            "probs": [
+              0.0339,
+              0.0082,
+              0.8337,
+              0.1243
+            ],
+            "veto_triggered": false,
+            "override_eligible": false,
+            "veto_rejected": false,
+            "ablation_mode": "D"
+          },
+          {
+            "bbox": [
+              412,
+              134,
+              53,
+              37
+            ],
+            "area": 671.0,
+            "max_sob": 541.7724609375,
+            "p95_sob": 418.87384033203125,
+            "min_dL": -157.0,
+            "mean_chroma": 13.128700256347656,
+            "is_crack": true,
+            "is_chip": false,
+            "is_stain": true,
+            "pred_class": 3,
+            "probs": [
+              0.0016,
+              0.0002,
+              0.0021,
+              0.9961
+            ],
+            "veto_triggered": false,
+            "override_eligible": true,
+            "veto_rejected": false,
+            "ablation_mode": "D"
+          }
+        ]
+      }
+    },
+    "defect_362_B6": {
+      "A": {
+        "detected": false,
+        "total_defects_in_img": 0,
+        "matched_defects": [],
+        "audit": []
+      },
+      "B": {
+        "detected": false,
+        "total_defects_in_img": 0,
+        "matched_defects": [],
+        "audit": []
+      },
+      "C": {
+        "detected": false,
+        "total_defects_in_img": 0,
+        "matched_defects": [],
+        "audit": []
+      },
+      "D": {
+        "detected": false,
+        "total_defects_in_img": 0,
+        "matched_defects": [],
+        "audit": []
+      }
+    }
+  },
+  "per_class": {
+    "A": {
+      "crack": {
+        "gt": 4,
+        "detected": 4
+      },
+      "chip": {
+        "gt": 5,
+        "detected": 2
+      },
+      "stain": {
+        "gt": 5,
+        "detected": 3
+      }
+    },
+    "B": {
+      "crack": {
+        "gt": 4,
+        "detected": 4
+      },
+      "chip": {
+        "gt": 5,
+        "detected": 2
+      },
+      "stain": {
+        "gt": 5,
+        "detected": 4
+      }
+    },
+    "C": {
+      "crack": {
+        "gt": 4,
+        "detected": 4
+      },
+      "chip": {
+        "gt": 5,
+        "detected": 2
+      },
+      "stain": {
+        "gt": 5,
+        "detected": 4
+      }
+    },
+    "D": {
+      "crack": {
+        "gt": 4,
+        "detected": 4
+      },
+      "chip": {
+        "gt": 5,
+        "detected": 2
+      },
+      "stain": {
+        "gt": 5,
+        "detected": 4
+      }
+    }
+  }
+}

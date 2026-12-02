@@ -1,0 +1,489 @@
+[
+  {
+    "case": "B1_01_front_chip_00",
+    "image_path": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\data\\overlays_verification\\overlay_B1_01_front_chip_00.png",
+    "gt_type": "chip",
+    "region": "rim",
+    "gt_box": [
+      358,
+      5,
+      44,
+      34
+    ],
+    "matched_prediction": {
+      "category": "chip",
+      "label": "CHIP (99%)",
+      "bbox": [
+        560,
+        61,
+        9,
+        9
+      ],
+      "bbox_raw": [
+        361,
+        13,
+        9,
+        9
+      ],
+      "area_pixels": 35.5,
+      "x_norm": 0.5843,
+      "y_norm": 0.0189,
+      "confidence": 0.998,
+      "dino_probs": [
+        0.0003,
+        0.0012,
+        0.998,
+        0.0005
+      ],
+      "decision_path": "DINO_HIGH_CONFIDENCE_CHIP"
+    },
+    "distance_px": 15.18,
+    "iou": 0.0541,
+    "total_defects_detected": 5,
+    "transform_info": {
+      "raw_size": [
+        628,
+        924
+      ],
+      "crop_box": [
+        0,
+        0,
+        628,
+        924
+      ],
+      "crop_size": [
+        628,
+        924
+      ],
+      "scale": 1.0043290043290043,
+      "new_size": [
+        630,
+        928
+      ],
+      "canvas_offset": [
+        197,
+        48
+      ],
+      "target_size": 1024
+    }
+  },
+  {
+    "case": "B1_01_front_chip_01",
+    "image_path": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\data\\overlays_verification\\overlay_B1_01_front_chip_01.png",
+    "gt_type": "chip",
+    "region": "body",
+    "gt_box": [
+      395,
+      495,
+      45,
+      35
+    ],
+    "matched_prediction": null,
+    "distance_px": null,
+    "iou": 0.0,
+    "total_defects_detected": 5,
+    "transform_info": {
+      "raw_size": [
+        628,
+        924
+      ],
+      "crop_box": [
+        0,
+        0,
+        628,
+        924
+      ],
+      "crop_size": [
+        628,
+        924
+      ],
+      "scale": 1.0043290043290043,
+      "new_size": [
+        630,
+        928
+      ],
+      "canvas_offset": [
+        197,
+        48
+      ],
+      "target_size": 1024
+    }
+  },
+  {
+    "case": "B1_02_back_chip_01",
+    "image_path": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\data\\overlays_verification\\overlay_B1_02_back_chip_01.png",
+    "gt_type": "chip",
+    "region": "base",
+    "gt_box": [
+      58,
+      784,
+      33,
+      40
+    ],
+    "matched_prediction": {
+      "category": "chip",
+      "label": "CHIP (99%)",
+      "bbox": [
+        262,
+        837,
+        25,
+        32
+      ],
+      "bbox_raw": [
+        63,
+        788,
+        25,
+        32
+      ],
+      "area_pixels": 136.0,
+      "x_norm": 0.1208,
+      "y_norm": 0.8684,
+      "confidence": 0.9984,
+      "dino_probs": [
+        0.0005,
+        0.0005,
+        0.9984,
+        0.0006
+      ],
+      "decision_path": "DINO_HIGH_CONFIDENCE_CHIP"
+    },
+    "distance_px": 1.0,
+    "iou": 0.6061,
+    "total_defects_detected": 9,
+    "transform_info": {
+      "raw_size": [
+        626,
+        927
+      ],
+      "crop_box": [
+        0,
+        0,
+        626,
+        927
+      ],
+      "crop_size": [
+        626,
+        927
+      ],
+      "scale": 1.0010787486515642,
+      "new_size": [
+        626,
+        928
+      ],
+      "canvas_offset": [
+        199,
+        48
+      ],
+      "target_size": 1024
+    }
+  },
+  {
+    "case": "B10_01_front_chip_01",
+    "image_path": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\data\\overlays_verification\\overlay_B10_01_front_chip_01.png",
+    "gt_type": "chip",
+    "region": "base",
+    "gt_box": [
+      442,
+      779,
+      40,
+      40
+    ],
+    "matched_prediction": {
+      "category": "chip",
+      "label": "CHIP (99%)",
+      "bbox": [
+        671,
+        839,
+        19,
+        25
+      ],
+      "bbox_raw": [
+        446,
+        783,
+        19,
+        25
+      ],
+      "area_pixels": 132.5,
+      "x_norm": 0.7909,
+      "y_norm": 0.8653,
+      "confidence": 0.9986,
+      "dino_probs": [
+        0.0003,
+        0.0004,
+        0.9986,
+        0.0006
+      ],
+      "decision_path": "DINO_HIGH_CONFIDENCE_CHIP"
+    },
+    "distance_px": 7.38,
+    "iou": 0.2969,
+    "total_defects_detected": 13,
+    "transform_info": {
+      "raw_size": [
+        577,
+        919
+      ],
+      "crop_box": [
+        0,
+        0,
+        577,
+        919
+      ],
+      "crop_size": [
+        577,
+        919
+      ],
+      "scale": 1.0097932535364527,
+      "new_size": [
+        582,
+        928
+      ],
+      "canvas_offset": [
+        221,
+        48
+      ],
+      "target_size": 1024
+    }
+  },
+  {
+    "case": "B1_01_front_crack_00",
+    "image_path": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\data\\overlays_verification\\overlay_B1_01_front_crack_00.png",
+    "gt_type": "crack",
+    "region": "rim",
+    "gt_box": [
+      311,
+      4,
+      54,
+      181
+    ],
+    "matched_prediction": {
+      "category": "crack",
+      "label": "CRACK (99%)",
+      "bbox": [
+        507,
+        51,
+        60,
+        186
+      ],
+      "bbox_raw": [
+        309,
+        3,
+        60,
+        185
+      ],
+      "area_pixels": 1215.5,
+      "x_norm": 0.5405,
+      "y_norm": 0.1037,
+      "confidence": 0.9975,
+      "dino_probs": [
+        0.0009,
+        0.9975,
+        0.0007,
+        0.0009
+      ],
+      "decision_path": "DINO_HIGH_CONFIDENCE_CRACK"
+    },
+    "distance_px": 1.41,
+    "iou": 0.8805,
+    "total_defects_detected": 5,
+    "transform_info": {
+      "raw_size": [
+        628,
+        924
+      ],
+      "crop_box": [
+        0,
+        0,
+        628,
+        924
+      ],
+      "crop_size": [
+        628,
+        924
+      ],
+      "scale": 1.0043290043290043,
+      "new_size": [
+        630,
+        928
+      ],
+      "canvas_offset": [
+        197,
+        48
+      ],
+      "target_size": 1024
+    }
+  },
+  {
+    "case": "B1_02_back_crack_00",
+    "image_path": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\data\\overlays_verification\\overlay_B1_02_back_crack_00.png",
+    "gt_type": "crack",
+    "region": "body",
+    "gt_box": [
+      272,
+      458,
+      191,
+      121
+    ],
+    "matched_prediction": {
+      "category": "stain",
+      "label": "STAIN (68%)",
+      "bbox": [
+        471,
+        505,
+        193,
+        126
+      ],
+      "bbox_raw": [
+        272,
+        457,
+        193,
+        126
+      ],
+      "area_pixels": 1496.5,
+      "x_norm": 0.5896,
+      "y_norm": 0.5609,
+      "confidence": 0.6847,
+      "dino_probs": [
+        0.2402,
+        0.03,
+        0.0451,
+        0.6847
+      ],
+      "decision_path": "DINO_HIGH_CONFIDENCE_STAIN"
+    },
+    "distance_px": 1.8,
+    "iou": 0.9504,
+    "total_defects_detected": 9,
+    "transform_info": {
+      "raw_size": [
+        626,
+        927
+      ],
+      "crop_box": [
+        0,
+        0,
+        626,
+        927
+      ],
+      "crop_size": [
+        626,
+        927
+      ],
+      "scale": 1.0010787486515642,
+      "new_size": [
+        626,
+        928
+      ],
+      "canvas_offset": [
+        199,
+        48
+      ],
+      "target_size": 1024
+    }
+  },
+  {
+    "case": "B1_01_front_stain_00",
+    "image_path": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\data\\overlays_verification\\overlay_B1_01_front_stain_00.png",
+    "gt_type": "stain",
+    "region": "body",
+    "gt_box": [
+      314,
+      416,
+      85,
+      75
+    ],
+    "matched_prediction": {
+      "category": "stain",
+      "label": "STAIN (99%)",
+      "bbox": [
+        516,
+        470,
+        78,
+        68
+      ],
+      "bbox_raw": [
+        318,
+        420,
+        78,
+        68
+      ],
+      "area_pixels": 3895.5,
+      "x_norm": 0.5692,
+      "y_norm": 0.4924,
+      "confidence": 0.9975,
+      "dino_probs": [
+        0.0012,
+        0.0004,
+        0.0009,
+        0.9975
+      ],
+      "decision_path": "DINO_HIGH_CONFIDENCE_STAIN"
+    },
+    "distance_px": 0.71,
+    "iou": 0.832,
+    "total_defects_detected": 6,
+    "transform_info": {
+      "raw_size": [
+        628,
+        924
+      ],
+      "crop_box": [
+        0,
+        0,
+        628,
+        924
+      ],
+      "crop_size": [
+        628,
+        924
+      ],
+      "scale": 1.0043290043290043,
+      "new_size": [
+        630,
+        928
+      ],
+      "canvas_offset": [
+        197,
+        48
+      ],
+      "target_size": 1024
+    }
+  },
+  {
+    "case": "intact_01_B1_front",
+    "image_path": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\data\\overlays_verification\\overlay_intact_01_B1_front.png",
+    "gt_type": "normal",
+    "region": "normal",
+    "gt_box": null,
+    "matched_prediction": null,
+    "distance_px": null,
+    "iou": 0.0,
+    "total_defects_detected": 6,
+    "transform_info": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "crop_box": [
+        176,
+        29,
+        848,
+        998
+      ],
+      "crop_size": [
+        672,
+        969
+      ],
+      "scale": 0.957688338493292,
+      "new_size": [
+        643,
+        928
+      ],
+      "canvas_offset": [
+        190,
+        48
+      ],
+      "target_size": 1024
+    }
+  }
+]

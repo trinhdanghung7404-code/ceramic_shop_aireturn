@@ -1,0 +1,4748 @@
+{
+  "b5_investigation_3_lines": [
+    {
+      "gt_id": "B5_01_front_crack_00",
+      "sku": "B5",
+      "gt_class": "CRACK",
+      "gt_box": [
+        330,
+        4,
+        49,
+        177
+      ],
+      "image_id": "B5_01_front_crack_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_01_front_crack_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0001"
+      ],
+      "chosen_cand_id": "PROP_0001",
+      "globally_qualified_id": "B5_01_front_crack_00::PROP_0001",
+      "candidate_bbox_canvas": [
+        495,
+        49,
+        60,
+        187
+      ],
+      "candidate_bbox_raw": [
+        325,
+        1,
+        59,
+        185
+      ],
+      "candidate_area": 1700,
+      "candidate_centroid": [
+        521.7405882352941,
+        145.99588235294118
+      ],
+      "feature_vector_hash": "f28692ffeab1",
+      "A_total": 80.805,
+      "iou": 0.7946,
+      "cov": 1.0,
+      "crack_score": 0.9426,
+      "chip_score": 0.4536,
+      "stain_score": 0.6837,
+      "other_score": 0.0492,
+      "assigned_category": "DISCOLORED_CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_2_DUAL_PHYSICAL_CRACK_STAIN"
+    },
+    {
+      "gt_id": "B5_01_front_crack_01",
+      "sku": "B5",
+      "gt_class": "CRACK",
+      "gt_box": [
+        340,
+        4,
+        121,
+        197
+      ],
+      "image_id": "B5_01_front_crack_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_01_front_crack_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0001"
+      ],
+      "chosen_cand_id": "PROP_0001",
+      "globally_qualified_id": "B5_01_front_crack_01::PROP_0001",
+      "candidate_bbox_canvas": [
+        506,
+        50,
+        139,
+        256
+      ],
+      "candidate_bbox_raw": [
+        336,
+        2,
+        138,
+        254
+      ],
+      "candidate_area": 3408,
+      "candidate_centroid": [
+        579.5046948356808,
+        184.70539906103286
+      ],
+      "feature_vector_hash": "44018a3362d6",
+      "A_total": 80.005,
+      "iou": 0.68,
+      "cov": 1.0,
+      "crack_score": 0.9463,
+      "chip_score": 0.4536,
+      "stain_score": 0.7568,
+      "other_score": 0.0484,
+      "assigned_category": "DISCOLORED_CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_2_DUAL_PHYSICAL_CRACK_STAIN"
+    },
+    {
+      "gt_id": "B5_01_front_chip_00",
+      "sku": "B5",
+      "gt_class": "CHIP",
+      "gt_box": [
+        234,
+        10,
+        35,
+        29
+      ],
+      "image_id": "B5_01_front_chip_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_01_front_chip_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0001"
+      ],
+      "chosen_cand_id": "PROP_0001",
+      "globally_qualified_id": "B5_01_front_chip_00::PROP_0001",
+      "candidate_bbox_canvas": [
+        406,
+        63,
+        32,
+        24
+      ],
+      "candidate_bbox_raw": [
+        237,
+        15,
+        32,
+        24
+      ],
+      "candidate_area": 293,
+      "candidate_centroid": [
+        423.07849829351534,
+        75.71331058020478
+      ],
+      "feature_vector_hash": "de77977fb9c0",
+      "A_total": 6.867,
+      "iou": 0.7567,
+      "cov": 0.7567,
+      "crack_score": 0.6564,
+      "chip_score": 0.305,
+      "stain_score": 0.109,
+      "other_score": 0.1512,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    }
+  ],
+  "detailed_records_96": [
+    {
+      "gt_id": "B1_01_front_crack_00",
+      "sku": "B1",
+      "gt_class": "CRACK",
+      "gt_box": [
+        311,
+        4,
+        54,
+        181
+      ],
+      "image_id": "B1_01_front_crack_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_01_front_crack_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0001"
+      ],
+      "chosen_cand_id": "PROP_0001",
+      "globally_qualified_id": "B1_01_front_crack_00::PROP_0001",
+      "candidate_bbox_canvas": [
+        504,
+        50,
+        65,
+        189
+      ],
+      "candidate_bbox_raw": [
+        307,
+        2,
+        65,
+        188
+      ],
+      "candidate_area": 1895,
+      "candidate_centroid": [
+        542.534036939314,
+        139.54564643799472
+      ],
+      "feature_vector_hash": "0d5a1f124aae",
+      "A_total": 71.201,
+      "iou": 0.7998,
+      "cov": 1.0,
+      "crack_score": 0.9443,
+      "chip_score": 0.4536,
+      "stain_score": 0.0777,
+      "other_score": 0.0513,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B1_01_front_crack_01",
+      "sku": "B1",
+      "gt_class": "CRACK",
+      "gt_box": [
+        199,
+        205,
+        62,
+        90
+      ],
+      "image_id": "B1_01_front_crack_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_01_front_crack_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0242"
+      ],
+      "chosen_cand_id": "PROP_0242",
+      "globally_qualified_id": "B1_01_front_crack_01::PROP_0242",
+      "candidate_bbox_canvas": [
+        349,
+        258,
+        111,
+        140
+      ],
+      "candidate_bbox_raw": [
+        152,
+        209,
+        111,
+        139
+      ],
+      "candidate_area": 1881,
+      "candidate_centroid": [
+        395.9665071770335,
+        331.92557150451887
+      ],
+      "feature_vector_hash": "461a35258582",
+      "A_total": 9.201,
+      "iou": 0.3401,
+      "cov": 0.9556,
+      "crack_score": 0.873,
+      "chip_score": 0.5,
+      "stain_score": 0.0629,
+      "other_score": 0.0765,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B1_01_front_chip_00",
+      "sku": "B1",
+      "gt_class": "CHIP",
+      "gt_box": [
+        358,
+        5,
+        44,
+        34
+      ],
+      "image_id": "B1_01_front_chip_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_01_front_chip_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0003"
+      ],
+      "chosen_cand_id": "PROP_0003",
+      "globally_qualified_id": "B1_01_front_chip_00::PROP_0003",
+      "candidate_bbox_canvas": [
+        557,
+        58,
+        39,
+        29
+      ],
+      "candidate_bbox_raw": [
+        359,
+        10,
+        39,
+        29
+      ],
+      "candidate_area": 463,
+      "candidate_centroid": [
+        573.3628509719223,
+        72.55291576673866
+      ],
+      "feature_vector_hash": "0ac0e5e7c370",
+      "A_total": 5.049,
+      "iou": 0.756,
+      "cov": 0.756,
+      "crack_score": 0.5343,
+      "chip_score": 0.4536,
+      "stain_score": 0.1026,
+      "other_score": 0.1557,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B1_01_front_chip_01",
+      "sku": "B1",
+      "gt_class": "CHIP",
+      "gt_box": [
+        395,
+        495,
+        45,
+        35
+      ],
+      "image_id": "B1_01_front_chip_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_01_front_chip_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1371"
+      ],
+      "chosen_cand_id": "PROP_1371",
+      "globally_qualified_id": "B1_01_front_chip_01::PROP_1371",
+      "candidate_bbox_canvas": [
+        597,
+        545,
+        40,
+        37
+      ],
+      "candidate_bbox_raw": [
+        399,
+        495,
+        40,
+        37
+      ],
+      "candidate_area": 830,
+      "candidate_centroid": [
+        615.0686746987952,
+        562.4
+      ],
+      "feature_vector_hash": "bdfaeaeee342",
+      "A_total": 4.418,
+      "iou": 0.8459,
+      "cov": 0.8889,
+      "crack_score": 0.0595,
+      "chip_score": 0.5,
+      "stain_score": 0.0666,
+      "other_score": 0.4273,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B1_01_front_stain_00",
+      "sku": "B1",
+      "gt_class": "STAIN",
+      "gt_box": [
+        314,
+        416,
+        85,
+        75
+      ],
+      "image_id": "B1_01_front_stain_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_01_front_stain_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1001"
+      ],
+      "chosen_cand_id": "PROP_1001",
+      "globally_qualified_id": "B1_01_front_stain_00::PROP_1001",
+      "candidate_bbox_canvas": [
+        510,
+        466,
+        91,
+        76
+      ],
+      "candidate_bbox_raw": [
+        313,
+        416,
+        91,
+        76
+      ],
+      "candidate_area": 2539,
+      "candidate_centroid": [
+        554.9373769200473,
+        503.4068530917684
+      ],
+      "feature_vector_hash": "143b4b1fd86e",
+      "A_total": 48.459,
+      "iou": 0.9218,
+      "cov": 1.0,
+      "crack_score": 0.9249,
+      "chip_score": 0.53,
+      "stain_score": 0.8336,
+      "other_score": 0.05,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B1_01_front_stain_01",
+      "sku": "B1",
+      "gt_class": "STAIN",
+      "gt_box": [
+        232,
+        438,
+        72,
+        54
+      ],
+      "image_id": "B1_01_front_stain_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_01_front_stain_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1129"
+      ],
+      "chosen_cand_id": "PROP_1129",
+      "globally_qualified_id": "B1_01_front_stain_01::PROP_1129",
+      "candidate_bbox_canvas": [
+        410,
+        487,
+        94,
+        57
+      ],
+      "candidate_bbox_raw": [
+        213,
+        437,
+        94,
+        57
+      ],
+      "candidate_area": 3108,
+      "candidate_centroid": [
+        462.7689832689833,
+        515.2387387387388
+      ],
+      "feature_vector_hash": "d88338b47969",
+      "A_total": 27.612,
+      "iou": 0.7256,
+      "cov": 1.0,
+      "crack_score": 0.4882,
+      "chip_score": 0.3834,
+      "stain_score": 0.0629,
+      "other_score": 0.2104,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B1_02_back_crack_00",
+      "sku": "B1",
+      "gt_class": "CRACK",
+      "gt_box": [
+        272,
+        458,
+        191,
+        121
+      ],
+      "image_id": "B1_02_back_crack_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_02_back_crack_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1018"
+      ],
+      "chosen_cand_id": "PROP_1018",
+      "globally_qualified_id": "B1_02_back_crack_00::PROP_1018",
+      "candidate_bbox_canvas": [
+        467,
+        502,
+        200,
+        135
+      ],
+      "candidate_bbox_raw": [
+        269,
+        454,
+        200,
+        135
+      ],
+      "candidate_area": 2395,
+      "candidate_centroid": [
+        565.1419624217119,
+        566.2187891440501
+      ],
+      "feature_vector_hash": "34b87ca9dfc3",
+      "A_total": 73.628,
+      "iou": 0.856,
+      "cov": 1.0,
+      "crack_score": 0.9429,
+      "chip_score": 0.5,
+      "stain_score": 0.7183,
+      "other_score": 0.049,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B1_02_back_crack_01",
+      "sku": "B1",
+      "gt_class": "CRACK",
+      "gt_box": [
+        222,
+        293,
+        161,
+        128
+      ],
+      "image_id": "B1_02_back_crack_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_02_back_crack_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0661"
+      ],
+      "chosen_cand_id": "PROP_0661",
+      "globally_qualified_id": "B1_02_back_crack_01::PROP_0661",
+      "candidate_bbox_canvas": [
+        417,
+        338,
+        171,
+        136
+      ],
+      "candidate_bbox_raw": [
+        219,
+        290,
+        171,
+        136
+      ],
+      "candidate_area": 2729,
+      "candidate_centroid": [
+        507.7086844998168,
+        427.9410040307805
+      ],
+      "feature_vector_hash": "7ce0f3c488f3",
+      "A_total": 45.707,
+      "iou": 0.8861,
+      "cov": 1.0,
+      "crack_score": 0.9418,
+      "chip_score": 0.5,
+      "stain_score": 0.7572,
+      "other_score": 0.049,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B1_02_back_chip_00",
+      "sku": "B1",
+      "gt_class": "CHIP",
+      "gt_box": [
+        318,
+        323,
+        45,
+        32
+      ],
+      "image_id": "B1_02_back_chip_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_02_back_chip_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0700"
+      ],
+      "chosen_cand_id": "PROP_0700",
+      "globally_qualified_id": "B1_02_back_chip_00::PROP_0700",
+      "candidate_bbox_canvas": [
+        518,
+        368,
+        46,
+        39
+      ],
+      "candidate_bbox_raw": [
+        320,
+        320,
+        46,
+        39
+      ],
+      "candidate_area": 889,
+      "candidate_centroid": [
+        539.5050618672666,
+        388.0596175478065
+      ],
+      "feature_vector_hash": "66e13e9584f1",
+      "A_total": 3.25,
+      "iou": 0.7406,
+      "cov": 0.9556,
+      "crack_score": 0.0548,
+      "chip_score": 0.4999,
+      "stain_score": 0.0666,
+      "other_score": 0.4376,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B1_02_back_chip_01",
+      "sku": "B1",
+      "gt_class": "CHIP",
+      "gt_box": [
+        58,
+        784,
+        33,
+        40
+      ],
+      "image_id": "B1_02_back_chip_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_02_back_chip_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1705"
+      ],
+      "chosen_cand_id": "PROP_1705",
+      "globally_qualified_id": "B1_02_back_chip_01::PROP_1705",
+      "candidate_bbox_canvas": [
+        260,
+        832,
+        30,
+        40
+      ],
+      "candidate_bbox_raw": [
+        62,
+        783,
+        30,
+        40
+      ],
+      "candidate_area": 513,
+      "candidate_centroid": [
+        276.83430799220275,
+        849.4074074074074
+      ],
+      "feature_vector_hash": "7d6781a52bb1",
+      "A_total": 19.387,
+      "iou": 0.8143,
+      "cov": 0.8568,
+      "crack_score": 0.5178,
+      "chip_score": 0.2843,
+      "stain_score": 0.1143,
+      "other_score": 0.1996,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B1_02_back_stain_00",
+      "sku": "B1",
+      "gt_class": "STAIN",
+      "gt_box": [
+        294,
+        513,
+        67,
+        62
+      ],
+      "image_id": "B1_02_back_stain_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_02_back_stain_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1224"
+      ],
+      "chosen_cand_id": "PROP_1224",
+      "globally_qualified_id": "B1_02_back_stain_00::PROP_1224",
+      "candidate_bbox_canvas": [
+        491,
+        561,
+        66,
+        65
+      ],
+      "candidate_bbox_raw": [
+        293,
+        512,
+        66,
+        65
+      ],
+      "candidate_area": 2617,
+      "candidate_centroid": [
+        525.4665647688192,
+        591.3034008406572
+      ],
+      "feature_vector_hash": "10f7ee1645f5",
+      "A_total": 34.256,
+      "iou": 0.913,
+      "cov": 0.9701,
+      "crack_score": 0.5655,
+      "chip_score": 0.515,
+      "stain_score": 0.8369,
+      "other_score": 0.0633,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B1_02_back_stain_01",
+      "sku": "B1",
+      "gt_class": "STAIN",
+      "gt_box": [
+        276,
+        652,
+        75,
+        69
+      ],
+      "image_id": "B1_02_back_stain_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_02_back_stain_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1566"
+      ],
+      "chosen_cand_id": "PROP_1566",
+      "globally_qualified_id": "B1_02_back_stain_01::PROP_1566",
+      "candidate_bbox_canvas": [
+        473,
+        703,
+        74,
+        70
+      ],
+      "candidate_bbox_raw": [
+        275,
+        654,
+        74,
+        70
+      ],
+      "candidate_area": 3454,
+      "candidate_centroid": [
+        510.2550665894615,
+        735.9209612044007
+      ],
+      "feature_vector_hash": "410cca42260c",
+      "A_total": 32.763,
+      "iou": 0.8951,
+      "cov": 0.9451,
+      "crack_score": 0.5493,
+      "chip_score": 0.5744,
+      "stain_score": 0.7993,
+      "other_score": 0.0654,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B1_03_left_crack_00",
+      "sku": "B1",
+      "gt_class": "CRACK",
+      "gt_box": [
+        270,
+        361,
+        183,
+        156
+      ],
+      "image_id": "B1_03_left_crack_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_03_left_crack_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0295"
+      ],
+      "chosen_cand_id": "PROP_0295",
+      "globally_qualified_id": "B1_03_left_crack_00::PROP_0295",
+      "candidate_bbox_canvas": [
+        465,
+        408,
+        193,
+        166
+      ],
+      "candidate_bbox_raw": [
+        267,
+        358,
+        192,
+        165
+      ],
+      "candidate_area": 2298,
+      "candidate_centroid": [
+        564.6035683202786,
+        490.5361183637946
+      ],
+      "feature_vector_hash": "98e8e9ba16c8",
+      "A_total": 70.483,
+      "iou": 0.9011,
+      "cov": 1.0,
+      "crack_score": 0.9379,
+      "chip_score": 0.5,
+      "stain_score": 0.1042,
+      "other_score": 0.0532,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B1_03_left_crack_01",
+      "sku": "B1",
+      "gt_class": "CRACK",
+      "gt_box": [
+        258,
+        422,
+        194,
+        122
+      ],
+      "image_id": "B1_03_left_crack_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_03_left_crack_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0421"
+      ],
+      "chosen_cand_id": "PROP_0421",
+      "globally_qualified_id": "B1_03_left_crack_01::PROP_0421",
+      "candidate_bbox_canvas": [
+        453,
+        468,
+        204,
+        132
+      ],
+      "candidate_bbox_raw": [
+        255,
+        418,
+        203,
+        131
+      ],
+      "candidate_area": 2475,
+      "candidate_centroid": [
+        548.7353535353535,
+        534.7911111111111
+      ],
+      "feature_vector_hash": "9daab6f98de2",
+      "A_total": 61.21,
+      "iou": 0.89,
+      "cov": 1.0,
+      "crack_score": 0.9409,
+      "chip_score": 0.5,
+      "stain_score": 0.0853,
+      "other_score": 0.0523,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B1_03_left_chip_00",
+      "sku": "B1",
+      "gt_class": "CHIP",
+      "gt_box": [
+        530,
+        785,
+        37,
+        44
+      ],
+      "image_id": "B1_03_left_chip_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_03_left_chip_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1246"
+      ],
+      "chosen_cand_id": "PROP_1246",
+      "globally_qualified_id": "B1_03_left_chip_00::PROP_1246",
+      "candidate_bbox_canvas": [
+        726,
+        836,
+        39,
+        42
+      ],
+      "candidate_bbox_raw": [
+        527,
+        785,
+        39,
+        42
+      ],
+      "candidate_area": 659,
+      "candidate_centroid": [
+        744.4081942336874,
+        854.4719271623673
+      ],
+      "feature_vector_hash": "ce31549bf01d",
+      "A_total": 19.681,
+      "iou": 0.862,
+      "cov": 0.9287,
+      "crack_score": 0.6996,
+      "chip_score": 0.2843,
+      "stain_score": 0.1582,
+      "other_score": 0.1297,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B1_03_left_chip_01",
+      "sku": "B1",
+      "gt_class": "CHIP",
+      "gt_box": [
+        365,
+        5,
+        40,
+        31
+      ],
+      "image_id": "B1_03_left_chip_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_03_left_chip_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0001"
+      ],
+      "chosen_cand_id": "PROP_0001",
+      "globally_qualified_id": "B1_03_left_chip_01::PROP_0001",
+      "candidate_bbox_canvas": [
+        565,
+        58,
+        36,
+        26
+      ],
+      "candidate_bbox_raw": [
+        366,
+        10,
+        36,
+        26
+      ],
+      "candidate_area": 338,
+      "candidate_centroid": [
+        580.2958579881657,
+        71.90532544378698
+      ],
+      "feature_vector_hash": "867974916590",
+      "A_total": 4.929,
+      "iou": 0.7548,
+      "cov": 0.7548,
+      "crack_score": 0.675,
+      "chip_score": 0.3456,
+      "stain_score": 0.0938,
+      "other_score": 0.1429,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B1_03_left_stain_00",
+      "sku": "B1",
+      "gt_class": "STAIN",
+      "gt_box": [
+        232,
+        312,
+        86,
+        76
+      ],
+      "image_id": "B1_03_left_stain_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_03_left_stain_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0230"
+      ],
+      "chosen_cand_id": "PROP_0230",
+      "globally_qualified_id": "B1_03_left_stain_00::PROP_0230",
+      "candidate_bbox_canvas": [
+        429,
+        362,
+        88,
+        76
+      ],
+      "candidate_bbox_raw": [
+        231,
+        313,
+        88,
+        76
+      ],
+      "candidate_area": 2121,
+      "candidate_centroid": [
+        473.05186232909006,
+        399.5110796793965
+      ],
+      "feature_vector_hash": "9d7aec52d2a2",
+      "A_total": 45.271,
+      "iou": 0.9522,
+      "cov": 0.9868,
+      "crack_score": 0.9229,
+      "chip_score": 0.515,
+      "stain_score": 0.8289,
+      "other_score": 0.0502,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B1_03_left_stain_01",
+      "sku": "B1",
+      "gt_class": "STAIN",
+      "gt_box": [
+        351,
+        564,
+        64,
+        60
+      ],
+      "image_id": "B1_03_left_stain_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_03_left_stain_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0866"
+      ],
+      "chosen_cand_id": "PROP_0866",
+      "globally_qualified_id": "B1_03_left_stain_01::PROP_0866",
+      "candidate_bbox_canvas": [
+        551,
+        609,
+        67,
+        68
+      ],
+      "candidate_bbox_raw": [
+        352,
+        559,
+        67,
+        68
+      ],
+      "candidate_area": 2419,
+      "candidate_centroid": [
+        585.1434477056634,
+        644.2335675899132
+      ],
+      "feature_vector_hash": "1dcba8c3a964",
+      "A_total": 31.935,
+      "iou": 0.8189,
+      "cov": 0.9844,
+      "crack_score": 0.7117,
+      "chip_score": 0.515,
+      "stain_score": 0.8146,
+      "other_score": 0.0607,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B1_04_right_crack_00",
+      "sku": "B1",
+      "gt_class": "CRACK",
+      "gt_box": [
+        223,
+        454,
+        202,
+        100
+      ],
+      "image_id": "B1_04_right_crack_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_04_right_crack_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0911"
+      ],
+      "chosen_cand_id": "PROP_0911",
+      "globally_qualified_id": "B1_04_right_crack_00::PROP_0911",
+      "candidate_bbox_canvas": [
+        419,
+        499,
+        212,
+        110
+      ],
+      "candidate_bbox_raw": [
+        220,
+        450,
+        211,
+        110
+      ],
+      "candidate_area": 2455,
+      "candidate_centroid": [
+        526.2199592668024,
+        545.9816700610997
+      ],
+      "feature_vector_hash": "490f8bcc6dff",
+      "A_total": 54.119,
+      "iou": 0.8703,
+      "cov": 1.0,
+      "crack_score": 0.9401,
+      "chip_score": 0.5,
+      "stain_score": 0.0879,
+      "other_score": 0.0526,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B1_04_right_crack_01",
+      "sku": "B1",
+      "gt_class": "CRACK",
+      "gt_box": [
+        296,
+        4,
+        35,
+        190
+      ],
+      "image_id": "B1_04_right_crack_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_04_right_crack_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0001"
+      ],
+      "chosen_cand_id": "PROP_0001",
+      "globally_qualified_id": "B1_04_right_crack_01::PROP_0001",
+      "candidate_bbox_canvas": [
+        489,
+        50,
+        47,
+        203
+      ],
+      "candidate_bbox_raw": [
+        290,
+        2,
+        47,
+        202
+      ],
+      "candidate_area": 1816,
+      "candidate_centroid": [
+        511.317731277533,
+        144.17786343612335
+      ],
+      "feature_vector_hash": "ddd31d1eee03",
+      "A_total": 39.151,
+      "iou": 0.7004,
+      "cov": 1.0,
+      "crack_score": 0.9406,
+      "chip_score": 0.4536,
+      "stain_score": 0.0926,
+      "other_score": 0.0527,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B1_04_right_chip_00",
+      "sku": "B1",
+      "gt_class": "CHIP",
+      "gt_box": [
+        207,
+        308,
+        42,
+        40
+      ],
+      "image_id": "B1_04_right_chip_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_04_right_chip_00.png",
+      "matched": true,
+      "num_eligible_primary": 2,
+      "eligible_primary_ids": [
+        "PROP_0602",
+        "PROP_0617"
+      ],
+      "chosen_cand_id": "PROP_0602",
+      "globally_qualified_id": "B1_04_right_chip_00::PROP_0602",
+      "candidate_bbox_canvas": [
+        403,
+        356,
+        30,
+        38
+      ],
+      "candidate_bbox_raw": [
+        204,
+        307,
+        30,
+        38
+      ],
+      "candidate_area": 509,
+      "candidate_centroid": [
+        419.0569744597249,
+        375.00785854616896
+      ],
+      "feature_vector_hash": "70e72cd67100",
+      "A_total": 3.799,
+      "iou": 0.5486,
+      "cov": 0.5946,
+      "crack_score": 0.0552,
+      "chip_score": 0.5,
+      "stain_score": 0.071,
+      "other_score": 0.4283,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B1_04_right_chip_01",
+      "sku": "B1",
+      "gt_class": "CHIP",
+      "gt_box": [
+        535,
+        784,
+        37,
+        42
+      ],
+      "image_id": "B1_04_right_chip_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_04_right_chip_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1662"
+      ],
+      "chosen_cand_id": "PROP_1662",
+      "globally_qualified_id": "B1_04_right_chip_01::PROP_1662",
+      "candidate_bbox_canvas": [
+        735,
+        824,
+        36,
+        50
+      ],
+      "candidate_bbox_raw": [
+        535,
+        773,
+        36,
+        50
+      ],
+      "candidate_area": 646,
+      "candidate_centroid": [
+        750.4969040247678,
+        850.5526315789474
+      ],
+      "feature_vector_hash": "d6f827f0763b",
+      "A_total": 20.42,
+      "iou": 0.72,
+      "cov": 0.9035,
+      "crack_score": 0.8751,
+      "chip_score": 0.2843,
+      "stain_score": 0.0879,
+      "other_score": 0.0841,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B1_04_right_stain_00",
+      "sku": "B1",
+      "gt_class": "STAIN",
+      "gt_box": [
+        265,
+        460,
+        69,
+        72
+      ],
+      "image_id": "B1_04_right_stain_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_04_right_stain_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0937"
+      ],
+      "chosen_cand_id": "PROP_0937",
+      "globally_qualified_id": "B1_04_right_stain_00::PROP_0937",
+      "candidate_bbox_canvas": [
+        463,
+        507,
+        80,
+        77
+      ],
+      "candidate_bbox_raw": [
+        264,
+        458,
+        80,
+        77
+      ],
+      "candidate_area": 2799,
+      "candidate_centroid": [
+        497.64880314398,
+        543.6841729188997
+      ],
+      "feature_vector_hash": "a54e8d214fb1",
+      "A_total": 12.687,
+      "iou": 0.8065,
+      "cov": 1.0,
+      "crack_score": 0.8999,
+      "chip_score": 0.515,
+      "stain_score": 0.8063,
+      "other_score": 0.0523,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B1_04_right_stain_01",
+      "sku": "B1",
+      "gt_class": "STAIN",
+      "gt_box": [
+        252,
+        468,
+        93,
+        77
+      ],
+      "image_id": "B1_04_right_stain_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B1_04_right_stain_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0967"
+      ],
+      "chosen_cand_id": "PROP_0967",
+      "globally_qualified_id": "B1_04_right_stain_01::PROP_0967",
+      "candidate_bbox_canvas": [
+        452,
+        513,
+        93,
+        88
+      ],
+      "candidate_bbox_raw": [
+        253,
+        463,
+        93,
+        88
+      ],
+      "candidate_area": 2550,
+      "candidate_centroid": [
+        501.15843137254905,
+        556.1847058823529
+      ],
+      "feature_vector_hash": "da989e4097b0",
+      "A_total": 47.523,
+      "iou": 0.8575,
+      "cov": 0.9892,
+      "crack_score": 0.9257,
+      "chip_score": 0.5,
+      "stain_score": 0.8272,
+      "other_score": 0.0501,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B10_01_front_crack_00",
+      "sku": "B10",
+      "gt_class": "CRACK",
+      "gt_box": [
+        307,
+        386,
+        187,
+        118
+      ],
+      "image_id": "B10_01_front_crack_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_01_front_crack_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0354"
+      ],
+      "chosen_cand_id": "PROP_0354",
+      "globally_qualified_id": "B10_01_front_crack_00::PROP_0354",
+      "candidate_bbox_canvas": [
+        527,
+        434,
+        198,
+        128
+      ],
+      "candidate_bbox_raw": [
+        304,
+        382,
+        196,
+        127
+      ],
+      "candidate_area": 2124,
+      "candidate_centroid": [
+        631.6398305084746,
+        494.1068738229755
+      ],
+      "feature_vector_hash": "7c553671b733",
+      "A_total": 79.602,
+      "iou": 0.8865,
+      "cov": 1.0,
+      "crack_score": 0.9395,
+      "chip_score": 0.5,
+      "stain_score": 0.0905,
+      "other_score": 0.0528,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B10_01_front_crack_01",
+      "sku": "B10",
+      "gt_class": "CRACK",
+      "gt_box": [
+        522,
+        342,
+        27,
+        33
+      ],
+      "image_id": "B10_01_front_crack_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_01_front_crack_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0337"
+      ],
+      "chosen_cand_id": "PROP_0337",
+      "globally_qualified_id": "B10_01_front_crack_01::PROP_0337",
+      "candidate_bbox_canvas": [
+        747,
+        400,
+        30,
+        28
+      ],
+      "candidate_bbox_raw": [
+        522,
+        349,
+        30,
+        28
+      ],
+      "candidate_area": 151,
+      "candidate_centroid": [
+        762.9933774834437,
+        413.94701986754967
+      ],
+      "feature_vector_hash": "a2d5c0f199be",
+      "A_total": 6.267,
+      "iou": 0.6822,
+      "cov": 0.7879,
+      "crack_score": 0.0614,
+      "chip_score": 0.4536,
+      "stain_score": 0.0632,
+      "other_score": 0.4718,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B10_01_front_chip_00",
+      "sku": "B10",
+      "gt_class": "CHIP",
+      "gt_box": [
+        292,
+        357,
+        37,
+        27
+      ],
+      "image_id": "B10_01_front_chip_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_01_front_chip_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0334"
+      ],
+      "chosen_cand_id": "PROP_0334",
+      "globally_qualified_id": "B10_01_front_chip_00::PROP_0334",
+      "candidate_bbox_canvas": [
+        514,
+        408,
+        38,
+        31
+      ],
+      "candidate_bbox_raw": [
+        291,
+        357,
+        38,
+        31
+      ],
+      "candidate_area": 619,
+      "candidate_centroid": [
+        533.0064620355412,
+        422.5363489499192
+      ],
+      "feature_vector_hash": "8b3f836f30f5",
+      "A_total": 4.02,
+      "iou": 0.848,
+      "cov": 1.0,
+      "crack_score": 0.0569,
+      "chip_score": 0.472,
+      "stain_score": 0.0632,
+      "other_score": 0.4651,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B10_01_front_chip_01",
+      "sku": "B10",
+      "gt_class": "CHIP",
+      "gt_box": [
+        442,
+        779,
+        40,
+        40
+      ],
+      "image_id": "B10_01_front_chip_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_01_front_chip_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_2334"
+      ],
+      "chosen_cand_id": "PROP_2334",
+      "globally_qualified_id": "B10_01_front_chip_01::PROP_2334",
+      "candidate_bbox_canvas": [
+        667,
+        834,
+        37,
+        37
+      ],
+      "candidate_bbox_raw": [
+        443,
+        778,
+        37,
+        37
+      ],
+      "candidate_area": 537,
+      "candidate_centroid": [
+        683.2104283054003,
+        849.4990689013035
+      ],
+      "feature_vector_hash": "e530c78140bf",
+      "A_total": 11.405,
+      "iou": 0.8137,
+      "cov": 0.8325,
+      "crack_score": 0.7697,
+      "chip_score": 0.4204,
+      "stain_score": 0.1022,
+      "other_score": 0.1049,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B10_01_front_stain_00",
+      "sku": "B10",
+      "gt_class": "STAIN",
+      "gt_box": [
+        186,
+        392,
+        82,
+        69
+      ],
+      "image_id": "B10_01_front_stain_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_01_front_stain_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0374"
+      ],
+      "chosen_cand_id": "PROP_0374",
+      "globally_qualified_id": "B10_01_front_stain_00::PROP_0374",
+      "candidate_bbox_canvas": [
+        409,
+        445,
+        84,
+        69
+      ],
+      "candidate_bbox_raw": [
+        187,
+        393,
+        83,
+        68
+      ],
+      "candidate_area": 1956,
+      "candidate_centroid": [
+        450.17638036809814,
+        480.14059304703477
+      ],
+      "feature_vector_hash": "d1b681ed1612",
+      "A_total": 13.708,
+      "iou": 0.9506,
+      "cov": 0.9735,
+      "crack_score": 0.9135,
+      "chip_score": 0.5,
+      "stain_score": 0.8368,
+      "other_score": 0.0508,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B10_01_front_stain_01",
+      "sku": "B10",
+      "gt_class": "STAIN",
+      "gt_box": [
+        259,
+        422,
+        88,
+        66
+      ],
+      "image_id": "B10_01_front_stain_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_01_front_stain_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0459"
+      ],
+      "chosen_cand_id": "PROP_0459",
+      "globally_qualified_id": "B10_01_front_stain_01::PROP_0459",
+      "candidate_bbox_canvas": [
+        483,
+        473,
+        87,
+        68
+      ],
+      "candidate_bbox_raw": [
+        260,
+        421,
+        86,
+        67
+      ],
+      "candidate_area": 1979,
+      "candidate_centroid": [
+        527.0864072764023,
+        507.1061141990904
+      ],
+      "feature_vector_hash": "3aac7dd3d568",
+      "A_total": 16.239,
+      "iou": 0.963,
+      "cov": 0.9773,
+      "crack_score": 0.921,
+      "chip_score": 0.53,
+      "stain_score": 0.8382,
+      "other_score": 0.0502,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B10_02_back_crack_00",
+      "sku": "B10",
+      "gt_class": "CRACK",
+      "gt_box": [
+        281,
+        4,
+        70,
+        199
+      ],
+      "image_id": "B10_02_back_crack_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_02_back_crack_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0002"
+      ],
+      "chosen_cand_id": "PROP_0002",
+      "globally_qualified_id": "B10_02_back_crack_00::PROP_0002",
+      "candidate_bbox_canvas": [
+        501,
+        50,
+        81,
+        209
+      ],
+      "candidate_bbox_raw": [
+        278,
+        2,
+        80,
+        207
+      ],
+      "candidate_area": 2286,
+      "candidate_centroid": [
+        533.3727034120735,
+        155.23403324584427
+      ],
+      "feature_vector_hash": "506622ed5669",
+      "A_total": 61.178,
+      "iou": 0.8412,
+      "cov": 1.0,
+      "crack_score": 0.9416,
+      "chip_score": 0.4966,
+      "stain_score": 0.7434,
+      "other_score": 0.0491,
+      "assigned_category": "DISCOLORED_CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_2_DUAL_PHYSICAL_CRACK_STAIN"
+    },
+    {
+      "gt_id": "B10_02_back_crack_01",
+      "sku": "B10",
+      "gt_class": "CRACK",
+      "gt_box": [
+        329,
+        361,
+        176,
+        99
+      ],
+      "image_id": "B10_02_back_crack_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_02_back_crack_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0337"
+      ],
+      "chosen_cand_id": "PROP_0337",
+      "globally_qualified_id": "B10_02_back_crack_01::PROP_0337",
+      "candidate_bbox_canvas": [
+        550,
+        408,
+        186,
+        120
+      ],
+      "candidate_bbox_raw": [
+        326,
+        357,
+        184,
+        119
+      ],
+      "candidate_area": 1815,
+      "candidate_centroid": [
+        637.6870523415978,
+        477.58457300275484
+      ],
+      "feature_vector_hash": "82d07142d347",
+      "A_total": 78.008,
+      "iou": 0.7958,
+      "cov": 1.0,
+      "crack_score": 0.9344,
+      "chip_score": 0.5,
+      "stain_score": 0.0759,
+      "other_score": 0.0551,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B10_02_back_chip_00",
+      "sku": "B10",
+      "gt_class": "CHIP",
+      "gt_box": [
+        335,
+        6,
+        43,
+        30
+      ],
+      "image_id": "B10_02_back_chip_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_02_back_chip_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0015"
+      ],
+      "chosen_cand_id": "PROP_0015",
+      "globally_qualified_id": "B10_02_back_chip_00::PROP_0015",
+      "candidate_bbox_canvas": [
+        560,
+        58,
+        39,
+        26
+      ],
+      "candidate_bbox_raw": [
+        336,
+        10,
+        39,
+        26
+      ],
+      "candidate_area": 402,
+      "candidate_centroid": [
+        576.9303482587064,
+        71.68656716417911
+      ],
+      "feature_vector_hash": "da871485dd4f",
+      "A_total": 39.698,
+      "iou": 0.786,
+      "cov": 0.786,
+      "crack_score": 0.1586,
+      "chip_score": 0.4536,
+      "stain_score": 0.4557,
+      "other_score": 0.1561,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B10_02_back_chip_01",
+      "sku": "B10",
+      "gt_class": "CHIP",
+      "gt_box": [
+        272,
+        354,
+        37,
+        37
+      ],
+      "image_id": "B10_02_back_chip_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_02_back_chip_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0322"
+      ],
+      "chosen_cand_id": "PROP_0322",
+      "globally_qualified_id": "B10_02_back_chip_01::PROP_0322",
+      "candidate_bbox_canvas": [
+        497,
+        407,
+        39,
+        37
+      ],
+      "candidate_bbox_raw": [
+        274,
+        356,
+        39,
+        37
+      ],
+      "candidate_area": 761,
+      "candidate_centroid": [
+        514.1747700394218,
+        424.2299605781866
+      ],
+      "feature_vector_hash": "f3740e69c211",
+      "A_total": 5.215,
+      "iou": 0.7719,
+      "cov": 0.8948,
+      "crack_score": 0.0589,
+      "chip_score": 0.3655,
+      "stain_score": 0.0632,
+      "other_score": 0.5605,
+      "assigned_category": "UNCERTAIN_LOW_CONFIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+    },
+    {
+      "gt_id": "B10_02_back_stain_00",
+      "sku": "B10",
+      "gt_class": "STAIN",
+      "gt_box": [
+        231,
+        524,
+        78,
+        59
+      ],
+      "image_id": "B10_02_back_stain_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_02_back_stain_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1050"
+      ],
+      "chosen_cand_id": "PROP_1050",
+      "globally_qualified_id": "B10_02_back_stain_00::PROP_1050",
+      "candidate_bbox_canvas": [
+        454,
+        578,
+        80,
+        59
+      ],
+      "candidate_bbox_raw": [
+        231,
+        525,
+        79,
+        58
+      ],
+      "candidate_area": 1905,
+      "candidate_centroid": [
+        493.34068241469816,
+        607.3259842519685
+      ],
+      "feature_vector_hash": "9c13474329a8",
+      "A_total": 57.187,
+      "iou": 0.9708,
+      "cov": 0.9831,
+      "crack_score": 0.9408,
+      "chip_score": 0.5,
+      "stain_score": 0.8419,
+      "other_score": 0.0486,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B10_02_back_stain_01",
+      "sku": "B10",
+      "gt_class": "STAIN",
+      "gt_box": [
+        327,
+        523,
+        70,
+        54
+      ],
+      "image_id": "B10_02_back_stain_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_02_back_stain_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1036"
+      ],
+      "chosen_cand_id": "PROP_1036",
+      "globally_qualified_id": "B10_02_back_stain_01::PROP_1036",
+      "candidate_bbox_canvas": [
+        548,
+        575,
+        83,
+        57
+      ],
+      "candidate_bbox_raw": [
+        324,
+        522,
+        82,
+        57
+      ],
+      "candidate_area": 2389,
+      "candidate_centroid": [
+        587.6580159062369,
+        603.1377145249058
+      ],
+      "feature_vector_hash": "f69b976b886b",
+      "A_total": 24.792,
+      "iou": 0.8087,
+      "cov": 1.0,
+      "crack_score": 0.8583,
+      "chip_score": 0.5744,
+      "stain_score": 0.0649,
+      "other_score": 0.0765,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B10_03_left_crack_00",
+      "sku": "B10",
+      "gt_class": "CRACK",
+      "gt_box": [
+        49,
+        426,
+        75,
+        58
+      ],
+      "image_id": "B10_03_left_crack_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_03_left_crack_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0963"
+      ],
+      "chosen_cand_id": "PROP_0963",
+      "globally_qualified_id": "B10_03_left_crack_00::PROP_0963",
+      "candidate_bbox_canvas": [
+        270,
+        479,
+        77,
+        57
+      ],
+      "candidate_bbox_raw": [
+        50,
+        427,
+        76,
+        57
+      ],
+      "candidate_area": 532,
+      "candidate_centroid": [
+        305.843984962406,
+        515.8063909774436
+      ],
+      "feature_vector_hash": "57db9aab6d1e",
+      "A_total": 10.946,
+      "iou": 0.9449,
+      "cov": 0.9697,
+      "crack_score": 0.5171,
+      "chip_score": 0.5,
+      "stain_score": 0.0708,
+      "other_score": 0.1627,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B10_03_left_crack_01",
+      "sku": "B10",
+      "gt_class": "CRACK",
+      "gt_box": [
+        294,
+        4,
+        133,
+        201
+      ],
+      "image_id": "B10_03_left_crack_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_03_left_crack_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0001"
+      ],
+      "chosen_cand_id": "PROP_0001",
+      "globally_qualified_id": "B10_03_left_crack_01::PROP_0001",
+      "candidate_bbox_canvas": [
+        514,
+        50,
+        140,
+        210
+      ],
+      "candidate_bbox_raw": [
+        291,
+        2,
+        139,
+        208
+      ],
+      "candidate_area": 1674,
+      "candidate_centroid": [
+        588.5531660692951,
+        141.40800477897253
+      ],
+      "feature_vector_hash": "efbb903f049d",
+      "A_total": 31.912,
+      "iou": 0.9246,
+      "cov": 1.0,
+      "crack_score": 0.9439,
+      "chip_score": 0.7109,
+      "stain_score": 0.698,
+      "other_score": 0.0484,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B10_03_left_chip_00",
+      "sku": "B10",
+      "gt_class": "CHIP",
+      "gt_box": [
+        321,
+        368,
+        47,
+        37
+      ],
+      "image_id": "B10_03_left_chip_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_03_left_chip_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0839"
+      ],
+      "chosen_cand_id": "PROP_0839",
+      "globally_qualified_id": "B10_03_left_chip_00::PROP_0839",
+      "candidate_bbox_canvas": [
+        545,
+        418,
+        47,
+        42
+      ],
+      "candidate_bbox_raw": [
+        322,
+        367,
+        47,
+        42
+      ],
+      "candidate_area": 997,
+      "candidate_centroid": [
+        569.1033099297894,
+        437.8124373119358
+      ],
+      "feature_vector_hash": "5e8dbc58c057",
+      "A_total": 4.833,
+      "iou": 0.8463,
+      "cov": 0.9787,
+      "crack_score": 0.0601,
+      "chip_score": 0.515,
+      "stain_score": 0.2166,
+      "other_score": 0.2714,
+      "assigned_category": "CHIP",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B10_03_left_chip_01",
+      "sku": "B10",
+      "gt_class": "CHIP",
+      "gt_box": [
+        211,
+        5,
+        42,
+        32
+      ],
+      "image_id": "B10_03_left_chip_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_03_left_chip_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0013"
+      ],
+      "chosen_cand_id": "PROP_0013",
+      "globally_qualified_id": "B10_03_left_chip_01::PROP_0013",
+      "candidate_bbox_canvas": [
+        436,
+        58,
+        39,
+        28
+      ],
+      "candidate_bbox_raw": [
+        214,
+        10,
+        39,
+        28
+      ],
+      "candidate_area": 350,
+      "candidate_centroid": [
+        455.22857142857146,
+        71.98857142857143
+      ],
+      "feature_vector_hash": "9d53e9642219",
+      "A_total": 3.865,
+      "iou": 0.7614,
+      "cov": 0.7835,
+      "crack_score": 0.7637,
+      "chip_score": 0.8598,
+      "stain_score": 0.2764,
+      "other_score": 0.0595,
+      "assigned_category": "CHIP_WITH_FRACTURE",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+    },
+    {
+      "gt_id": "B10_03_left_stain_00",
+      "sku": "B10",
+      "gt_class": "STAIN",
+      "gt_box": [
+        269,
+        501,
+        85,
+        75
+      ],
+      "image_id": "B10_03_left_stain_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_03_left_stain_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1199"
+      ],
+      "chosen_cand_id": "PROP_1199",
+      "globally_qualified_id": "B10_03_left_stain_00::PROP_1199",
+      "candidate_bbox_canvas": [
+        487,
+        555,
+        92,
+        75
+      ],
+      "candidate_bbox_raw": [
+        265,
+        503,
+        91,
+        74
+      ],
+      "candidate_area": 2156,
+      "candidate_centroid": [
+        533.1456400742115,
+        591.824211502783
+      ],
+      "feature_vector_hash": "410117488b22",
+      "A_total": 12.14,
+      "iou": 0.8988,
+      "cov": 0.9733,
+      "crack_score": 0.9202,
+      "chip_score": 0.515,
+      "stain_score": 0.8303,
+      "other_score": 0.0504,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B10_03_left_stain_01",
+      "sku": "B10",
+      "gt_class": "STAIN",
+      "gt_box": [
+        264,
+        422,
+        60,
+        46
+      ],
+      "image_id": "B10_03_left_stain_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_03_left_stain_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0948"
+      ],
+      "chosen_cand_id": "PROP_0948",
+      "globally_qualified_id": "B10_03_left_stain_01::PROP_0948",
+      "candidate_bbox_canvas": [
+        489,
+        470,
+        57,
+        50
+      ],
+      "candidate_bbox_raw": [
+        267,
+        418,
+        57,
+        50
+      ],
+      "candidate_area": 1477,
+      "candidate_centroid": [
+        516.0961408259986,
+        494.0785375761679
+      ],
+      "feature_vector_hash": "1e27c1b182da",
+      "A_total": 6.307,
+      "iou": 0.8775,
+      "cov": 0.95,
+      "crack_score": 0.8723,
+      "chip_score": 0.5449,
+      "stain_score": 0.6529,
+      "other_score": 0.0573,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B10_04_right_crack_00",
+      "sku": "B10",
+      "gt_class": "CRACK",
+      "gt_box": [
+        289,
+        4,
+        142,
+        195
+      ],
+      "image_id": "B10_04_right_crack_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_04_right_crack_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0002"
+      ],
+      "chosen_cand_id": "PROP_0002",
+      "globally_qualified_id": "B10_04_right_crack_00::PROP_0002",
+      "candidate_bbox_canvas": [
+        508,
+        49,
+        152,
+        207
+      ],
+      "candidate_bbox_raw": [
+        287,
+        1,
+        151,
+        205
+      ],
+      "candidate_area": 2052,
+      "candidate_centroid": [
+        586.3045808966862,
+        148.64619883040936
+      ],
+      "feature_vector_hash": "ee3c30c96c9b",
+      "A_total": 22.991,
+      "iou": 0.8945,
+      "cov": 1.0,
+      "crack_score": 0.9342,
+      "chip_score": 0.8598,
+      "stain_score": 0.7436,
+      "other_score": 0.0484,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B10_04_right_crack_01",
+      "sku": "B10",
+      "gt_class": "CRACK",
+      "gt_box": [
+        344,
+        437,
+        170,
+        134
+      ],
+      "image_id": "B10_04_right_crack_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_04_right_crack_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1115"
+      ],
+      "chosen_cand_id": "PROP_1115",
+      "globally_qualified_id": "B10_04_right_crack_01::PROP_1115",
+      "candidate_bbox_canvas": [
+        563,
+        483,
+        180,
+        145
+      ],
+      "candidate_bbox_raw": [
+        341,
+        431,
+        178,
+        144
+      ],
+      "candidate_area": 2259,
+      "candidate_centroid": [
+        658.095174856131,
+        551.44001770695
+      ],
+      "feature_vector_hash": "ef3ea9882a2e",
+      "A_total": 84.008,
+      "iou": 0.8887,
+      "cov": 1.0,
+      "crack_score": 0.9414,
+      "chip_score": 0.5,
+      "stain_score": 0.1154,
+      "other_score": 0.0518,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B10_04_right_chip_00",
+      "sku": "B10",
+      "gt_class": "CHIP",
+      "gt_box": [
+        190,
+        443,
+        45,
+        25
+      ],
+      "image_id": "B10_04_right_chip_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_04_right_chip_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1126"
+      ],
+      "chosen_cand_id": "PROP_1126",
+      "globally_qualified_id": "B10_04_right_chip_00::PROP_1126",
+      "candidate_bbox_canvas": [
+        410,
+        489,
+        47,
+        34
+      ],
+      "candidate_bbox_raw": [
+        189,
+        437,
+        47,
+        34
+      ],
+      "candidate_area": 735,
+      "candidate_centroid": [
+        433.956462585034,
+        506.7115646258503
+      ],
+      "feature_vector_hash": "6f09610ff8c3",
+      "A_total": 7.654,
+      "iou": 0.704,
+      "cov": 1.0,
+      "crack_score": 0.0628,
+      "chip_score": 0.5,
+      "stain_score": 0.8204,
+      "other_score": 0.0914,
+      "assigned_category": "STAIN",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B10_04_right_chip_01",
+      "sku": "B10",
+      "gt_class": "CHIP",
+      "gt_box": [
+        280,
+        316,
+        37,
+        30
+      ],
+      "image_id": "B10_04_right_chip_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_04_right_chip_01.png",
+      "matched": true,
+      "num_eligible_primary": 2,
+      "eligible_primary_ids": [
+        "PROP_0789",
+        "PROP_0808"
+      ],
+      "chosen_cand_id": "PROP_0789",
+      "globally_qualified_id": "B10_04_right_chip_01::PROP_0789",
+      "candidate_bbox_canvas": [
+        500,
+        367,
+        42,
+        28
+      ],
+      "candidate_bbox_raw": [
+        279,
+        316,
+        42,
+        28
+      ],
+      "candidate_area": 450,
+      "candidate_centroid": [
+        519.3333333333334,
+        380.52222222222224
+      ],
+      "feature_vector_hash": "4b1770336259",
+      "A_total": 27.945,
+      "iou": 0.8288,
+      "cov": 0.9333,
+      "crack_score": 0.0607,
+      "chip_score": 0.5,
+      "stain_score": 0.8121,
+      "other_score": 0.0941,
+      "assigned_category": "STAIN",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B10_04_right_stain_00",
+      "sku": "B10",
+      "gt_class": "STAIN",
+      "gt_box": [
+        172,
+        333,
+        56,
+        53
+      ],
+      "image_id": "B10_04_right_stain_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_04_right_stain_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0847"
+      ],
+      "chosen_cand_id": "PROP_0847",
+      "globally_qualified_id": "B10_04_right_stain_00::PROP_0847",
+      "candidate_bbox_canvas": [
+        398,
+        383,
+        55,
+        52
+      ],
+      "candidate_bbox_raw": [
+        177,
+        332,
+        55,
+        52
+      ],
+      "candidate_area": 1693,
+      "candidate_centroid": [
+        422.86178381571176,
+        408.29887773183697
+      ],
+      "feature_vector_hash": "0cea7158eba6",
+      "A_total": 25.137,
+      "iou": 0.806,
+      "cov": 0.8763,
+      "crack_score": 0.2247,
+      "chip_score": 0.5744,
+      "stain_score": 0.8692,
+      "other_score": 0.0661,
+      "assigned_category": "STAIN",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B10_04_right_stain_01",
+      "sku": "B10",
+      "gt_class": "STAIN",
+      "gt_box": [
+        198,
+        400,
+        61,
+        58
+      ],
+      "image_id": "B10_04_right_stain_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B10_04_right_stain_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1004"
+      ],
+      "chosen_cand_id": "PROP_1004",
+      "globally_qualified_id": "B10_04_right_stain_01::PROP_1004",
+      "candidate_bbox_canvas": [
+        424,
+        445,
+        58,
+        70
+      ],
+      "candidate_bbox_raw": [
+        203,
+        394,
+        58,
+        69
+      ],
+      "candidate_area": 2201,
+      "candidate_centroid": [
+        451.45115856428896,
+        478.6937755565652
+      ],
+      "feature_vector_hash": "e4c4d5215cbe",
+      "A_total": 27.805,
+      "iou": 0.7568,
+      "cov": 0.918,
+      "crack_score": 0.6754,
+      "chip_score": 0.53,
+      "stain_score": 0.8615,
+      "other_score": 0.058,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B14_01_front_crack_00",
+      "sku": "B14",
+      "gt_class": "CRACK",
+      "gt_box": [
+        349,
+        358,
+        151,
+        95
+      ],
+      "image_id": "B14_01_front_crack_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_01_front_crack_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1775"
+      ],
+      "chosen_cand_id": "PROP_1775",
+      "globally_qualified_id": "B14_01_front_crack_00::PROP_1775",
+      "candidate_bbox_canvas": [
+        497,
+        405,
+        226,
+        129
+      ],
+      "candidate_bbox_raw": [
+        346,
+        354,
+        224,
+        128
+      ],
+      "candidate_area": 3683,
+      "candidate_centroid": [
+        601.9614444746131,
+        468.72848221558513
+      ],
+      "feature_vector_hash": "3dac6c5698e9",
+      "A_total": 39.794,
+      "iou": 0.5003,
+      "cov": 1.0,
+      "crack_score": 0.9386,
+      "chip_score": 0.5,
+      "stain_score": 0.7669,
+      "other_score": 0.0493,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B14_01_front_crack_01",
+      "sku": "B14",
+      "gt_class": "CRACK",
+      "gt_box": [
+        360,
+        449,
+        124,
+        117
+      ],
+      "image_id": "B14_01_front_crack_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_01_front_crack_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_2321"
+      ],
+      "chosen_cand_id": "PROP_2321",
+      "globally_qualified_id": "B14_01_front_crack_01::PROP_2321",
+      "candidate_bbox_canvas": [
+        508,
+        497,
+        203,
+        134
+      ],
+      "candidate_bbox_raw": [
+        357,
+        445,
+        201,
+        133
+      ],
+      "candidate_area": 3665,
+      "candidate_centroid": [
+        609.7563437926331,
+        560.9645293315143
+      ],
+      "feature_vector_hash": "8ab0665ce6c0",
+      "A_total": 14.948,
+      "iou": 0.5427,
+      "cov": 1.0,
+      "crack_score": 0.9317,
+      "chip_score": 0.5,
+      "stain_score": 0.7617,
+      "other_score": 0.0502,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B14_01_front_chip_00",
+      "sku": "B14",
+      "gt_class": "CHIP",
+      "gt_box": [
+        248,
+        324,
+        37,
+        32
+      ],
+      "image_id": "B14_01_front_chip_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_01_front_chip_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1527"
+      ],
+      "chosen_cand_id": "PROP_1527",
+      "globally_qualified_id": "B14_01_front_chip_00::PROP_1527",
+      "candidate_bbox_canvas": [
+        390,
+        365,
+        65,
+        62
+      ],
+      "candidate_bbox_raw": [
+        240,
+        314,
+        64,
+        61
+      ],
+      "candidate_area": 1093,
+      "candidate_centroid": [
+        418.73010064043916,
+        391.97163769441903
+      ],
+      "feature_vector_hash": "8dd6262c9a71",
+      "A_total": 66.565,
+      "iou": 0.3033,
+      "cov": 1.0,
+      "crack_score": 0.056,
+      "chip_score": 0.5,
+      "stain_score": 0.8126,
+      "other_score": 0.0948,
+      "assigned_category": "STAIN",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B14_01_front_chip_01",
+      "sku": "B14",
+      "gt_class": "CHIP",
+      "gt_box": [
+        244,
+        485,
+        42,
+        30
+      ],
+      "image_id": "B14_01_front_chip_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_01_front_chip_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_2503"
+      ],
+      "chosen_cand_id": "PROP_2503",
+      "globally_qualified_id": "B14_01_front_chip_01::PROP_2503",
+      "candidate_bbox_canvas": [
+        392,
+        533,
+        56,
+        45
+      ],
+      "candidate_bbox_raw": [
+        242,
+        480,
+        55,
+        45
+      ],
+      "candidate_area": 1047,
+      "candidate_centroid": [
+        416.8452722063037,
+        554.4355300859598
+      ],
+      "feature_vector_hash": "a1e08c4d717a",
+      "A_total": 68.478,
+      "iou": 0.5091,
+      "cov": 1.0,
+      "crack_score": 0.0541,
+      "chip_score": 0.5,
+      "stain_score": 0.6176,
+      "other_score": 0.1457,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B14_01_front_stain_00",
+      "sku": "B14",
+      "gt_class": "STAIN",
+      "gt_box": [
+        333,
+        533,
+        80,
+        67
+      ],
+      "image_id": "B14_01_front_stain_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_01_front_stain_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_2634"
+      ],
+      "chosen_cand_id": "PROP_2634",
+      "globally_qualified_id": "B14_01_front_stain_00::PROP_2634",
+      "candidate_bbox_canvas": [
+        420,
+        556,
+        180,
+        141
+      ],
+      "candidate_bbox_raw": [
+        269,
+        503,
+        178,
+        140
+      ],
+      "candidate_area": 5305,
+      "candidate_centroid": [
+        516.7851083883129,
+        641.4471253534401
+      ],
+      "feature_vector_hash": "a6b17c13ef41",
+      "A_total": 18.715,
+      "iou": 0.2151,
+      "cov": 1.0,
+      "crack_score": 0.7694,
+      "chip_score": 0.53,
+      "stain_score": 0.7864,
+      "other_score": 0.0597,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B14_01_front_stain_01",
+      "sku": "B14",
+      "gt_class": "STAIN",
+      "gt_box": [
+        302,
+        303,
+        75,
+        56
+      ],
+      "image_id": "B14_01_front_stain_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_01_front_stain_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1487"
+      ],
+      "chosen_cand_id": "PROP_1487",
+      "globally_qualified_id": "B14_01_front_stain_01::PROP_1487",
+      "candidate_bbox_canvas": [
+        447,
+        355,
+        81,
+        66
+      ],
+      "candidate_bbox_raw": [
+        296,
+        304,
+        80,
+        65
+      ],
+      "candidate_area": 1809,
+      "candidate_centroid": [
+        489.2653399668325,
+        383.06412382531784
+      ],
+      "feature_vector_hash": "7653b98ac5aa",
+      "A_total": 24.219,
+      "iou": 0.7636,
+      "cov": 0.969,
+      "crack_score": 0.9136,
+      "chip_score": 0.6318,
+      "stain_score": 0.8332,
+      "other_score": 0.0503,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B14_02_back_crack_00",
+      "sku": "B14",
+      "gt_class": "CRACK",
+      "gt_box": [
+        367,
+        297,
+        168,
+        124
+      ],
+      "image_id": "B14_02_back_crack_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_02_back_crack_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1656"
+      ],
+      "chosen_cand_id": "PROP_1656",
+      "globally_qualified_id": "B14_02_back_crack_00::PROP_1656",
+      "candidate_bbox_canvas": [
+        514,
+        343,
+        177,
+        135
+      ],
+      "candidate_bbox_raw": [
+        364,
+        292,
+        175,
+        134
+      ],
+      "candidate_area": 3120,
+      "candidate_centroid": [
+        611.1842948717949,
+        404.4977564102564
+      ],
+      "feature_vector_hash": "0dfaa23b570d",
+      "A_total": 58.958,
+      "iou": 0.8884,
+      "cov": 1.0,
+      "crack_score": 0.9375,
+      "chip_score": 0.5,
+      "stain_score": 0.7633,
+      "other_score": 0.0495,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B14_02_back_crack_01",
+      "sku": "B14",
+      "gt_class": "CRACK",
+      "gt_box": [
+        113,
+        344,
+        55,
+        76
+      ],
+      "image_id": "B14_02_back_crack_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_02_back_crack_01.png",
+      "matched": false,
+      "num_eligible_primary": 0,
+      "eligible_primary_ids": [],
+      "num_eligible_raw": 0,
+      "eligible_raw_ids": [],
+      "chosen_cand_id": "NONE",
+      "globally_qualified_id": "B14_02_back_crack_01::NONE",
+      "candidate_bbox_canvas": null,
+      "candidate_bbox_raw": null,
+      "candidate_area": 0,
+      "candidate_centroid": null,
+      "feature_vector_hash": "NONE",
+      "A_total": 0.0,
+      "iou": 0.0,
+      "cov": 0.0,
+      "crack_score": 0.0,
+      "chip_score": 0.0,
+      "stain_score": 0.0,
+      "other_score": 0.0,
+      "assigned_category": "NORMAL",
+      "final_status": "NORMAL",
+      "triggered_level": "PROPOSAL_QUOTA_MISSED"
+    },
+    {
+      "gt_id": "B14_02_back_chip_00",
+      "sku": "B14",
+      "gt_class": "CHIP",
+      "gt_box": [
+        310,
+        439,
+        42,
+        25
+      ],
+      "image_id": "B14_02_back_chip_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_02_back_chip_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_2628"
+      ],
+      "chosen_cand_id": "PROP_2628",
+      "globally_qualified_id": "B14_02_back_chip_00::PROP_2628",
+      "candidate_bbox_canvas": [
+        458,
+        488,
+        45,
+        31
+      ],
+      "candidate_bbox_raw": [
+        308,
+        436,
+        45,
+        31
+      ],
+      "candidate_area": 743,
+      "candidate_centroid": [
+        480.97846567967696,
+        502.9919246298789
+      ],
+      "feature_vector_hash": "2369582b5af3",
+      "A_total": 22.287,
+      "iou": 0.7527,
+      "cov": 1.0,
+      "crack_score": 0.0621,
+      "chip_score": 0.5,
+      "stain_score": 0.8766,
+      "other_score": 0.0755,
+      "assigned_category": "STAIN",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B14_02_back_chip_01",
+      "sku": "B14",
+      "gt_class": "CHIP",
+      "gt_box": [
+        428,
+        9,
+        38,
+        27
+      ],
+      "image_id": "B14_02_back_chip_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_02_back_chip_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0021"
+      ],
+      "chosen_cand_id": "PROP_0021",
+      "globally_qualified_id": "B14_02_back_chip_01::PROP_0021",
+      "candidate_bbox_canvas": [
+        564,
+        62,
+        51,
+        25
+      ],
+      "candidate_bbox_raw": [
+        413,
+        14,
+        51,
+        25
+      ],
+      "candidate_area": 403,
+      "candidate_centroid": [
+        593.0496277915632,
+        73.71712158808933
+      ],
+      "feature_vector_hash": "e0b47e36d554",
+      "A_total": 17.2,
+      "iou": 0.5249,
+      "cov": 0.7719,
+      "crack_score": 0.4756,
+      "chip_score": 0.237,
+      "stain_score": 0.0708,
+      "other_score": 0.269,
+      "assigned_category": "UNCERTAIN_LOW_CONFIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_7A_UNCERTAIN_LOW_CONFIDENCE"
+    },
+    {
+      "gt_id": "B14_02_back_stain_00",
+      "sku": "B14",
+      "gt_class": "STAIN",
+      "gt_box": [
+        228,
+        547,
+        76,
+        57
+      ],
+      "image_id": "B14_02_back_stain_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_02_back_stain_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_3149"
+      ],
+      "chosen_cand_id": "PROP_3149",
+      "globally_qualified_id": "B14_02_back_stain_00::PROP_3149",
+      "candidate_bbox_canvas": [
+        369,
+        576,
+        92,
+        81
+      ],
+      "candidate_bbox_raw": [
+        220,
+        523,
+        91,
+        80
+      ],
+      "candidate_area": 2318,
+      "candidate_centroid": [
+        412.44607420189817,
+        622.3524590163935
+      ],
+      "feature_vector_hash": "00d0d2681e1a",
+      "A_total": 17.088,
+      "iou": 0.5786,
+      "cov": 0.9825,
+      "crack_score": 0.824,
+      "chip_score": 0.6457,
+      "stain_score": 0.8257,
+      "other_score": 0.0542,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B14_02_back_stain_01",
+      "sku": "B14",
+      "gt_class": "STAIN",
+      "gt_box": [
+        227,
+        251,
+        74,
+        68
+      ],
+      "image_id": "B14_02_back_stain_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_02_back_stain_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1039"
+      ],
+      "chosen_cand_id": "PROP_1039",
+      "globally_qualified_id": "B14_02_back_stain_01::PROP_1039",
+      "candidate_bbox_canvas": [
+        375,
+        288,
+        87,
+        83
+      ],
+      "candidate_bbox_raw": [
+        226,
+        238,
+        86,
+        82
+      ],
+      "candidate_area": 2520,
+      "candidate_centroid": [
+        414.85039682539684,
+        335.30396825396826
+      ],
+      "feature_vector_hash": "0e8ada709add",
+      "A_total": 56.467,
+      "iou": 0.7136,
+      "cov": 1.0,
+      "crack_score": 0.9231,
+      "chip_score": 0.5,
+      "stain_score": 0.8253,
+      "other_score": 0.0503,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B14_03_left_crack_00",
+      "sku": "B14",
+      "gt_class": "CRACK",
+      "gt_box": [
+        273,
+        349,
+        57,
+        97
+      ],
+      "image_id": "B14_03_left_crack_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_03_left_crack_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0760"
+      ],
+      "chosen_cand_id": "PROP_0760",
+      "globally_qualified_id": "B14_03_left_crack_00::PROP_0760",
+      "candidate_bbox_canvas": [
+        415,
+        399,
+        62,
+        101
+      ],
+      "candidate_bbox_raw": [
+        273,
+        348,
+        61,
+        100
+      ],
+      "candidate_area": 641,
+      "candidate_centroid": [
+        450.50546021840876,
+        451.6365054602184
+      ],
+      "feature_vector_hash": "07bef0f303bc",
+      "A_total": 16.049,
+      "iou": 0.9064,
+      "cov": 1.0,
+      "crack_score": 0.8491,
+      "chip_score": 0.5,
+      "stain_score": 0.0629,
+      "other_score": 0.0835,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B14_03_left_crack_01",
+      "sku": "B14",
+      "gt_class": "CRACK",
+      "gt_box": [
+        403,
+        311,
+        192,
+        135
+      ],
+      "image_id": "B14_03_left_crack_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_03_left_crack_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0661"
+      ],
+      "chosen_cand_id": "PROP_0661",
+      "globally_qualified_id": "B14_03_left_crack_01::PROP_0661",
+      "candidate_bbox_canvas": [
+        542,
+        359,
+        203,
+        144
+      ],
+      "candidate_bbox_raw": [
+        399,
+        308,
+        201,
+        143
+      ],
+      "candidate_area": 2366,
+      "candidate_centroid": [
+        637.4133558748944,
+        430.20414201183434
+      ],
+      "feature_vector_hash": "3b5281a338a1",
+      "A_total": 73.605,
+      "iou": 0.9018,
+      "cov": 1.0,
+      "crack_score": 0.9433,
+      "chip_score": 0.5,
+      "stain_score": 0.0681,
+      "other_score": 0.0516,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B14_03_left_chip_00",
+      "sku": "B14",
+      "gt_class": "CHIP",
+      "gt_box": [
+        249,
+        380,
+        42,
+        30
+      ],
+      "image_id": "B14_03_left_chip_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_03_left_chip_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0831"
+      ],
+      "chosen_cand_id": "PROP_0831",
+      "globally_qualified_id": "B14_03_left_chip_00::PROP_0831",
+      "candidate_bbox_canvas": [
+        393,
+        429,
+        40,
+        36
+      ],
+      "candidate_bbox_raw": [
+        252,
+        377,
+        40,
+        36
+      ],
+      "candidate_area": 861,
+      "candidate_centroid": [
+        412.1939605110337,
+        447.1498257839721
+      ],
+      "feature_vector_hash": "45a64ae57205",
+      "A_total": 9.217,
+      "iou": 0.7647,
+      "cov": 0.9286,
+      "crack_score": 0.0524,
+      "chip_score": 0.5,
+      "stain_score": 0.0685,
+      "other_score": 0.4394,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B14_03_left_chip_01",
+      "sku": "B14",
+      "gt_class": "CHIP",
+      "gt_box": [
+        327,
+        326,
+        42,
+        35
+      ],
+      "image_id": "B14_03_left_chip_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_03_left_chip_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0714"
+      ],
+      "chosen_cand_id": "PROP_0714",
+      "globally_qualified_id": "B14_03_left_chip_01::PROP_0714",
+      "candidate_bbox_canvas": [
+        467,
+        376,
+        49,
+        44
+      ],
+      "candidate_bbox_raw": [
+        325,
+        325,
+        49,
+        44
+      ],
+      "candidate_area": 1041,
+      "candidate_centroid": [
+        490.745437079731,
+        395.87608069164264
+      ],
+      "feature_vector_hash": "6274ea45abde",
+      "A_total": 7.222,
+      "iou": 0.6818,
+      "cov": 1.0,
+      "crack_score": 0.0524,
+      "chip_score": 0.4991,
+      "stain_score": 0.0685,
+      "other_score": 0.4401,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B14_03_left_stain_00",
+      "sku": "B14",
+      "gt_class": "STAIN",
+      "gt_box": [
+        265,
+        342,
+        80,
+        61
+      ],
+      "image_id": "B14_03_left_stain_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_03_left_stain_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0750"
+      ],
+      "chosen_cand_id": "PROP_0750",
+      "globally_qualified_id": "B14_03_left_stain_00::PROP_0750",
+      "candidate_bbox_canvas": [
+        407,
+        394,
+        81,
+        61
+      ],
+      "candidate_bbox_raw": [
+        265,
+        343,
+        80,
+        60
+      ],
+      "candidate_area": 2151,
+      "candidate_centroid": [
+        447.0139470013947,
+        423.3496048349605
+      ],
+      "feature_vector_hash": "98b76fa59d3e",
+      "A_total": 43.453,
+      "iou": 0.9836,
+      "cov": 0.9836,
+      "crack_score": 0.93,
+      "chip_score": 0.5,
+      "stain_score": 0.8416,
+      "other_score": 0.0495,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B14_03_left_stain_01",
+      "sku": "B14",
+      "gt_class": "STAIN",
+      "gt_box": [
+        426,
+        262,
+        76,
+        66
+      ],
+      "image_id": "B14_03_left_stain_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_03_left_stain_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0493"
+      ],
+      "chosen_cand_id": "PROP_0493",
+      "globally_qualified_id": "B14_03_left_stain_01::PROP_0493",
+      "candidate_bbox_canvas": [
+        565,
+        313,
+        81,
+        67
+      ],
+      "candidate_bbox_raw": [
+        422,
+        262,
+        80,
+        66
+      ],
+      "candidate_area": 2417,
+      "candidate_centroid": [
+        608.752999586264,
+        346.2552751344642
+      ],
+      "feature_vector_hash": "3b0b0ecbef55",
+      "A_total": 50.471,
+      "iou": 0.95,
+      "cov": 1.0,
+      "crack_score": 0.947,
+      "chip_score": 0.515,
+      "stain_score": 0.8413,
+      "other_score": 0.048,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B14_04_right_crack_00",
+      "sku": "B14",
+      "gt_class": "CRACK",
+      "gt_box": [
+        344,
+        599,
+        92,
+        48
+      ],
+      "image_id": "B14_04_right_crack_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_04_right_crack_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0984"
+      ],
+      "chosen_cand_id": "PROP_0984",
+      "globally_qualified_id": "B14_04_right_crack_00::PROP_0984",
+      "candidate_bbox_canvas": [
+        490,
+        652,
+        96,
+        53
+      ],
+      "candidate_bbox_raw": [
+        344,
+        599,
+        95,
+        53
+      ],
+      "candidate_area": 599,
+      "candidate_centroid": [
+        540.6110183639399,
+        676.8614357262104
+      ],
+      "feature_vector_hash": "faa1e82960ed",
+      "A_total": 12.402,
+      "iou": 0.8771,
+      "cov": 1.0,
+      "crack_score": 0.5286,
+      "chip_score": 0.5,
+      "stain_score": 0.063,
+      "other_score": 0.1639,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B14_04_right_crack_01",
+      "sku": "B14",
+      "gt_class": "CRACK",
+      "gt_box": [
+        536,
+        273,
+        80,
+        60
+      ],
+      "image_id": "B14_04_right_crack_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_04_right_crack_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0553"
+      ],
+      "chosen_cand_id": "PROP_0553",
+      "globally_qualified_id": "B14_04_right_crack_01::PROP_0553",
+      "candidate_bbox_canvas": [
+        685,
+        320,
+        80,
+        66
+      ],
+      "candidate_bbox_raw": [
+        537,
+        270,
+        79,
+        65
+      ],
+      "candidate_area": 566,
+      "candidate_centroid": [
+        726.017667844523,
+        355.3480565371025
+      ],
+      "feature_vector_hash": "886da13e5eca",
+      "A_total": 10.403,
+      "iou": 0.9124,
+      "cov": 0.9875,
+      "crack_score": 0.0991,
+      "chip_score": 0.5,
+      "stain_score": 0.1329,
+      "other_score": 0.2923,
+      "assigned_category": "CHIP",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B14_04_right_chip_00",
+      "sku": "B14",
+      "gt_class": "CHIP",
+      "gt_box": [
+        380,
+        369,
+        42,
+        30
+      ],
+      "image_id": "B14_04_right_chip_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_04_right_chip_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0691"
+      ],
+      "chosen_cand_id": "PROP_0691",
+      "globally_qualified_id": "B14_04_right_chip_00::PROP_0691",
+      "candidate_bbox_canvas": [
+        528,
+        419,
+        43,
+        34
+      ],
+      "candidate_bbox_raw": [
+        382,
+        368,
+        43,
+        34
+      ],
+      "candidate_area": 828,
+      "candidate_centroid": [
+        548.5905797101449,
+        435.67512077294685
+      ],
+      "feature_vector_hash": "89c743916d06",
+      "A_total": 5.205,
+      "iou": 0.7884,
+      "cov": 0.9524,
+      "crack_score": 0.0532,
+      "chip_score": 0.499,
+      "stain_score": 0.0765,
+      "other_score": 0.4241,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B14_04_right_chip_01",
+      "sku": "B14",
+      "gt_class": "CHIP",
+      "gt_box": [
+        254,
+        7,
+        42,
+        31
+      ],
+      "image_id": "B14_04_right_chip_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_04_right_chip_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0018"
+      ],
+      "chosen_cand_id": "PROP_0018",
+      "globally_qualified_id": "B14_04_right_chip_01::PROP_0018",
+      "candidate_bbox_canvas": [
+        400,
+        60,
+        51,
+        27
+      ],
+      "candidate_bbox_raw": [
+        255,
+        12,
+        51,
+        27
+      ],
+      "candidate_area": 498,
+      "candidate_centroid": [
+        422.89156626506025,
+        73.0160642570281
+      ],
+      "feature_vector_hash": "3a6f37c12a40",
+      "A_total": 19.204,
+      "iou": 0.6609,
+      "cov": 0.8187,
+      "crack_score": 0.5315,
+      "chip_score": 0.5525,
+      "stain_score": 0.0761,
+      "other_score": 0.1448,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B14_04_right_stain_00",
+      "sku": "B14",
+      "gt_class": "STAIN",
+      "gt_box": [
+        332,
+        638,
+        76,
+        56
+      ],
+      "image_id": "B14_04_right_stain_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_04_right_stain_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1018"
+      ],
+      "chosen_cand_id": "PROP_1018",
+      "globally_qualified_id": "B14_04_right_stain_00::PROP_1018",
+      "candidate_bbox_canvas": [
+        477,
+        691,
+        81,
+        58
+      ],
+      "candidate_bbox_raw": [
+        331,
+        637,
+        80,
+        58
+      ],
+      "candidate_area": 3254,
+      "candidate_centroid": [
+        516.9772587584512,
+        719.880147510756
+      ],
+      "feature_vector_hash": "01233098bfd8",
+      "A_total": 23.617,
+      "iou": 0.9172,
+      "cov": 1.0,
+      "crack_score": 0.4159,
+      "chip_score": 0.0706,
+      "stain_score": 0.0705,
+      "other_score": 0.4717,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B14_04_right_stain_01",
+      "sku": "B14",
+      "gt_class": "STAIN",
+      "gt_box": [
+        222,
+        317,
+        55,
+        59
+      ],
+      "image_id": "B14_04_right_stain_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B14_04_right_stain_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0630"
+      ],
+      "chosen_cand_id": "PROP_0630",
+      "globally_qualified_id": "B14_04_right_stain_01::PROP_0630",
+      "candidate_bbox_canvas": [
+        366,
+        366,
+        58,
+        63
+      ],
+      "candidate_bbox_raw": [
+        221,
+        315,
+        58,
+        62
+      ],
+      "candidate_area": 2358,
+      "candidate_centroid": [
+        395.1166242578456,
+        396.589058524173
+      ],
+      "feature_vector_hash": "1d6abf3a91c2",
+      "A_total": 30.053,
+      "iou": 0.9024,
+      "cov": 1.0,
+      "crack_score": 0.5064,
+      "chip_score": 0.0713,
+      "stain_score": 0.7857,
+      "other_score": 0.0982,
+      "assigned_category": "STAIN",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B5_01_front_crack_00",
+      "sku": "B5",
+      "gt_class": "CRACK",
+      "gt_box": [
+        330,
+        4,
+        49,
+        177
+      ],
+      "image_id": "B5_01_front_crack_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_01_front_crack_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0001"
+      ],
+      "chosen_cand_id": "PROP_0001",
+      "globally_qualified_id": "B5_01_front_crack_00::PROP_0001",
+      "candidate_bbox_canvas": [
+        495,
+        49,
+        60,
+        187
+      ],
+      "candidate_bbox_raw": [
+        325,
+        1,
+        59,
+        185
+      ],
+      "candidate_area": 1700,
+      "candidate_centroid": [
+        521.7405882352941,
+        145.99588235294118
+      ],
+      "feature_vector_hash": "f28692ffeab1",
+      "A_total": 80.805,
+      "iou": 0.7946,
+      "cov": 1.0,
+      "crack_score": 0.9426,
+      "chip_score": 0.4536,
+      "stain_score": 0.6837,
+      "other_score": 0.0492,
+      "assigned_category": "DISCOLORED_CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_2_DUAL_PHYSICAL_CRACK_STAIN"
+    },
+    {
+      "gt_id": "B5_01_front_crack_01",
+      "sku": "B5",
+      "gt_class": "CRACK",
+      "gt_box": [
+        340,
+        4,
+        121,
+        197
+      ],
+      "image_id": "B5_01_front_crack_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_01_front_crack_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0001"
+      ],
+      "chosen_cand_id": "PROP_0001",
+      "globally_qualified_id": "B5_01_front_crack_01::PROP_0001",
+      "candidate_bbox_canvas": [
+        506,
+        50,
+        139,
+        256
+      ],
+      "candidate_bbox_raw": [
+        336,
+        2,
+        138,
+        254
+      ],
+      "candidate_area": 3408,
+      "candidate_centroid": [
+        579.5046948356808,
+        184.70539906103286
+      ],
+      "feature_vector_hash": "44018a3362d6",
+      "A_total": 80.005,
+      "iou": 0.68,
+      "cov": 1.0,
+      "crack_score": 0.9463,
+      "chip_score": 0.4536,
+      "stain_score": 0.7568,
+      "other_score": 0.0484,
+      "assigned_category": "DISCOLORED_CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_2_DUAL_PHYSICAL_CRACK_STAIN"
+    },
+    {
+      "gt_id": "B5_01_front_chip_00",
+      "sku": "B5",
+      "gt_class": "CHIP",
+      "gt_box": [
+        234,
+        10,
+        35,
+        29
+      ],
+      "image_id": "B5_01_front_chip_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_01_front_chip_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0001"
+      ],
+      "chosen_cand_id": "PROP_0001",
+      "globally_qualified_id": "B5_01_front_chip_00::PROP_0001",
+      "candidate_bbox_canvas": [
+        406,
+        63,
+        32,
+        24
+      ],
+      "candidate_bbox_raw": [
+        237,
+        15,
+        32,
+        24
+      ],
+      "candidate_area": 293,
+      "candidate_centroid": [
+        423.07849829351534,
+        75.71331058020478
+      ],
+      "feature_vector_hash": "de77977fb9c0",
+      "A_total": 6.867,
+      "iou": 0.7567,
+      "cov": 0.7567,
+      "crack_score": 0.6564,
+      "chip_score": 0.305,
+      "stain_score": 0.109,
+      "other_score": 0.1512,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B5_01_front_chip_01",
+      "sku": "B5",
+      "gt_class": "CHIP",
+      "gt_box": [
+        269,
+        470,
+        37,
+        35
+      ],
+      "image_id": "B5_01_front_chip_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_01_front_chip_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1551"
+      ],
+      "chosen_cand_id": "PROP_1551",
+      "globally_qualified_id": "B5_01_front_chip_01::PROP_1551",
+      "candidate_bbox_canvas": [
+        386,
+        484,
+        94,
+        76
+      ],
+      "candidate_bbox_raw": [
+        217,
+        432,
+        93,
+        75
+      ],
+      "candidate_area": 2244,
+      "candidate_centroid": [
+        434.32263814616755,
+        525.6314616755793
+      ],
+      "feature_vector_hash": "606a325d8698",
+      "A_total": 9.899,
+      "iou": 0.1857,
+      "cov": 1.0,
+      "crack_score": 0.0595,
+      "chip_score": 0.515,
+      "stain_score": 0.7882,
+      "other_score": 0.0991,
+      "assigned_category": "STAIN",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B5_01_front_stain_00",
+      "sku": "B5",
+      "gt_class": "STAIN",
+      "gt_box": [
+        381,
+        435,
+        70,
+        70
+      ],
+      "image_id": "B5_01_front_stain_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_01_front_stain_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1539"
+      ],
+      "chosen_cand_id": "PROP_1539",
+      "globally_qualified_id": "B5_01_front_stain_00::PROP_1539",
+      "candidate_bbox_canvas": [
+        485,
+        482,
+        164,
+        77
+      ],
+      "candidate_bbox_raw": [
+        315,
+        430,
+        163,
+        76
+      ],
+      "candidate_area": 5765,
+      "candidate_centroid": [
+        562.4272333044232,
+        518.1869904596704
+      ],
+      "feature_vector_hash": "09fe2bfe5b8c",
+      "A_total": 32.075,
+      "iou": 0.3955,
+      "cov": 1.0,
+      "crack_score": 0.7439,
+      "chip_score": 0.5,
+      "stain_score": 0.7907,
+      "other_score": 0.0612,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B5_01_front_stain_01",
+      "sku": "B5",
+      "gt_class": "STAIN",
+      "gt_box": [
+        326,
+        546,
+        82,
+        70
+      ],
+      "image_id": "B5_01_front_stain_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_01_front_stain_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1851"
+      ],
+      "chosen_cand_id": "PROP_1851",
+      "globally_qualified_id": "B5_01_front_stain_01::PROP_1851",
+      "candidate_bbox_canvas": [
+        480,
+        568,
+        155,
+        152
+      ],
+      "candidate_bbox_raw": [
+        310,
+        516,
+        154,
+        151
+      ],
+      "candidate_area": 3910,
+      "candidate_centroid": [
+        545.8230179028133,
+        629.6562659846547
+      ],
+      "feature_vector_hash": "d844e8babefb",
+      "A_total": 15.445,
+      "iou": 0.2468,
+      "cov": 1.0,
+      "crack_score": 0.918,
+      "chip_score": 0.5,
+      "stain_score": 0.7801,
+      "other_score": 0.0514,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B5_02_back_crack_00",
+      "sku": "B5",
+      "gt_class": "CRACK",
+      "gt_box": [
+        340,
+        4,
+        107,
+        177
+      ],
+      "image_id": "B5_02_back_crack_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_02_back_crack_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0001"
+      ],
+      "chosen_cand_id": "PROP_0001",
+      "globally_qualified_id": "B5_02_back_crack_00::PROP_0001",
+      "candidate_bbox_canvas": [
+        503,
+        50,
+        121,
+        187
+      ],
+      "candidate_bbox_raw": [
+        333,
+        2,
+        120,
+        185
+      ],
+      "candidate_area": 2188,
+      "candidate_centroid": [
+        566.0521023765996,
+        141.7920475319927
+      ],
+      "feature_vector_hash": "8708857e1b71",
+      "A_total": 78.01,
+      "iou": 0.8531,
+      "cov": 1.0,
+      "crack_score": 0.9455,
+      "chip_score": 0.7109,
+      "stain_score": 0.1397,
+      "other_score": 0.0493,
+      "assigned_category": "CHIP_WITH_FRACTURE",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_2_DUAL_PHYSICAL_CRACK_CHIP"
+    },
+    {
+      "gt_id": "B5_02_back_crack_01",
+      "sku": "B5",
+      "gt_class": "CRACK",
+      "gt_box": [
+        313,
+        387,
+        175,
+        110
+      ],
+      "image_id": "B5_02_back_crack_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_02_back_crack_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0514"
+      ],
+      "chosen_cand_id": "PROP_0514",
+      "globally_qualified_id": "B5_02_back_crack_01::PROP_0514",
+      "candidate_bbox_canvas": [
+        401,
+        381,
+        265,
+        175
+      ],
+      "candidate_bbox_raw": [
+        232,
+        330,
+        263,
+        173
+      ],
+      "candidate_area": 5246,
+      "candidate_centroid": [
+        525.9601601219977,
+        463.770110560427
+      ],
+      "feature_vector_hash": "b145d307bc4c",
+      "A_total": 52.334,
+      "iou": 0.4231,
+      "cov": 1.0,
+      "crack_score": 0.9411,
+      "chip_score": 0.5,
+      "stain_score": 0.7594,
+      "other_score": 0.0491,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B5_02_back_chip_00",
+      "sku": "B5",
+      "gt_class": "CHIP",
+      "gt_box": [
+        356,
+        324,
+        37,
+        32
+      ],
+      "image_id": "B5_02_back_chip_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_02_back_chip_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0304"
+      ],
+      "chosen_cand_id": "PROP_0304",
+      "globally_qualified_id": "B5_02_back_chip_00::PROP_0304",
+      "candidate_bbox_canvas": [
+        477,
+        315,
+        164,
+        138
+      ],
+      "candidate_bbox_raw": [
+        307,
+        265,
+        163,
+        137
+      ],
+      "candidate_area": 4918,
+      "candidate_centroid": [
+        535.3300122000813,
+        398.63257421716145
+      ],
+      "feature_vector_hash": "a9bdfc5e98eb",
+      "A_total": 16.571,
+      "iou": 0.053,
+      "cov": 1.0,
+      "crack_score": 0.0701,
+      "chip_score": 0.5,
+      "stain_score": 0.7735,
+      "other_score": 0.102,
+      "assigned_category": "STAIN",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B5_02_back_chip_01",
+      "sku": "B5",
+      "gt_class": "CHIP",
+      "gt_box": [
+        353,
+        433,
+        47,
+        40
+      ],
+      "image_id": "B5_02_back_chip_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_02_back_chip_01.png",
+      "matched": true,
+      "num_eligible_primary": 2,
+      "eligible_primary_ids": [
+        "PROP_1011",
+        "PROP_0811"
+      ],
+      "chosen_cand_id": "PROP_1011",
+      "globally_qualified_id": "B5_02_back_chip_01::PROP_1011",
+      "candidate_bbox_canvas": [
+        536,
+        504,
+        33,
+        18
+      ],
+      "candidate_bbox_raw": [
+        366,
+        452,
+        33,
+        18
+      ],
+      "candidate_area": 123,
+      "candidate_centroid": [
+        553.6829268292682,
+        513.9837398373984
+      ],
+      "feature_vector_hash": "61e25932b634",
+      "A_total": 4.817,
+      "iou": 0.316,
+      "cov": 0.316,
+      "crack_score": 0.0573,
+      "chip_score": 0.5,
+      "stain_score": 0.8428,
+      "other_score": 0.0861,
+      "assigned_category": "STAIN",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B5_02_back_stain_00",
+      "sku": "B5",
+      "gt_class": "STAIN",
+      "gt_box": [
+        396,
+        558,
+        74,
+        56
+      ],
+      "image_id": "B5_02_back_stain_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_02_back_stain_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1194"
+      ],
+      "chosen_cand_id": "PROP_1194",
+      "globally_qualified_id": "B5_02_back_stain_00::PROP_1194",
+      "candidate_bbox_canvas": [
+        545,
+        571,
+        103,
+        130
+      ],
+      "candidate_bbox_raw": [
+        375,
+        518,
+        102,
+        129
+      ],
+      "candidate_area": 4830,
+      "candidate_centroid": [
+        605.1534161490683,
+        635.1701863354037
+      ],
+      "feature_vector_hash": "12fceb0f3b5c",
+      "A_total": 15.564,
+      "iou": 0.3149,
+      "cov": 1.0,
+      "crack_score": 0.8185,
+      "chip_score": 0.5,
+      "stain_score": 0.579,
+      "other_score": 0.065,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B5_02_back_stain_01",
+      "sku": "B5",
+      "gt_class": "STAIN",
+      "gt_box": [
+        373,
+        540,
+        75,
+        65
+      ],
+      "image_id": "B5_02_back_stain_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_02_back_stain_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1185"
+      ],
+      "chosen_cand_id": "PROP_1185",
+      "globally_qualified_id": "B5_02_back_stain_01::PROP_1185",
+      "candidate_bbox_canvas": [
+        545,
+        569,
+        103,
+        132
+      ],
+      "candidate_bbox_raw": [
+        375,
+        517,
+        102,
+        131
+      ],
+      "candidate_area": 4918,
+      "candidate_centroid": [
+        599.8135420902806,
+        629.8413989426596
+      ],
+      "feature_vector_hash": "d8c80fae7d52",
+      "A_total": 34.619,
+      "iou": 0.3517,
+      "cov": 0.9733,
+      "crack_score": 0.9445,
+      "chip_score": 0.5,
+      "stain_score": 0.7939,
+      "other_score": 0.0485,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B5_03_left_crack_00",
+      "sku": "B5",
+      "gt_class": "CRACK",
+      "gt_box": [
+        385,
+        279,
+        157,
+        115
+      ],
+      "image_id": "B5_03_left_crack_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_03_left_crack_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0343"
+      ],
+      "chosen_cand_id": "PROP_0343",
+      "globally_qualified_id": "B5_03_left_crack_00::PROP_0343",
+      "candidate_bbox_canvas": [
+        553,
+        325,
+        168,
+        126
+      ],
+      "candidate_bbox_raw": [
+        382,
+        274,
+        166,
+        125
+      ],
+      "candidate_area": 2502,
+      "candidate_centroid": [
+        640.9148681055156,
+        381.224620303757
+      ],
+      "feature_vector_hash": "d158ee0a2d3a",
+      "A_total": 75.611,
+      "iou": 0.8701,
+      "cov": 1.0,
+      "crack_score": 0.9443,
+      "chip_score": 0.5,
+      "stain_score": 0.0681,
+      "other_score": 0.0512,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B5_03_left_crack_01",
+      "sku": "B5",
+      "gt_class": "CRACK",
+      "gt_box": [
+        429,
+        354,
+        133,
+        123
+      ],
+      "image_id": "B5_03_left_crack_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_03_left_crack_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0550"
+      ],
+      "chosen_cand_id": "PROP_0550",
+      "globally_qualified_id": "B5_03_left_crack_01::PROP_0550",
+      "candidate_bbox_canvas": [
+        597,
+        401,
+        143,
+        134
+      ],
+      "candidate_bbox_raw": [
+        426,
+        350,
+        142,
+        133
+      ],
+      "candidate_area": 2232,
+      "candidate_centroid": [
+        674.035394265233,
+        458.18145161290323
+      ],
+      "feature_vector_hash": "f55dc6df3584",
+      "A_total": 78.005,
+      "iou": 0.8662,
+      "cov": 1.0,
+      "crack_score": 0.9397,
+      "chip_score": 0.5,
+      "stain_score": 0.0681,
+      "other_score": 0.0531,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B5_03_left_chip_00",
+      "sku": "B5",
+      "gt_class": "CHIP",
+      "gt_box": [
+        558,
+        783,
+        33,
+        36
+      ],
+      "image_id": "B5_03_left_chip_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_03_left_chip_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1334"
+      ],
+      "chosen_cand_id": "PROP_1334",
+      "globally_qualified_id": "B5_03_left_chip_00::PROP_1334",
+      "candidate_bbox_canvas": [
+        730,
+        838,
+        34,
+        36
+      ],
+      "candidate_bbox_raw": [
+        558,
+        782,
+        34,
+        36
+      ],
+      "candidate_area": 470,
+      "candidate_centroid": [
+        743.9574468085107,
+        853.3255319148936
+      ],
+      "feature_vector_hash": "d794e81d5735",
+      "A_total": 20.822,
+      "iou": 0.9189,
+      "cov": 0.9722,
+      "crack_score": 0.8581,
+      "chip_score": 0.4536,
+      "stain_score": 0.0682,
+      "other_score": 0.0829,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B5_03_left_chip_01",
+      "sku": "B5",
+      "gt_class": "CHIP",
+      "gt_box": [
+        245,
+        6,
+        39,
+        28
+      ],
+      "image_id": "B5_03_left_chip_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_03_left_chip_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0001"
+      ],
+      "chosen_cand_id": "PROP_0001",
+      "globally_qualified_id": "B5_03_left_chip_01::PROP_0001",
+      "candidate_bbox_canvas": [
+        417,
+        59,
+        37,
+        23
+      ],
+      "candidate_bbox_raw": [
+        248,
+        11,
+        37,
+        23
+      ],
+      "candidate_area": 331,
+      "candidate_centroid": [
+        435.83383685800607,
+        71.57401812688822
+      ],
+      "feature_vector_hash": "2d817db5257c",
+      "A_total": 9.269,
+      "iou": 0.7426,
+      "cov": 0.7582,
+      "crack_score": 0.5553,
+      "chip_score": 0.4215,
+      "stain_score": 0.1091,
+      "other_score": 0.1552,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B5_03_left_stain_00",
+      "sku": "B5",
+      "gt_class": "STAIN",
+      "gt_box": [
+        391,
+        439,
+        87,
+        74
+      ],
+      "image_id": "B5_03_left_stain_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_03_left_stain_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0815"
+      ],
+      "chosen_cand_id": "PROP_0815",
+      "globally_qualified_id": "B5_03_left_stain_00::PROP_0815",
+      "candidate_bbox_canvas": [
+        564,
+        492,
+        86,
+        74
+      ],
+      "candidate_bbox_raw": [
+        393,
+        440,
+        85,
+        73
+      ],
+      "candidate_area": 2521,
+      "candidate_centroid": [
+        608.3177310591035,
+        528.5081316937723
+      ],
+      "feature_vector_hash": "cd2cea6d7aec",
+      "A_total": 51.775,
+      "iou": 0.9638,
+      "cov": 0.9638,
+      "crack_score": 0.9443,
+      "chip_score": 0.5,
+      "stain_score": 0.8344,
+      "other_score": 0.0483,
+      "assigned_category": "COMPLEX_MULTI_DEFECT",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_1_COMPLEX_MULTI_DEFECT"
+    },
+    {
+      "gt_id": "B5_03_left_stain_01",
+      "sku": "B5",
+      "gt_class": "STAIN",
+      "gt_box": [
+        371,
+        501,
+        76,
+        60
+      ],
+      "image_id": "B5_03_left_stain_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_03_left_stain_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0930"
+      ],
+      "chosen_cand_id": "PROP_0930",
+      "globally_qualified_id": "B5_03_left_stain_01::PROP_0930",
+      "candidate_bbox_canvas": [
+        537,
+        552,
+        84,
+        64
+      ],
+      "candidate_bbox_raw": [
+        366,
+        499,
+        83,
+        63
+      ],
+      "candidate_area": 3134,
+      "candidate_centroid": [
+        581.6330567964263,
+        583.8969368219527
+      ],
+      "feature_vector_hash": "148329c30ad4",
+      "A_total": 26.406,
+      "iou": 0.8721,
+      "cov": 1.0,
+      "crack_score": 0.8489,
+      "chip_score": 0.5,
+      "stain_score": 0.0711,
+      "other_score": 0.0825,
+      "assigned_category": "CRACK",
+      "final_status": "CONFIRMED_DEFECT",
+      "triggered_level": "LEVEL_5_DOMINANT_SINGLE_DEFECT"
+    },
+    {
+      "gt_id": "B5_04_right_crack_00",
+      "sku": "B5",
+      "gt_class": "CRACK",
+      "gt_box": [
+        383,
+        504,
+        50,
+        94
+      ],
+      "image_id": "B5_04_right_crack_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_04_right_crack_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0796"
+      ],
+      "chosen_cand_id": "PROP_0796",
+      "globally_qualified_id": "B5_04_right_crack_00::PROP_0796",
+      "candidate_bbox_canvas": [
+        587,
+        607,
+        20,
+        49
+      ],
+      "candidate_bbox_raw": [
+        415,
+        554,
+        20,
+        49
+      ],
+      "candidate_area": 238,
+      "candidate_centroid": [
+        595.2058823529412,
+        632.4033613445379
+      ],
+      "feature_vector_hash": "32ede7d44813",
+      "A_total": 8.231,
+      "iou": 0.162,
+      "cov": 0.1685,
+      "crack_score": 0.0805,
+      "chip_score": 0.5,
+      "stain_score": 0.0624,
+      "other_score": 0.3981,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B5_04_right_crack_01",
+      "sku": "B5",
+      "gt_class": "CRACK",
+      "gt_box": [
+        628,
+        453,
+        37,
+        29
+      ],
+      "image_id": "B5_04_right_crack_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_04_right_crack_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0680"
+      ],
+      "chosen_cand_id": "PROP_0680",
+      "globally_qualified_id": "B5_04_right_crack_01::PROP_0680",
+      "candidate_bbox_canvas": [
+        802,
+        505,
+        40,
+        33
+      ],
+      "candidate_bbox_raw": [
+        629,
+        453,
+        40,
+        33
+      ],
+      "candidate_area": 256,
+      "candidate_centroid": [
+        823.63671875,
+        522.7890625
+      ],
+      "feature_vector_hash": "59d8a1925182",
+      "A_total": 7.286,
+      "iou": 0.7739,
+      "cov": 0.973,
+      "crack_score": 0.0805,
+      "chip_score": 0.5,
+      "stain_score": 0.0632,
+      "other_score": 0.3967,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B5_04_right_chip_00",
+      "sku": "B5",
+      "gt_class": "CHIP",
+      "gt_box": [
+        208,
+        431,
+        42,
+        27
+      ],
+      "image_id": "B5_04_right_chip_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_04_right_chip_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0631"
+      ],
+      "chosen_cand_id": "PROP_0631",
+      "globally_qualified_id": "B5_04_right_chip_00::PROP_0631",
+      "candidate_bbox_canvas": [
+        376,
+        483,
+        44,
+        31
+      ],
+      "candidate_bbox_raw": [
+        206,
+        431,
+        44,
+        31
+      ],
+      "candidate_area": 717,
+      "candidate_centroid": [
+        397.31380753138075,
+        496.6638772663877
+      ],
+      "feature_vector_hash": "7974aa1be5c4",
+      "A_total": 4.578,
+      "iou": 0.8314,
+      "cov": 1.0,
+      "crack_score": 0.0548,
+      "chip_score": 0.5,
+      "stain_score": 0.0685,
+      "other_score": 0.4339,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B5_04_right_chip_01",
+      "sku": "B5",
+      "gt_class": "CHIP",
+      "gt_box": [
+        89,
+        778,
+        35,
+        36
+      ],
+      "image_id": "B5_04_right_chip_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_04_right_chip_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_1023"
+      ],
+      "chosen_cand_id": "PROP_1023",
+      "globally_qualified_id": "B5_04_right_chip_01::PROP_1023",
+      "candidate_bbox_canvas": [
+        261,
+        829,
+        35,
+        38
+      ],
+      "candidate_bbox_raw": [
+        92,
+        774,
+        35,
+        38
+      ],
+      "candidate_area": 520,
+      "candidate_centroid": [
+        279.26730769230767,
+        846.5442307692308
+      ],
+      "feature_vector_hash": "69791acc2688",
+      "A_total": 13.528,
+      "iou": 0.7244,
+      "cov": 0.8635,
+      "crack_score": 0.4659,
+      "chip_score": 0.3489,
+      "stain_score": 0.0725,
+      "other_score": 0.223,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B5_04_right_stain_00",
+      "sku": "B5",
+      "gt_class": "STAIN",
+      "gt_box": [
+        307,
+        419,
+        64,
+        52
+      ],
+      "image_id": "B5_04_right_stain_00",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_04_right_stain_00.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0626"
+      ],
+      "chosen_cand_id": "PROP_0626",
+      "globally_qualified_id": "B5_04_right_stain_00::PROP_0626",
+      "candidate_bbox_canvas": [
+        476,
+        472,
+        70,
+        54
+      ],
+      "candidate_bbox_raw": [
+        305,
+        420,
+        69,
+        54
+      ],
+      "candidate_area": 2245,
+      "candidate_centroid": [
+        510.0694877505568,
+        497.15011135857463
+      ],
+      "feature_vector_hash": "d8343a1a5cdd",
+      "A_total": 28.403,
+      "iou": 0.8612,
+      "cov": 0.9808,
+      "crack_score": 0.6116,
+      "chip_score": 0.5597,
+      "stain_score": 0.0662,
+      "other_score": 0.1304,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    },
+    {
+      "gt_id": "B5_04_right_stain_01",
+      "sku": "B5",
+      "gt_class": "STAIN",
+      "gt_box": [
+        339,
+        594,
+        62,
+        51
+      ],
+      "image_id": "B5_04_right_stain_01",
+      "image_path": "E:\\Ceramic_Defect_Benchmark\\D1_Standard\\B5_04_right_stain_01.png",
+      "matched": true,
+      "num_eligible_primary": 1,
+      "eligible_primary_ids": [
+        "PROP_0827"
+      ],
+      "chosen_cand_id": "PROP_0827",
+      "globally_qualified_id": "B5_04_right_stain_01::PROP_0827",
+      "candidate_bbox_canvas": [
+        510,
+        648,
+        65,
+        52
+      ],
+      "candidate_bbox_raw": [
+        339,
+        595,
+        64,
+        52
+      ],
+      "candidate_area": 2097,
+      "candidate_centroid": [
+        542.5703385789222,
+        673.9546971864569
+      ],
+      "feature_vector_hash": "32aad604e09f",
+      "A_total": 27.606,
+      "iou": 0.9145,
+      "cov": 0.9804,
+      "crack_score": 0.6285,
+      "chip_score": 0.5744,
+      "stain_score": 0.0629,
+      "other_score": 0.1255,
+      "assigned_category": "AMBIGUOUS_EVIDENCE",
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "triggered_level": "LEVEL_4_AMBIGUOUS_SCORE_CONTRADICTION"
+    }
+  ]
+}

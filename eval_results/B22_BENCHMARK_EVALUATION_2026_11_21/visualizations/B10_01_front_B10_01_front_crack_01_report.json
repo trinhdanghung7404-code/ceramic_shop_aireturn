@@ -1,0 +1,28 @@
+{
+  "product_id": "B10_01_front",
+  "image_name": "B10_01_front_crack_01.png",
+  "is_damaged": true,
+  "defect_count": 1,
+  "damage_percentage": 0.496,
+  "severity": "Có khuyết tật",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\eval_results\\B22_BENCHMARK_EVALUATION_2026_11_21\\visualizations\\B10_01_front_B10_01_front_crack_01_result.jpg",
+  "vase_bbox": [
+    221,
+    48,
+    582,
+    928
+  ],
+  "defects": [
+    {
+      "category": "stain",
+      "label": "VET O (98%)",
+      "bbox": [
+        720,
+        385,
+        63,
+        68
+      ],
+      "area_pixels": 1904.0
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "product_id": "B10_01_front",
+  "image_name": "B10_01_front_stain_00.png",
+  "is_damaged": true,
+  "defect_count": 9,
+  "damage_percentage": 0.834,
+  "severity": "Hư hỏng nặng",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\eval_results\\B22_BENCHMARK_EVALUATION_2026_11_21\\visualizations\\B10_01_front_B10_01_front_stain_00_result.jpg",
+  "vase_bbox": [
+    221,
+    48,
+    582,
+    928
+  ],
+  "defects": [
+    {
+      "category": "stain",
+      "label": "VET O (99%)",
+      "bbox": [
+        488,
+        516,
+        50,
+        22
+      ],
+      "area_pixels": 198.0
+    },
+    {
+      "category": "chip",
+      "label": "VET ME (95%)",
+      "bbox": [
+        390,
+        511,
+        22,
+        14
+      ],
+      "area_pixels": 86.0
+    },
+    {
+      "category": "stain",
+      "label": "VET O (98%)",
+      "bbox": [
+        448,
+        480,
+        11,
+        13
+      ],
+      "area_pixels": 25.5
+    },
+    {
+      "category": "stain",
+      "label": "VET O (99%)",
+      "bbox": [
+        512,
+        478,
+        12,
+        37
+      ],
+      "area_pixels": 96.0
+    },
+    {
+      "category": "stain",
+      "label": "VET O (99%)",
+      "bbox": [
+        437,
+        458,
+        34,
+        14
+      ],
+      "area_pixels": 161.5
+    },
+    {
+      "category": "stain",
+      "label": "VET O (99%)",
+      "bbox": [
+        457,
+        449,
+        30,
+        54
+      ],
+      "area_pixels": 385.0
+    },
+    {
+      "category": "stain",
+      "label": "VET O (91%)",
+      "bbox": [
+        326,
+        443,
+        178,
+        123
+      ],
+      "area_pixels": 1459.0
+    },
+    {
+      "category": "stain",
+      "label": "VET O (99%)",
+      "bbox": [
+        511,
+        403,
+        36,
+        74
+      ],
+      "area_pixels": 506.5
+    },
+    {
+      "category": "stain",
+      "label": "VET O (95%)",
+      "bbox": [
+        367,
+        390,
+        48,
+        50
+      ],
+      "area_pixels": 284.0
+    }
+  ]
+}

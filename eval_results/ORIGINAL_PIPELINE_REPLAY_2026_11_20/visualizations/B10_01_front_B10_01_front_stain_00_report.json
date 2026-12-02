@@ -1,0 +1,77 @@
+{
+  "product_id": "B10_01_front",
+  "image_name": "B10_01_front_stain_00.png",
+  "is_damaged": true,
+  "defect_count": 2,
+  "damage_percentage": 1.068,
+  "severity": "SEVERE_DAMAGE",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\eval_results\\ORIGINAL_PIPELINE_REPLAY_2026_11_20\\visualizations\\B10_01_front_B10_01_front_stain_00_result.jpg",
+  "vase_bbox": [
+    221,
+    58,
+    581,
+    917
+  ],
+  "ablation_mode": "B",
+  "local_search_k": 7,
+  "artwork_penalty": 40.0,
+  "candidate_audit": [
+    {
+      "bbox": [
+        384,
+        107,
+        15,
+        7
+      ],
+      "area": 35.0,
+      "max_sob": 370.3345947265625,
+      "p95_sob": 347.020263671875,
+      "min_dL": -224.0,
+      "mean_chroma": 5.990674018859863,
+      "is_crack": false,
+      "is_chip": true,
+      "is_stain": false,
+      "pred_class": 2,
+      "probs": [
+        0.0218,
+        0.0138,
+        0.8808,
+        0.0836
+      ],
+      "veto_triggered": false,
+      "override_eligible": true,
+      "veto_rejected": false,
+      "ablation_mode": "B"
+    }
+  ],
+  "defects": [
+    {
+      "category": "ribbon",
+      "label": "RIBBON (96%)",
+      "bbox": [
+        327,
+        392,
+        232,
+        173
+      ],
+      "area_pixels": 4415.5,
+      "x_norm": 0.38,
+      "y_norm": 0.4639,
+      "h_norm": 0.1866
+    },
+    {
+      "category": "chip",
+      "label": "CHIP (95%)",
+      "bbox": [
+        384,
+        107,
+        15,
+        7
+      ],
+      "area_pixels": 35.0,
+      "x_norm": 0.0638,
+      "y_norm": 0.0559,
+      "h_norm": 0.0075
+    }
+  ]
+}

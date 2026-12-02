@@ -1,0 +1,20 @@
+{
+  "product_id": "B1_01_front",
+  "image_name": "B1_01_front_chip_01.png",
+  "is_damaged": false,
+  "defect_count": 0,
+  "damage_percentage": 0.0,
+  "severity": "INTACT",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\eval_results\\ORIGINAL_PIPELINE_REPLAY_2026_11_20\\visualizations\\B1_01_front_B1_01_front_chip_01_result.jpg",
+  "vase_bbox": [
+    197,
+    48,
+    629,
+    926
+  ],
+  "ablation_mode": "B",
+  "local_search_k": 7,
+  "artwork_penalty": 40.0,
+  "candidate_audit": [],
+  "defects": []
+}

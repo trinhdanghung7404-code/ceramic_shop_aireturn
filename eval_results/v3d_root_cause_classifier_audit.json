@@ -1,0 +1,570 @@
+{
+  "gt_audit_data": [
+    {
+      "gt_id": "B1_03_left_chip_01",
+      "sku": "B1",
+      "view": "03_left",
+      "gt_defect_type": "chip",
+      "cand_id": "PROP_0001",
+      "best_iou": 0.7548,
+      "best_cov": 0.7548,
+      "expert_raw_scores": {
+        "crack": 0.6218,
+        "chip": 0.3936,
+        "stain": 0.1219,
+        "other": 0.0526
+      },
+      "expert_platt_scores": {
+        "crack": 0.675,
+        "chip": 0.3456,
+        "stain": 0.0938,
+        "other": 0.0526
+      },
+      "consensus_decision": "CONFIRMED_DEFECT",
+      "consensus_category": "CRACK",
+      "consensus_rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT",
+      "candidate_physical_props": {
+        "area_px": 338,
+        "A_total": 4.929,
+        "max_dL_depression": 60.0,
+        "groove_length_px": 28,
+        "max_dE": 131.1,
+        "mean_dE": 40.44,
+        "mean_ref_sobel": 167.54,
+        "signed_inward_deficit_px": 0.0
+      },
+      "crack_evidence": {
+        "phi_depression": 0.5,
+        "psi_groove": 0.56,
+        "omega_skeleton": 0.9917,
+        "theta_coherence": 0.3927,
+        "max_dL_dep": 60.0,
+        "groove_length_px": 28,
+        "skeleton_len_px": 27,
+        "w_mean_px": 3.07,
+        "skeleton_ratio": 8.78,
+        "kappa_drift": 1.0
+      },
+      "chip_evidence": {
+        "s_deficit": 0.0474,
+        "s_tangent": 0.7487,
+        "s_rough": 1.0,
+        "s_specular": 0.0,
+        "signed_inward_deficit_px": 0.0,
+        "candidate_type": "BOUNDARY_CHIP",
+        "is_border_candidate": true,
+        "min_depth_to_border_px": 0.0
+      },
+      "stain_evidence": {
+        "s_chroma": 0.176,
+        "s_fill": 0.0,
+        "s_flat": 0.9899,
+        "psi_groove": 0.56,
+        "omega_skeleton": 0.018,
+        "max_delta_e_chroma": 7.28,
+        "mean_delta_e_chroma": 1.68,
+        "blob_area_px": 0,
+        "bbox_area_px": 936
+      }
+    },
+    {
+      "gt_id": "B1_02_back_chip_01",
+      "sku": "B1",
+      "view": "02_back",
+      "gt_defect_type": "chip",
+      "cand_id": "PROP_1705",
+      "best_iou": 0.8143,
+      "best_cov": 0.8568,
+      "expert_raw_scores": {
+        "crack": 0.5119,
+        "chip": 0.3461,
+        "stain": 0.1588,
+        "other": 0.0526
+      },
+      "expert_platt_scores": {
+        "crack": 0.5178,
+        "chip": 0.2843,
+        "stain": 0.1143,
+        "other": 0.0526
+      },
+      "consensus_decision": "CONFIRMED_DEFECT",
+      "consensus_category": "CRACK",
+      "consensus_rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT",
+      "candidate_physical_props": {
+        "area_px": 513,
+        "A_total": 19.387,
+        "max_dL_depression": 52.0,
+        "groove_length_px": 32,
+        "max_dE": 76.16,
+        "mean_dE": 27.84,
+        "mean_ref_sobel": 12.64,
+        "signed_inward_deficit_px": 0.0
+      },
+      "crack_evidence": {
+        "phi_depression": 0.4013,
+        "psi_groove": 0.64,
+        "omega_skeleton": 0.7064,
+        "theta_coherence": 0.2321,
+        "max_dL_dep": 52.0,
+        "groove_length_px": 32,
+        "skeleton_len_px": 31,
+        "w_mean_px": 6.35,
+        "skeleton_ratio": 4.88,
+        "kappa_drift": 1.0
+      },
+      "chip_evidence": {
+        "s_deficit": 0.0474,
+        "s_tangent": 0.5903,
+        "s_rough": 1.0,
+        "s_specular": 0.0,
+        "signed_inward_deficit_px": 0.0,
+        "candidate_type": "BOUNDARY_CHIP",
+        "is_border_candidate": true,
+        "min_depth_to_border_px": 0.0
+      },
+      "stain_evidence": {
+        "s_chroma": 0.2295,
+        "s_fill": 0.0,
+        "s_flat": 0.9885,
+        "psi_groove": 0.64,
+        "omega_skeleton": 0.018,
+        "max_delta_e_chroma": 8.94,
+        "mean_delta_e_chroma": 2.79,
+        "blob_area_px": 0,
+        "bbox_area_px": 1200
+      }
+    },
+    {
+      "gt_id": "B10_01_front_chip_01",
+      "sku": "B10",
+      "view": "01_front",
+      "gt_defect_type": "chip",
+      "cand_id": "PROP_2334",
+      "best_iou": 0.8137,
+      "best_cov": 0.8325,
+      "expert_raw_scores": {
+        "crack": 0.7011,
+        "chip": 0.4465,
+        "stain": 0.1379,
+        "other": 0.0526
+      },
+      "expert_platt_scores": {
+        "crack": 0.7697,
+        "chip": 0.4204,
+        "stain": 0.1022,
+        "other": 0.0526
+      },
+      "consensus_decision": "CONFIRMED_DEFECT",
+      "consensus_category": "CRACK",
+      "consensus_rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT",
+      "candidate_physical_props": {
+        "area_px": 537,
+        "A_total": 11.405,
+        "max_dL_depression": 71.0,
+        "groove_length_px": 39,
+        "max_dE": 95.09,
+        "mean_dE": 26.41,
+        "mean_ref_sobel": 62.63,
+        "signed_inward_deficit_px": 0.0
+      },
+      "crack_evidence": {
+        "phi_depression": 0.7109,
+        "psi_groove": 0.78,
+        "omega_skeleton": 0.9998,
+        "theta_coherence": 0.049,
+        "max_dL_dep": 78.0,
+        "groove_length_px": 39,
+        "skeleton_len_px": 39,
+        "w_mean_px": 3.05,
+        "skeleton_ratio": 12.78,
+        "kappa_drift": 1.0
+      },
+      "chip_evidence": {
+        "s_deficit": 0.0474,
+        "s_tangent": 0.9252,
+        "s_rough": 1.0,
+        "s_specular": 0.0,
+        "signed_inward_deficit_px": 0.0,
+        "candidate_type": "BOUNDARY_CHIP",
+        "is_border_candidate": true,
+        "min_depth_to_border_px": 0.0
+      },
+      "stain_evidence": {
+        "s_chroma": 0.1998,
+        "s_fill": 0.0,
+        "s_flat": 0.986,
+        "psi_groove": 0.78,
+        "omega_skeleton": 0.018,
+        "max_delta_e_chroma": 8.06,
+        "mean_delta_e_chroma": 2.07,
+        "blob_area_px": 0,
+        "bbox_area_px": 1369
+      }
+    },
+    {
+      "gt_id": "B1_01_front_stain_00",
+      "sku": "B1",
+      "view": "01_front",
+      "gt_defect_type": "stain",
+      "cand_id": "PROP_1001",
+      "best_iou": 0.9218,
+      "best_cov": 1.0,
+      "expert_raw_scores": {
+        "crack": 0.9184,
+        "chip": 0.52,
+        "stain": 0.7686,
+        "other": 0.0526
+      },
+      "expert_platt_scores": {
+        "crack": 0.9249,
+        "chip": 0.53,
+        "stain": 0.8336,
+        "other": 0.0526
+      },
+      "consensus_decision": "NEEDS_HUMAN_REVIEW",
+      "consensus_category": "COMPLEX_MULTI_DEFECT",
+      "consensus_rule": "LEVEL_1_COMPLEX_MULTI_DEFECT",
+      "candidate_physical_props": {
+        "area_px": 2539,
+        "A_total": 48.459,
+        "max_dL_depression": 110.0,
+        "groove_length_px": 103,
+        "max_dE": 128.21,
+        "mean_dE": 70.58,
+        "mean_ref_sobel": 35.71,
+        "signed_inward_deficit_px": 0.0
+      },
+      "crack_evidence": {
+        "phi_depression": 0.9241,
+        "psi_groove": 1.0,
+        "omega_skeleton": 1.0,
+        "theta_coherence": 0.6331,
+        "max_dL_dep": 110.0,
+        "groove_length_px": 103,
+        "skeleton_len_px": 225,
+        "w_mean_px": 7.83,
+        "skeleton_ratio": 28.75,
+        "kappa_drift": 1.0
+      },
+      "chip_evidence": {
+        "s_deficit": 0.0474,
+        "s_tangent": 1.0,
+        "s_rough": 1.0,
+        "s_specular": 0.04,
+        "signed_inward_deficit_px": 0.0,
+        "candidate_type": "SURFACE_BODY_CHIP",
+        "is_border_candidate": false,
+        "min_depth_to_border_px": 206.2
+      },
+      "stain_evidence": {
+        "s_chroma": 1.0,
+        "s_fill": 0.2757,
+        "s_flat": 0.982,
+        "psi_groove": 1.0,
+        "omega_skeleton": 0.018,
+        "max_delta_e_chroma": 69.64,
+        "mean_delta_e_chroma": 14.97,
+        "blob_area_px": 1907,
+        "bbox_area_px": 6916
+      }
+    },
+    {
+      "gt_id": "B5_01_front_stain_00",
+      "sku": "B5",
+      "view": "01_front",
+      "gt_defect_type": "stain",
+      "cand_id": "PROP_1539",
+      "best_iou": 0.3955,
+      "best_cov": 1.0,
+      "expert_raw_scores": {
+        "crack": 0.6777,
+        "chip": 0.5,
+        "stain": 0.7215,
+        "other": 0.0526
+      },
+      "expert_platt_scores": {
+        "crack": 0.7439,
+        "chip": 0.5,
+        "stain": 0.7907,
+        "other": 0.0526
+      },
+      "consensus_decision": "NEEDS_HUMAN_REVIEW",
+      "consensus_category": "COMPLEX_MULTI_DEFECT",
+      "consensus_rule": "LEVEL_1_COMPLEX_MULTI_DEFECT",
+      "candidate_physical_props": {
+        "area_px": 5765,
+        "A_total": 32.075,
+        "max_dL_depression": 97.0,
+        "groove_length_px": 86,
+        "max_dE": 99.76,
+        "mean_dE": 36.96,
+        "mean_ref_sobel": 24.56,
+        "signed_inward_deficit_px": 0.0
+      },
+      "crack_evidence": {
+        "phi_depression": 0.8641,
+        "psi_groove": 1.0,
+        "omega_skeleton": 0.0451,
+        "theta_coherence": 0.7598,
+        "max_dL_dep": 97.0,
+        "groove_length_px": 86,
+        "skeleton_len_px": 51,
+        "w_mean_px": 53.9,
+        "skeleton_ratio": 0.95,
+        "kappa_drift": 1.0
+      },
+      "chip_evidence": {
+        "s_deficit": 0.0474,
+        "s_tangent": 1.0,
+        "s_rough": 1.0,
+        "s_specular": 0.0,
+        "signed_inward_deficit_px": 0.0,
+        "candidate_type": "SURFACE_BODY_CHIP",
+        "is_border_candidate": false,
+        "min_depth_to_border_px": 195.8
+      },
+      "stain_evidence": {
+        "s_chroma": 0.9636,
+        "s_fill": 0.2007,
+        "s_flat": 0.982,
+        "psi_groove": 1.0,
+        "omega_skeleton": 0.018,
+        "max_delta_e_chroma": 31.38,
+        "mean_delta_e_chroma": 4.4,
+        "blob_area_px": 2534,
+        "bbox_area_px": 12628
+      }
+    },
+    {
+      "gt_id": "B14_01_front_stain_00",
+      "sku": "B14",
+      "view": "01_front",
+      "gt_defect_type": "stain",
+      "cand_id": "PROP_2634",
+      "best_iou": 0.2151,
+      "best_cov": 1.0,
+      "expert_raw_scores": {
+        "crack": 0.7008,
+        "chip": 0.52,
+        "stain": 0.7172,
+        "other": 0.0526
+      },
+      "expert_platt_scores": {
+        "crack": 0.7694,
+        "chip": 0.53,
+        "stain": 0.7864,
+        "other": 0.0526
+      },
+      "consensus_decision": "NEEDS_HUMAN_REVIEW",
+      "consensus_category": "COMPLEX_MULTI_DEFECT",
+      "consensus_rule": "LEVEL_1_COMPLEX_MULTI_DEFECT",
+      "candidate_physical_props": {
+        "area_px": 5305,
+        "A_total": 18.715,
+        "max_dL_depression": 99.0,
+        "groove_length_px": 16,
+        "max_dE": 116.04,
+        "mean_dE": 21.49,
+        "mean_ref_sobel": 43.93,
+        "signed_inward_deficit_px": 0.0
+      },
+      "crack_evidence": {
+        "phi_depression": 0.8699,
+        "psi_groove": 0.32,
+        "omega_skeleton": 0.9995,
+        "theta_coherence": 0.4435,
+        "max_dL_dep": 98.0,
+        "groove_length_px": 16,
+        "skeleton_len_px": 39,
+        "w_mean_px": 3.38,
+        "skeleton_ratio": 11.52,
+        "kappa_drift": 1.0
+      },
+      "chip_evidence": {
+        "s_deficit": 0.0474,
+        "s_tangent": 1.0,
+        "s_rough": 1.0,
+        "s_specular": 0.04,
+        "signed_inward_deficit_px": 0.0,
+        "candidate_type": "SURFACE_BODY_CHIP",
+        "is_border_candidate": false,
+        "min_depth_to_border_px": 199.5
+      },
+      "stain_evidence": {
+        "s_chroma": 0.9999,
+        "s_fill": 0.0714,
+        "s_flat": 0.9942,
+        "psi_groove": 0.32,
+        "omega_skeleton": 0.018,
+        "max_delta_e_chroma": 64.2,
+        "mean_delta_e_chroma": 4.1,
+        "blob_area_px": 1812,
+        "bbox_area_px": 25380
+      }
+    },
+    {
+      "gt_id": "B10_01_front_stain_00",
+      "sku": "B10",
+      "view": "01_front",
+      "gt_defect_type": "stain",
+      "cand_id": "PROP_0374",
+      "best_iou": 0.9506,
+      "best_cov": 0.9735,
+      "expert_raw_scores": {
+        "crack": 0.8928,
+        "chip": 0.5,
+        "stain": 0.7724,
+        "other": 0.0526
+      },
+      "expert_platt_scores": {
+        "crack": 0.9135,
+        "chip": 0.5,
+        "stain": 0.8368,
+        "other": 0.0526
+      },
+      "consensus_decision": "NEEDS_HUMAN_REVIEW",
+      "consensus_category": "COMPLEX_MULTI_DEFECT",
+      "consensus_rule": "LEVEL_1_COMPLEX_MULTI_DEFECT",
+      "candidate_physical_props": {
+        "area_px": 1956,
+        "A_total": 13.708,
+        "max_dL_depression": 97.0,
+        "groove_length_px": 68,
+        "max_dE": 116.7,
+        "mean_dE": 63.05,
+        "mean_ref_sobel": 106.41,
+        "signed_inward_deficit_px": 0.0
+      },
+      "crack_evidence": {
+        "phi_depression": 0.8641,
+        "psi_groove": 1.0,
+        "omega_skeleton": 1.0,
+        "theta_coherence": 0.6025,
+        "max_dL_dep": 97.0,
+        "groove_length_px": 68,
+        "skeleton_len_px": 209,
+        "w_mean_px": 5.87,
+        "skeleton_ratio": 35.63,
+        "kappa_drift": 1.0
+      },
+      "chip_evidence": {
+        "s_deficit": 0.0474,
+        "s_tangent": 1.0,
+        "s_rough": 1.0,
+        "s_specular": 0.0,
+        "signed_inward_deficit_px": 0.0,
+        "candidate_type": "SURFACE_BODY_CHIP",
+        "is_border_candidate": false,
+        "min_depth_to_border_px": 170.9
+      },
+      "stain_evidence": {
+        "s_chroma": 1.0,
+        "s_fill": 0.2885,
+        "s_flat": 0.982,
+        "psi_groove": 1.0,
+        "omega_skeleton": 0.018,
+        "max_delta_e_chroma": 70.21,
+        "mean_delta_e_chroma": 15.57,
+        "blob_area_px": 1672,
+        "bbox_area_px": 5796
+      }
+    }
+  ],
+  "b22_forensics": {
+    "image_path": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\data\\intact_30_benchmark\\intact_17_B22_front.png",
+    "image_sha256": "999c0f4233b5a93182ca957c77a5f8cd675a1aa569a46625567bcb0f500d1aab",
+    "ghost_path": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\data\\ghost_overlays\\B22\\front.png",
+    "ghost_sha256": "a38eabcd484d0b15c2d6d5092efdfbc0a7d9f69ea8f45f01e660103f70107364",
+    "alignment_status": "ALIGNMENT_OPTIMAL",
+    "hausdorff_dist_px": 2.83,
+    "total_primary": 26,
+    "unedited_code_summary": {
+      "confirmed_defects": 2,
+      "needs_review": 0,
+      "normal": 24,
+      "verdict": "FAIL"
+    },
+    "clean_freeze_simulation_summary": {
+      "confirmed_defects": 0,
+      "needs_review": 0,
+      "normal": 26,
+      "verdict": "PASS"
+    },
+    "flagged_candidates": [
+      {
+        "rank": 1,
+        "id": "PROP_1270",
+        "bbox_canvas": [
+          621,
+          223,
+          42,
+          37
+        ],
+        "A_total": 3.225,
+        "prod_scores": {
+          "crack": 0.05213379319265584,
+          "chip": 0.5,
+          "stain": 0.08029098380521751,
+          "other": 0.0526
+        },
+        "prod_verdict": "CONFIRMED_DEFECT",
+        "prod_rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT",
+        "capped_scores": {
+          "crack": 0.05213379319265584,
+          "chip": 0.14185106490048782,
+          "stain": 0.08029098380521751,
+          "other": 0.0526
+        },
+        "capped_verdict": "NORMAL",
+        "capped_rule": "LEVEL_7B_NORMAL_SURFACE",
+        "chip_evidence": {
+          "s_deficit": 0.0474,
+          "s_tangent": 0.5903,
+          "s_rough": 1.0,
+          "s_specular": 0.0,
+          "signed_inward_deficit_px": 0.0,
+          "candidate_type": "SURFACE_BODY_CHIP",
+          "is_border_candidate": false,
+          "min_depth_to_border_px": 91.7
+        }
+      },
+      {
+        "rank": 13,
+        "id": "PROP_1577",
+        "bbox_canvas": [
+          640,
+          252,
+          7,
+          7
+        ],
+        "A_total": 2.005,
+        "prod_scores": {
+          "crack": 0.05213379319265584,
+          "chip": 0.5,
+          "stain": 0.0631861183301713,
+          "other": 0.0526
+        },
+        "prod_verdict": "CONFIRMED_DEFECT",
+        "prod_rule": "LEVEL_5_DOMINANT_SINGLE_DEFECT",
+        "capped_scores": {
+          "crack": 0.05213379319265584,
+          "chip": 0.14185106490048782,
+          "stain": 0.0631861183301713,
+          "other": 0.0526
+        },
+        "capped_verdict": "NORMAL",
+        "capped_rule": "LEVEL_7B_NORMAL_SURFACE",
+        "chip_evidence": {
+          "s_deficit": 0.0474,
+          "s_tangent": 0.5903,
+          "s_rough": 1.0,
+          "s_specular": 0.0,
+          "signed_inward_deficit_px": 0.0,
+          "candidate_type": "SURFACE_BODY_CHIP",
+          "is_border_candidate": false,
+          "min_depth_to_border_px": 122.4
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+<mxfile host="Electron" modified="2026-11-07T08:05:00.000Z" agent="Antigravity" version="21.0.0" type="device">
+  <diagram id="preprocessing-diagram" name="Quy trình Tiền xử lý">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Node 1: Input -->
+        <mxCell id="node_input" value="&lt;b&gt;Ảnh di động đầu vào&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;fontFamily=Helvetica;arcSize=20;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="120" y="40" width="260" height="45" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow 1: Input -> Gate 1 -->
+        <mxCell id="edge_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#4d4d4d;endArrow=classic;endFill=1;" edge="1" parent="1" source="node_input" target="node_gate1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Node 2: Gate 1 -->
+        <mxCell id="node_gate1" value="&lt;b&gt;Cửa soát 1:&lt;/b&gt; Đo độ nét Laplacian" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;fontFamily=Helvetica;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="120" y="140" width="260" height="55" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow Gate 1 -> Fail 1 -->
+        <mxCell id="edge_fail1" value="&lt;font color=&quot;#b85450&quot;&gt;&lt;b&gt;Var &amp;lt; 100&lt;/b&gt;&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#b85450;endArrow=classic;endFill=1;fontSize=11;" edge="1" parent="1" source="node_gate1" target="node_fail1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Node Fail 1 -->
+        <mxCell id="node_fail1" value="Từ chối &amp; Yêu cầu lau cam" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;fontFamily=Helvetica;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="460" y="145" width="220" height="45" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow Gate 1 -> Gate 2 -->
+        <mxCell id="edge_2" value="&lt;font color=&quot;#274e13&quot;&gt;&lt;b&gt;Đạt chuẩn quang học&lt;/b&gt;&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#274e13;endArrow=classic;endFill=1;fontSize=11;" edge="1" parent="1" source="node_gate1" target="node_gate2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Node 3: Gate 2 -->
+        <mxCell id="node_gate2" value="&lt;b&gt;Cửa soát 2:&lt;/b&gt; Tách nền Alpha &amp; Chống gian lận" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;fontFamily=Helvetica;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="120" y="260" width="260" height="55" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow Gate 2 -> Fail 2 -->
+        <mxCell id="edge_fail2" value="&lt;font color=&quot;#b85450&quot;&gt;&lt;b&gt;Không có bình&lt;/b&gt;&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#b85450;endArrow=classic;endFill=1;fontSize=11;" edge="1" parent="1" source="node_gate2" target="node_fail2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Node Fail 2 -->
+        <mxCell id="node_fail2" value="Chặn gian lận" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;fontFamily=Helvetica;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="460" y="265" width="220" height="45" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow Gate 2 -> Gate 3 -->
+        <mxCell id="edge_3" value="&lt;font color=&quot;#274e13&quot;&gt;&lt;b&gt;Đã trích xuất thân bình&lt;/b&gt;&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#274e13;endArrow=classic;endFill=1;fontSize=11;" edge="1" parent="1" source="node_gate2" target="node_gate3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Node 4: Gate 3 -->
+        <mxCell id="node_gate3" value="&lt;b&gt;Cửa soát 3:&lt;/b&gt; Căn chỉnh trục xoay &amp; Tỷ lệ 1024" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;fontFamily=Helvetica;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="120" y="380" width="260" height="55" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrow Gate 3 -> Output -->
+        <mxCell id="edge_out" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#274e13;endArrow=classic;endFill=1;" edge="1" parent="1" source="node_gate3" target="node_output">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Node Output -->
+        <mxCell id="node_output" value="&lt;b&gt;Đầu vào chuẩn hóa (1024x1024)&lt;br/&gt;cho Mô hình 3D &amp; AI&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;fontFamily=Helvetica;arcSize=20;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="120" y="490" width="260" height="55" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

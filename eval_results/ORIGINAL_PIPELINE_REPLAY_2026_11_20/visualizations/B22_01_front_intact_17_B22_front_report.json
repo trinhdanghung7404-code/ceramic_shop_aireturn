@@ -1,0 +1,20 @@
+{
+  "product_id": "B22_01_front",
+  "image_name": "intact_17_B22_front.png",
+  "is_damaged": false,
+  "defect_count": 0,
+  "damage_percentage": 0.0,
+  "severity": "INTACT",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\eval_results\\ORIGINAL_PIPELINE_REPLAY_2026_11_20\\visualizations\\B22_01_front_intact_17_B22_front_result.jpg",
+  "vase_bbox": [
+    181,
+    52,
+    661,
+    919
+  ],
+  "ablation_mode": "B",
+  "local_search_k": 7,
+  "artwork_penalty": 40.0,
+  "candidate_audit": [],
+  "defects": []
+}

@@ -1,0 +1,220 @@
+{
+  "product_id": "B10_01_front",
+  "image_name": "B10_rich_photorealistic_defects.png",
+  "is_damaged": true,
+  "defect_count": 19,
+  "damage_percentage": 0.704,
+  "severity": "Hư hỏng nặng",
+  "result_image": "training/experiments/ai_inspection_results\\B10_01_front_B10_rich_photorealistic_defects_result.jpg",
+  "defects": [
+    {
+      "category": "crack",
+      "label": "VET NUT (98%)",
+      "bbox": [
+        324,
+        802,
+        9,
+        14
+      ],
+      "area_pixels": 24.0
+    },
+    {
+      "category": "crack",
+      "label": "VET NUT (93%)",
+      "bbox": [
+        281,
+        791,
+        17,
+        6
+      ],
+      "area_pixels": 25.0
+    },
+    {
+      "category": "crack",
+      "label": "VET NUT (86%)",
+      "bbox": [
+        316,
+        783,
+        9,
+        19
+      ],
+      "area_pixels": 19.0
+    },
+    {
+      "category": "crack",
+      "label": "VET NUT (93%)",
+      "bbox": [
+        300,
+        783,
+        11,
+        9
+      ],
+      "area_pixels": 16.0
+    },
+    {
+      "category": "stain",
+      "label": "VET O (98%)",
+      "bbox": [
+        591,
+        691,
+        25,
+        28
+      ],
+      "area_pixels": 377.5
+    },
+    {
+      "category": "stain",
+      "label": "VET O (91%)",
+      "bbox": [
+        567,
+        625,
+        7,
+        8
+      ],
+      "area_pixels": 26.5
+    },
+    {
+      "category": "crack",
+      "label": "VET NUT (89%)",
+      "bbox": [
+        387,
+        573,
+        11,
+        8
+      ],
+      "area_pixels": 19.0
+    },
+    {
+      "category": "chip",
+      "label": "VET ME (93%)",
+      "bbox": [
+        381,
+        560,
+        22,
+        10
+      ],
+      "area_pixels": 48.0
+    },
+    {
+      "category": "chip",
+      "label": "VET ME (93%)",
+      "bbox": [
+        388,
+        554,
+        10,
+        6
+      ],
+      "area_pixels": 28.5
+    },
+    {
+      "category": "chip",
+      "label": "VET ME (84%)",
+      "bbox": [
+        790,
+        449,
+        19,
+        43
+      ],
+      "area_pixels": 444.0
+    },
+    {
+      "category": "crack",
+      "label": "VET NUT (98%)",
+      "bbox": [
+        684,
+        446,
+        21,
+        4
+      ],
+      "area_pixels": 33.0
+    },
+    {
+      "category": "chip",
+      "label": "VET ME (89%)",
+      "bbox": [
+        464,
+        354,
+        33,
+        26
+      ],
+      "area_pixels": 363.0
+    },
+    {
+      "category": "crack",
+      "label": "VET NUT (98%)",
+      "bbox": [
+        576,
+        330,
+        111,
+        222
+      ],
+      "area_pixels": 1266.0
+    },
+    {
+      "category": "chip",
+      "label": "VET ME (97%)",
+      "bbox": [
+        270,
+        275,
+        18,
+        27
+      ],
+      "area_pixels": 99.5
+    },
+    {
+      "category": "chip",
+      "label": "VET ME (97%)",
+      "bbox": [
+        270,
+        262,
+        16,
+        23
+      ],
+      "area_pixels": 60.5
+    },
+    {
+      "category": "crack",
+      "label": "VET NUT (98%)",
+      "bbox": [
+        523,
+        241,
+        26,
+        45
+      ],
+      "area_pixels": 77.0
+    },
+    {
+      "category": "stain",
+      "label": "VET O (87%)",
+      "bbox": [
+        370,
+        111,
+        21,
+        10
+      ],
+      "area_pixels": 72.5
+    },
+    {
+      "category": "chip",
+      "label": "VET ME (95%)",
+      "bbox": [
+        406,
+        105,
+        24,
+        8
+      ],
+      "area_pixels": 64.5
+    },
+    {
+      "category": "chip",
+      "label": "VET ME (79%)",
+      "bbox": [
+        402,
+        90,
+        8,
+        8
+      ],
+      "area_pixels": 29.0
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+================================================================================
+V3-D ENVIRONMENT & SYSTEM MANIFEST
+Generated At: 2026-11-20T08:08:00+07:00
+================================================================================
+
+1. Operating System & Hardware:
+- OS: Windows 11 / Windows Server (64-bit AMD64)
+- CPU Cores: 8 logical processors
+- CUDA Available: False (CPU Inference Mode strictly verified)
+
+2. Core Runtime & Toolchain:
+- Python Version: 3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]
+- Python Executable: C:\Users\Admin\Documents\Module4-main\.venv\Scripts\python.exe
+
+3. Machine Learning & Scientific Computing Dependencies:
+- PyTorch (torch): 2.14.0+cpu (CPU-only, no external GPU acceleration)
+- OpenCV (cv2): 5.0.0
+- NumPy (numpy): 2.5.2
+- Torchvision: Installed and aligned with PyTorch 2.14
+
+4. Execution Mode:
+- STRICT READ-ONLY PRODUCTION
+- Preprocessing, Alignment, Anomaly Field, Candidate Proposer, Quota Manager, Crack/Chip/Stain/Other Experts, Consensus Engine
+- Zero modification to production weights, configs, or source code.

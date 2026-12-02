@@ -1,0 +1,77 @@
+{
+  "product_id": "B10_01_front",
+  "image_name": "B10_01_front_chip_00.png",
+  "is_damaged": true,
+  "defect_count": 2,
+  "damage_percentage": 0.251,
+  "severity": "DEFECTIVE",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\eval_results\\ORIGINAL_PIPELINE_REPLAY_2026_11_20\\visualizations\\B10_01_front_B10_01_front_chip_00_result.jpg",
+  "vase_bbox": [
+    221,
+    58,
+    581,
+    917
+  ],
+  "ablation_mode": "B",
+  "local_search_k": 7,
+  "artwork_penalty": 40.0,
+  "candidate_audit": [
+    {
+      "bbox": [
+        555,
+        394,
+        35,
+        42
+      ],
+      "area": 405.0,
+      "max_sob": 662.1460571289062,
+      "p95_sob": 622.7257080078125,
+      "min_dL": -170.0,
+      "mean_chroma": 30.123126983642578,
+      "is_crack": true,
+      "is_chip": false,
+      "is_stain": true,
+      "pred_class": 3,
+      "probs": [
+        0.0181,
+        0.0013,
+        0.0044,
+        0.9762
+      ],
+      "veto_triggered": false,
+      "override_eligible": true,
+      "veto_rejected": false,
+      "ablation_mode": "B"
+    }
+  ],
+  "defects": [
+    {
+      "category": "stain",
+      "label": "STAIN (94%)",
+      "bbox": [
+        478,
+        383,
+        78,
+        73
+      ],
+      "area_pixels": 642.0,
+      "x_norm": 0.5126,
+      "y_norm": 0.4002,
+      "h_norm": 0.0787
+    },
+    {
+      "category": "stain",
+      "label": "STAIN (98%)",
+      "bbox": [
+        555,
+        394,
+        35,
+        42
+      ],
+      "area_pixels": 405.0,
+      "x_norm": 0.6125,
+      "y_norm": 0.3839,
+      "h_norm": 0.0452
+    }
+  ]
+}

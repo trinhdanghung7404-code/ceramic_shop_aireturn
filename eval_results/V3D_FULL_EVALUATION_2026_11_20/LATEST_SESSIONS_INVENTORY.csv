@@ -1,0 +1,10 @@
+session_id,product_id,sku,timestamp_unix,status,views_defined,views_found_count,saved_verdict,is_damaged_flag,severity,total_files,gt_available,evaluation_eligibility
+01d95c31,B22,B22,1794218264.0378618,complete,front;back;left;right,4,UNKNOWN,False,INTACT,64,False,IMAGE_LEVEL_AND_PRODUCT_LEVEL
+391b5fd1,B22,B22,1794320384.3164537,complete,front;back;left;right,4,UNKNOWN,False,INTACT,56,False,IMAGE_LEVEL_AND_PRODUCT_LEVEL
+66379f44,B22,B22,1794320823.2378771,complete,front;back;left;right,4,UNKNOWN,False,INTACT,55,False,IMAGE_LEVEL_AND_PRODUCT_LEVEL
+82281fcd,B6,B6,1794146923.2334461,complete,front;back;left;right,4,UNKNOWN,False,INTACT,63,False,IMAGE_LEVEL_AND_PRODUCT_LEVEL
+a6221fba,B22,B22,1794325525.5398793,complete,front;back;left;right,4,INTACT,False,INTACT,55,False,IMAGE_LEVEL_AND_PRODUCT_LEVEL
+b85d5279,B22,B22,1794321296.248952,complete,front;back;left;right,4,UNKNOWN,True,DEFECTIVE,55,False,IMAGE_LEVEL_AND_PRODUCT_LEVEL
+d5fb7b1b,B6,B6,1794147222.1870253,complete,front;back;left;right,4,UNKNOWN,True,DEFECTIVE,60,False,IMAGE_LEVEL_AND_PRODUCT_LEVEL
+d711adbf,B22,B22,1794194372.811606,complete,front;back;left;right,4,UNKNOWN,False,INTACT,55,False,IMAGE_LEVEL_AND_PRODUCT_LEVEL
+f8afcd76,B22,B22,1794231675.686209,complete,front;back;left;right,4,UNKNOWN,False,INTACT,55,False,IMAGE_LEVEL_AND_PRODUCT_LEVEL

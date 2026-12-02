@@ -1,0 +1,61 @@
+{
+  "product_id": "B10_02_back",
+  "image_name": "B10_02_back_stain_00.png",
+  "is_damaged": true,
+  "defect_count": 4,
+  "damage_percentage": 1.018,
+  "severity": "Hư hỏng nặng",
+  "result_image": "C:\\Users\\Admin\\Documents\\Module4_AIReturn\\eval_results\\B22_BENCHMARK_EVALUATION_2026_11_21\\visualizations\\B10_02_back_B10_02_back_stain_00_result.jpg",
+  "vase_bbox": [
+    221,
+    48,
+    582,
+    928
+  ],
+  "defects": [
+    {
+      "category": "crack",
+      "label": "VET NUT (71%)",
+      "bbox": [
+        441,
+        661,
+        24,
+        25
+      ],
+      "area_pixels": 136.0
+    },
+    {
+      "category": "stain",
+      "label": "VET O (99%)",
+      "bbox": [
+        446,
+        555,
+        85,
+        95
+      ],
+      "area_pixels": 3658.0
+    },
+    {
+      "category": "stain",
+      "label": "VET O (99%)",
+      "bbox": [
+        488,
+        549,
+        16,
+        14
+      ],
+      "area_pixels": 69.5
+    },
+    {
+      "category": "chip",
+      "label": "VET ME (93%)",
+      "bbox": [
+        670,
+        165,
+        15,
+        6
+      ],
+      "area_pixels": 34.0
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "T_300": {
+    "sobel_threshold": 300.0,
+    "strict_hits": 7,
+    "class_hits": 7,
+    "legacy_hits": 10,
+    "total_gt": 14,
+    "strict_anomaly_recall_pct": 50.0,
+    "strict_class_recall_pct": 50.0,
+    "legacy_recall_pct": 71.43,
+    "class_breakdown": {
+      "crack": {
+        "total": 4,
+        "anomaly_hit": 4,
+        "class_hit": 4
+      },
+      "chip": {
+        "total": 5,
+        "anomaly_hit": 0,
+        "class_hit": 0
+      },
+      "stain": {
+        "total": 5,
+        "anomaly_hit": 3,
+        "class_hit": 3
+      }
+    },
+    "false_alarm_images": 1,
+    "total_intact_images": 30,
+    "false_alarm_rate_pct": 3.33,
+    "false_candidates_total": 1,
+    "focal_records": {
+      "defect_362": {
+        "defect_id": 362,
+        "sku": "B6",
+        "view": "front",
+        "anomaly_hit": false,
+        "class_hit": false,
+        "matched_candidate": null,
+        "all_candidates_count": 1
+      },
+      "defect_242": {
+        "defect_id": 242,
+        "sku": "B20",
+        "view": "front",
+        "anomaly_hit": false,
+        "class_hit": false,
+        "matched_candidate": null,
+        "all_candidates_count": 21
+      }
+    },
+    "elapsed_seconds": 113.71
+  },
+  "T_325": {
+    "sobel_threshold": 325.0,
+    "strict_hits": 7,
+    "class_hits": 7,
+    "legacy_hits": 10,
+    "total_gt": 14,
+    "strict_anomaly_recall_pct": 50.0,
+    "strict_class_recall_pct": 50.0,
+    "legacy_recall_pct": 71.43,
+    "class_breakdown": {
+      "crack": {
+        "total": 4,
+        "anomaly_hit": 4,
+        "class_hit": 4
+      },
+      "chip": {
+        "total": 5,
+        "anomaly_hit": 0,
+        "class_hit": 0
+      },
+      "stain": {
+        "total": 5,
+        "anomaly_hit": 3,
+        "class_hit": 3
+      }
+    },
+    "false_alarm_images": 1,
+    "total_intact_images": 30,
+    "false_alarm_rate_pct": 3.33,
+    "false_candidates_total": 1,
+    "focal_records": {
+      "defect_362": {
+        "defect_id": 362,
+        "sku": "B6",
+        "view": "front",
+        "anomaly_hit": false,
+        "class_hit": false,
+        "matched_candidate": null,
+        "all_candidates_count": 1
+      },
+      "defect_242": {
+        "defect_id": 242,
+        "sku": "B20",
+        "view": "front",
+        "anomaly_hit": false,
+        "class_hit": false,
+        "matched_candidate": null,
+        "all_candidates_count": 20
+      }
+    },
+    "elapsed_seconds": 113.31
+  },
+  "T_350": {
+    "sobel_threshold": 350.0,
+    "strict_hits": 7,
+    "class_hits": 7,
+    "legacy_hits": 10,
+    "total_gt": 14,
+    "strict_anomaly_recall_pct": 50.0,
+    "strict_class_recall_pct": 50.0,
+    "legacy_recall_pct": 71.43,
+    "class_breakdown": {
+      "crack": {
+        "total": 4,
+        "anomaly_hit": 4,
+        "class_hit": 4
+      },
+      "chip": {
+        "total": 5,
+        "anomaly_hit": 0,
+        "class_hit": 0
+      },
+      "stain": {
+        "total": 5,
+        "anomaly_hit": 3,
+        "class_hit": 3
+      }
+    },
+    "false_alarm_images": 0,
+    "total_intact_images": 30,
+    "false_alarm_rate_pct": 0.0,
+    "false_candidates_total": 0,
+    "focal_records": {
+      "defect_362": {
+        "defect_id": 362,
+        "sku": "B6",
+        "view": "front",
+        "anomaly_hit": false,
+        "class_hit": false,
+        "matched_candidate": null,
+        "all_candidates_count": 1
+      },
+      "defect_242": {
+        "defect_id": 242,
+        "sku": "B20",
+        "view": "front",
+        "anomaly_hit": false,
+        "class_hit": false,
+        "matched_candidate": null,
+        "all_candidates_count": 19
+      }
+    },
+    "elapsed_seconds": 115.42
+  },
+  "T_375": {
+    "sobel_threshold": 375.0,
+    "strict_hits": 7,
+    "class_hits": 7,
+    "legacy_hits": 10,
+    "total_gt": 14,
+    "strict_anomaly_recall_pct": 50.0,
+    "strict_class_recall_pct": 50.0,
+    "legacy_recall_pct": 71.43,
+    "class_breakdown": {
+      "crack": {
+        "total": 4,
+        "anomaly_hit": 4,
+        "class_hit": 4
+      },
+      "chip": {
+        "total": 5,
+        "anomaly_hit": 0,
+        "class_hit": 0
+      },
+      "stain": {
+        "total": 5,
+        "anomaly_hit": 3,
+        "class_hit": 3
+      }
+    },
+    "false_alarm_images": 0,
+    "total_intact_images": 30,
+    "false_alarm_rate_pct": 0.0,
+    "false_candidates_total": 0,
+    "focal_records": {
+      "defect_362": {
+        "defect_id": 362,
+        "sku": "B6",
+        "view": "front",
+        "anomaly_hit": false,
+        "class_hit": false,
+        "matched_candidate": null,
+        "all_candidates_count": 0
+      },
+      "defect_242": {
+        "defect_id": 242,
+        "sku": "B20",
+        "view": "front",
+        "anomaly_hit": false,
+        "class_hit": false,
+        "matched_candidate": null,
+        "all_candidates_count": 19
+      }
+    },
+    "elapsed_seconds": 117.04
+  },
+  "T_400": {
+    "sobel_threshold": 400.0,
+    "strict_hits": 7,
+    "class_hits": 7,
+    "legacy_hits": 10,
+    "total_gt": 14,
+    "strict_anomaly_recall_pct": 50.0,
+    "strict_class_recall_pct": 50.0,
+    "legacy_recall_pct": 71.43,
+    "class_breakdown": {
+      "crack": {
+        "total": 4,
+        "anomaly_hit": 4,
+        "class_hit": 4
+      },
+      "chip": {
+        "total": 5,
+        "anomaly_hit": 0,
+        "class_hit": 0
+      },
+      "stain": {
+        "total": 5,
+        "anomaly_hit": 3,
+        "class_hit": 3
+      }
+    },
+    "false_alarm_images": 0,
+    "total_intact_images": 30,
+    "false_alarm_rate_pct": 0.0,
+    "false_candidates_total": 0,
+    "focal_records": {
+      "defect_362": {
+        "defect_id": 362,
+        "sku": "B6",
+        "view": "front",
+        "anomaly_hit": false,
+        "class_hit": false,
+        "matched_candidate": null,
+        "all_candidates_count": 0
+      },
+      "defect_242": {
+        "defect_id": 242,
+        "sku": "B20",
+        "view": "front",
+        "anomaly_hit": false,
+        "class_hit": false,
+        "matched_candidate": null,
+        "all_candidates_count": 19
+      }
+    },
+    "elapsed_seconds": 121.75
+  },
+  "T_425": {
+    "sobel_threshold": 425.0,
+    "strict_hits": 7,
+    "class_hits": 7,
+    "legacy_hits": 10,
+    "total_gt": 14,
+    "strict_anomaly_recall_pct": 50.0,
+    "strict_class_recall_pct": 50.0,
+    "legacy_recall_pct": 71.43,
+    "class_breakdown": {
+      "crack": {
+        "total": 4,
+        "anomaly_hit": 4,
+        "class_hit": 4
+      },
+      "chip": {
+        "total": 5,
+        "anomaly_hit": 0,
+        "class_hit": 0
+      },
+      "stain": {
+        "total": 5,
+        "anomaly_hit": 3,
+        "class_hit": 3
+      }
+    },
+    "false_alarm_images": 0,
+    "total_intact_images": 30,
+    "false_alarm_rate_pct": 0.0,
+    "false_candidates_total": 0,
+    "focal_records": {
+      "defect_362": {
+        "defect_id": 362,
+        "sku": "B6",
+        "view": "front",
+        "anomaly_hit": false,
+        "class_hit": false,
+        "matched_candidate": null,
+        "all_candidates_count": 0
+      },
+      "defect_242": {
+        "defect_id": 242,
+        "sku": "B20",
+        "view": "front",
+        "anomaly_hit": false,
+        "class_hit": false,
+        "matched_candidate": null,
+        "all_candidates_count": 17
+      }
+    },
+    "elapsed_seconds": 114.94
+  },
+  "T_450": {
+    "sobel_threshold": 450.0,
+    "strict_hits": 7,
+    "class_hits": 7,
+    "legacy_hits": 10,
+    "total_gt": 14,
+    "strict_anomaly_recall_pct": 50.0,
+    "strict_class_recall_pct": 50.0,
+    "legacy_recall_pct": 71.43,
+    "class_breakdown": {
+      "crack": {
+        "total": 4,
+        "anomaly_hit": 4,
+        "class_hit": 4
+      },
+      "chip": {
+        "total": 5,
+        "anomaly_hit": 0,
+        "class_hit": 0
+      },
+      "stain": {
+        "total": 5,
+        "anomaly_hit": 3,
+        "class_hit": 3
+      }
+    },
+    "false_alarm_images": 0,
+    "total_intact_images": 30,
+    "false_alarm_rate_pct": 0.0,
+    "false_candidates_total": 0,
+    "focal_records": {
+      "defect_362": {
+        "defect_id": 362,
+        "sku": "B6",
+        "view": "front",
+        "anomaly_hit": false,
+        "class_hit": false,
+        "matched_candidate": null,
+        "all_candidates_count": 0
+      },
+      "defect_242": {
+        "defect_id": 242,
+        "sku": "B20",
+        "view": "front",
+        "anomaly_hit": false,
+        "class_hit": false,
+        "matched_candidate": null,
+        "all_candidates_count": 15
+      }
+    },
+    "elapsed_seconds": 123.86
+  }
+}
