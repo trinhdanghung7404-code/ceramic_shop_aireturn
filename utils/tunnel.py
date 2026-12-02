@@ -120,6 +120,14 @@ def start_tunnel(port: int, cloudflared_path: Optional[str] = None) -> Tuple[str
     3. Local LAN IP
     """
     global _tunnel_proc, _monitor_thread
+
+    # 0. Fixed public URL override (e.g. Cloudflare Named Tunnel via PUBLIC_URL env)
+    fixed_url = os.environ.get("PUBLIC_URL", "").strip().rstrip("/")
+    if fixed_url:
+        print(f"[INFO] Using configured fixed PUBLIC_URL: {fixed_url}")
+        _set_active_url(fixed_url)
+        return fixed_url, None
+
     public_url = f"http://localhost:{port}"
 
     # 1. Cloudflared
