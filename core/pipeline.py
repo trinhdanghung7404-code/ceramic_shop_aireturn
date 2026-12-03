@@ -1749,6 +1749,119 @@ class ReferencePipeline:
 
         return out_items, se2_maps
 
+    def _filter_silhouette_rim_halos(
+        self,
+        defect_items: List[Dict[str, Any]],
+        ret_bgr_phot: np.ndarray,
+        ret_fg: np.ndarray,
+        confirmed_score: np.ndarray,
+    ) -> List[Dict[str, Any]]:
+        """
+        Silhouette-Rim Halo Invariant Gate: removes elongated achromatic rembg/3D-rim
+        shadow bands running parallel along the outermost return silhouette without
+        touching localized rim chips, chromatic ribbons, or interior cracks/threads.
+        """
+        if not defect_items:
+            return defect_items
+
+        h_r, w_r = ret_fg.shape[:2]
+        dist_ret = None
+        grad_x = None
+        grad_y = None
+        ret_lab = None
+        kept: List[Dict[str, Any]] = []
+
+        for d in defect_items:
+            if d.get("category") not in ("crack", "thread"):
+                kept.append(d)
+                continue
+            _, _, bw, bh = [int(v) for v in d.get("bbox", [0, 0, 0, 0])]
+            long_side = max(bw, bh)
+            short_side = max(1, min(bw, bh))
+            if long_side < 90 or (float(long_side) / float(short_side)) < 2.2:
+                kept.append(d)
+                continue
+
+            if dist_ret is None:
+                dist_ret = cv2.distanceTransform((ret_fg > 0).astype(np.uint8), cv2.DIST_L2, 5)
+                grad_y, grad_x = np.gradient(dist_ret.astype(np.float32))
+                ret_lab = cv2.cvtColor(ret_bgr_phot, cv2.COLOR_BGR2LAB)
+
+            m = self._rasterize_defect_item(d, h_r, w_r) > 0
+            if int(np.count_nonzero(m)) < 20:
+                kept.append(d)
+                continue
+
+            dr = dist_ret[m]
+            if float(np.median(dr)) > 14.0 or float(np.percentile(dr, 90)) > 20.0:
+                kept.append(d)
+                continue
+
+            mean_chroma = float(
+                np.mean(
+                    np.hypot(
+                        ret_lab[m, 1].astype(np.float32) - 128.0,
+                        ret_lab[m, 2].astype(np.float32) - 128.0,
+                    )
+                )
+            )
+            if mean_chroma >= 12.0:
+                kept.append(d)
+                continue
+
+            ys_m, xs_m = np.where(m)
+            cos_vals = []
+            if bh >= bw:
+                uniq = np.unique(ys_m)
+                if len(uniq) >= 10:
+                    step = max(3, len(uniq) // 40)
+                    if len(uniq) <= 2 * step:
+                        step = max(1, len(uniq) // 4)
+                    med_xs = [float(np.median(xs_m[ys_m == yy])) for yy in uniq]
+                    for i in range(step, len(uniq) - step):
+                        dx = med_xs[i + step] - med_xs[i - step]
+                        dy = float(uniq[i + step] - uniq[i - step])
+                        nt = float(np.hypot(dx, dy))
+                        if nt < 1e-3:
+                            continue
+                        px = int(np.clip(round(med_xs[i]), 0, w_r - 1))
+                        py = int(uniq[i])
+                        nx, ny = float(grad_x[py, px]), float(grad_y[py, px])
+                        nn = float(np.hypot(nx, ny))
+                        if nn < 1e-3:
+                            continue
+                        dot_tn = abs((dx / nt) * (nx / nn) + (dy / nt) * (ny / nn))
+                        cos_vals.append(float(np.sqrt(max(0.0, 1.0 - min(1.0, dot_tn) ** 2))))
+            else:
+                uniq = np.unique(xs_m)
+                if len(uniq) >= 10:
+                    step = max(3, len(uniq) // 40)
+                    if len(uniq) <= 2 * step:
+                        step = max(1, len(uniq) // 4)
+                    med_ys = [float(np.median(ys_m[xs_m == xx])) for xx in uniq]
+                    for i in range(step, len(uniq) - step):
+                        dx = float(uniq[i + step] - uniq[i - step])
+                        dy = med_ys[i + step] - med_ys[i - step]
+                        nt = float(np.hypot(dx, dy))
+                        if nt < 1e-3:
+                            continue
+                        px = int(uniq[i])
+                        py = int(np.clip(round(med_ys[i]), 0, h_r - 1))
+                        nx, ny = float(grad_x[py, px]), float(grad_y[py, px])
+                        nn = float(np.hypot(nx, ny))
+                        if nn < 1e-3:
+                            continue
+                        dot_tn = abs((dx / nt) * (nx / nn) + (dy / nt) * (ny / nn))
+                        cos_vals.append(float(np.sqrt(max(0.0, 1.0 - min(1.0, dot_tn) ** 2))))
+
+            if len(cos_vals) >= 5 and float(np.median(cos_vals)) >= 0.93:
+                confirmed_score[m] = 0.0
+                continue
+
+            kept.append(d)
+
+        return kept
+
     @staticmethod
     def _complete_linear_se2_elastica(
         defect_items: List[Dict[str, Any]],
@@ -1794,6 +1907,11 @@ class ReferencePipeline:
         ) & (~is_stand)
         ret_f = ret_gray.astype(np.float32)
         ref_f = ref_gray.astype(np.float32)
+        dist_ret_1b = cv2.distanceTransform((ret_fg > 0).astype(np.uint8), cv2.DIST_L2, 5)
+        gy_1b, gx_1b = np.gradient(dist_ret_1b.astype(np.float32))
+        gnorm_1b = np.maximum(np.hypot(gx_1b, gy_1b), 1e-6)
+        gx_u = gx_1b / gnorm_1b
+        gy_u = gy_1b / gnorm_1b
         dL_k3 = ret_f - cv2.erode(ref_f, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3, 3)))
         ref_art_dark = (ref_f < 185.0) | (np.max(R_ref_k, axis=0) >= 8.0)
 
@@ -1851,6 +1969,8 @@ class ReferencePipeline:
                                 best_l = (lx, ly, ilx, ily)
                     lx, ly, ilx, ily = best_l
                     if best_r < 5.0:
+                        continue
+                    if dist_ret_1b[ily, ilx] <= 12.0 and abs(float(np.cos(nth)) * float(gx_u[ily, ilx]) + float(np.sin(nth)) * float(gy_u[ily, ilx])) < 0.30:
                         continue
                     rn = float(max(R_net_k[k_dir, ily, ilx], R_net_k[(k_dir - 1) % K, ily, ilx], R_net_k[(k_dir + 1) % K, ily, ilx]))
                     dl = float(dL_k3[ily, ilx])
@@ -1958,6 +2078,8 @@ class ReferencePipeline:
                         jy = ay + dist * np.sin(jth)
                         ijx, ijy = int(round(jx)), int(round(jy))
                         if ijx < 8 or ijy < 8 or ijx >= w_r - 8 or ijy >= h_r - 8 or not track_mask[ijy, ijx]:
+                            continue
+                        if dist_ret_1b[ijy, ijx] <= 12.0 and abs(float(np.cos(jth)) * float(gx_u[ijy, ijx]) + float(np.sin(jth)) * float(gy_u[ijy, ijx])) < 0.30:
                             continue
                         k_j = int(np.floor((jth % np.pi) / np.pi * K)) % K
                         rn_j = float(max(R_net_k[k_j, ijy, ijx], R_net_k[(k_j - 1) % K, ijy, ijx], R_net_k[(k_j + 1) % K, ijy, ijx]))
@@ -4180,6 +4302,7 @@ class ReferencePipeline:
             is_stand, ref_fg_warped, ret_ignore_mask, confirmed_score,
             sift_rmse, alignment_method, se2_maps=se2_maps_cache,
         )
+        defect_items = self._filter_silhouette_rim_halos(defect_items, ret_bgr_phot, ret_fg, confirmed_score)
         defect_items = self._complete_linear_se2_elastica(
             defect_items, ret_gray, ref_gray, valid_inspect_mask, ret_fg,
             is_stand, ref_fg_warped, confirmed_score, sift_rmse,
