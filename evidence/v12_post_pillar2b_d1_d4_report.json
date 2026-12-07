@@ -1,0 +1,9518 @@
+{
+  "baseline_file": "C:\\Users\\Admin\\.gemini\\antigravity\\brain\\0be54c72-c011-48ac-8bc0-05b3b2dece32\\scratch\\v12_dual_d1_d4_audit_report.json",
+  "counts": {
+    "D1": 57,
+    "D2": 57,
+    "D3": 57,
+    "D4": 135
+  },
+  "total_images": 306,
+  "wall_eval_s": 1132.47,
+  "wall_total_s": 1132.56,
+  "latency_s": {
+    "mean": 14.2754,
+    "p95": 18.1253,
+    "max": 20.3886
+  },
+  "scenarios": {
+    "D1": {
+      "n": 57,
+      "post_pillar2b": {
+        "macro_f1": 0.9734,
+        "dmg_rate": 96.49,
+        "per_class": {
+          "crack": {
+            "prec": 94.74,
+            "rec": 94.74,
+            "f1": 0.9474,
+            "tp": 18,
+            "fp": 1,
+            "fn": 1
+          },
+          "chip": {
+            "prec": 100.0,
+            "rec": 100.0,
+            "f1": 1.0,
+            "tp": 19,
+            "fp": 0,
+            "fn": 0
+          },
+          "stain": {
+            "prec": 100.0,
+            "rec": 94.74,
+            "f1": 0.973,
+            "tp": 18,
+            "fp": 0,
+            "fn": 1
+          }
+        },
+        "mean_iou_all": 0.6492,
+        "mean_iou_tp": 0.6728,
+        "mean_iou_all_per_class": {
+          "crack": 0.7416,
+          "chip": 0.538,
+          "stain": 0.6682
+        },
+        "mean_iou_tp_per_class": {
+          "crack": 0.7828,
+          "chip": 0.538,
+          "stain": 0.7053
+        }
+      },
+      "baseline_dual_regime": {
+        "macro_f1": 0.9734,
+        "dmg_rate": 96.49,
+        "per_class": {
+          "crack": {
+            "prec": 94.74,
+            "rec": 94.74,
+            "f1": 0.9474,
+            "tp": 18,
+            "fp": 1,
+            "fn": 1
+          },
+          "chip": {
+            "prec": 100.0,
+            "rec": 100.0,
+            "f1": 1.0,
+            "tp": 19,
+            "fp": 0,
+            "fn": 0
+          },
+          "stain": {
+            "prec": 100.0,
+            "rec": 94.74,
+            "f1": 0.973,
+            "tp": 18,
+            "fp": 0,
+            "fn": 1
+          }
+        }
+      },
+      "delta_macro_f1": 0.0,
+      "delta_dmg_rate": 0.0,
+      "class_deltas": {
+        "crack": {
+          "d_tp": 0,
+          "d_fp": 0,
+          "d_fn": 0,
+          "d_f1": 0.0
+        },
+        "chip": {
+          "d_tp": 0,
+          "d_fp": 0,
+          "d_fn": 0,
+          "d_f1": 0.0
+        },
+        "stain": {
+          "d_tp": 0,
+          "d_fp": 0,
+          "d_fn": 0,
+          "d_f1": 0.0
+        }
+      }
+    },
+    "D2": {
+      "n": 57,
+      "post_pillar2b": {
+        "macro_f1": 0.9734,
+        "dmg_rate": 96.49,
+        "per_class": {
+          "crack": {
+            "prec": 94.74,
+            "rec": 94.74,
+            "f1": 0.9474,
+            "tp": 18,
+            "fp": 1,
+            "fn": 1
+          },
+          "chip": {
+            "prec": 100.0,
+            "rec": 100.0,
+            "f1": 1.0,
+            "tp": 19,
+            "fp": 0,
+            "fn": 0
+          },
+          "stain": {
+            "prec": 100.0,
+            "rec": 94.74,
+            "f1": 0.973,
+            "tp": 18,
+            "fp": 0,
+            "fn": 1
+          }
+        },
+        "mean_iou_all": 0.6532,
+        "mean_iou_tp": 0.677,
+        "mean_iou_all_per_class": {
+          "crack": 0.7376,
+          "chip": 0.5307,
+          "stain": 0.6915
+        },
+        "mean_iou_tp_per_class": {
+          "crack": 0.7786,
+          "chip": 0.5307,
+          "stain": 0.7299
+        }
+      },
+      "baseline_dual_regime": {
+        "macro_f1": 0.9734,
+        "dmg_rate": 96.49,
+        "per_class": {
+          "crack": {
+            "prec": 94.74,
+            "rec": 94.74,
+            "f1": 0.9474,
+            "tp": 18,
+            "fp": 1,
+            "fn": 1
+          },
+          "chip": {
+            "prec": 100.0,
+            "rec": 100.0,
+            "f1": 1.0,
+            "tp": 19,
+            "fp": 0,
+            "fn": 0
+          },
+          "stain": {
+            "prec": 100.0,
+            "rec": 94.74,
+            "f1": 0.973,
+            "tp": 18,
+            "fp": 0,
+            "fn": 1
+          }
+        }
+      },
+      "delta_macro_f1": 0.0,
+      "delta_dmg_rate": 0.0,
+      "class_deltas": {
+        "crack": {
+          "d_tp": 0,
+          "d_fp": 0,
+          "d_fn": 0,
+          "d_f1": 0.0
+        },
+        "chip": {
+          "d_tp": 0,
+          "d_fp": 0,
+          "d_fn": 0,
+          "d_f1": 0.0
+        },
+        "stain": {
+          "d_tp": 0,
+          "d_fp": 0,
+          "d_fn": 0,
+          "d_f1": 0.0
+        }
+      }
+    },
+    "D3": {
+      "n": 57,
+      "post_pillar2b": {
+        "macro_f1": 0.9734,
+        "dmg_rate": 96.49,
+        "per_class": {
+          "crack": {
+            "prec": 94.74,
+            "rec": 94.74,
+            "f1": 0.9474,
+            "tp": 18,
+            "fp": 1,
+            "fn": 1
+          },
+          "chip": {
+            "prec": 100.0,
+            "rec": 100.0,
+            "f1": 1.0,
+            "tp": 19,
+            "fp": 0,
+            "fn": 0
+          },
+          "stain": {
+            "prec": 100.0,
+            "rec": 94.74,
+            "f1": 0.973,
+            "tp": 18,
+            "fp": 0,
+            "fn": 1
+          }
+        },
+        "mean_iou_all": 0.6345,
+        "mean_iou_tp": 0.6575,
+        "mean_iou_all_per_class": {
+          "crack": 0.7371,
+          "chip": 0.5206,
+          "stain": 0.6458
+        },
+        "mean_iou_tp_per_class": {
+          "crack": 0.778,
+          "chip": 0.5206,
+          "stain": 0.6816
+        }
+      },
+      "baseline_dual_regime": {
+        "macro_f1": 0.9734,
+        "dmg_rate": 96.49,
+        "per_class": {
+          "crack": {
+            "prec": 94.74,
+            "rec": 94.74,
+            "f1": 0.9474,
+            "tp": 18,
+            "fp": 1,
+            "fn": 1
+          },
+          "chip": {
+            "prec": 100.0,
+            "rec": 100.0,
+            "f1": 1.0,
+            "tp": 19,
+            "fp": 0,
+            "fn": 0
+          },
+          "stain": {
+            "prec": 100.0,
+            "rec": 94.74,
+            "f1": 0.973,
+            "tp": 18,
+            "fp": 0,
+            "fn": 1
+          }
+        }
+      },
+      "delta_macro_f1": 0.0,
+      "delta_dmg_rate": 0.0,
+      "class_deltas": {
+        "crack": {
+          "d_tp": 0,
+          "d_fp": 0,
+          "d_fn": 0,
+          "d_f1": 0.0
+        },
+        "chip": {
+          "d_tp": 0,
+          "d_fp": 0,
+          "d_fn": 0,
+          "d_f1": 0.0
+        },
+        "stain": {
+          "d_tp": 0,
+          "d_fp": 0,
+          "d_fn": 0,
+          "d_f1": 0.0
+        }
+      }
+    },
+    "D4": {
+      "n": 135,
+      "post_pillar2b": {
+        "macro_f1": 0.9176,
+        "dmg_rate": 92.59,
+        "per_class": {
+          "crack": {
+            "prec": 90.7,
+            "rec": 88.64,
+            "f1": 0.8966,
+            "tp": 39,
+            "fp": 4,
+            "fn": 5
+          },
+          "chip": {
+            "prec": 100.0,
+            "rec": 86.36,
+            "f1": 0.9268,
+            "tp": 38,
+            "fp": 0,
+            "fn": 6
+          },
+          "stain": {
+            "prec": 88.46,
+            "rec": 97.87,
+            "f1": 0.9293,
+            "tp": 46,
+            "fp": 6,
+            "fn": 1
+          }
+        },
+        "mean_iou_all": 0.4933,
+        "mean_iou_tp": 0.5414,
+        "mean_iou_all_per_class": {
+          "crack": 0.5574,
+          "chip": 0.3449,
+          "stain": 0.5721
+        },
+        "mean_iou_tp_per_class": {
+          "crack": 0.6289,
+          "chip": 0.3994,
+          "stain": 0.5845
+        }
+      },
+      "baseline_dual_regime": {
+        "macro_f1": 0.9142,
+        "dmg_rate": 92.59,
+        "per_class": {
+          "crack": {
+            "prec": 88.64,
+            "rec": 88.64,
+            "f1": 0.8864,
+            "tp": 39,
+            "fp": 5,
+            "fn": 5
+          },
+          "chip": {
+            "prec": 100.0,
+            "rec": 86.36,
+            "f1": 0.9268,
+            "tp": 38,
+            "fp": 0,
+            "fn": 6
+          },
+          "stain": {
+            "prec": 88.46,
+            "rec": 97.87,
+            "f1": 0.9293,
+            "tp": 46,
+            "fp": 6,
+            "fn": 1
+          }
+        }
+      },
+      "delta_macro_f1": 0.0034,
+      "delta_dmg_rate": 0.0,
+      "class_deltas": {
+        "crack": {
+          "d_tp": 0,
+          "d_fp": -1,
+          "d_fn": 0,
+          "d_f1": 0.0102
+        },
+        "chip": {
+          "d_tp": 0,
+          "d_fp": 0,
+          "d_fn": 0,
+          "d_f1": 0.0
+        },
+        "stain": {
+          "d_tp": 0,
+          "d_fp": 0,
+          "d_fn": 0,
+          "d_f1": 0.0
+        }
+      }
+    }
+  },
+  "mean_macro_f1_post_pillar2b": 0.9595,
+  "mean_macro_f1_baseline": 0.9586,
+  "delta_mean_macro_f1": 0.0009,
+  "overall_mean_iou_all": 0.5784,
+  "overall_mean_iou_tp": 0.6146,
+  "se2_global_audit": {
+    "total_triggers": 0,
+    "tp_count": 0,
+    "non_tp_count": 0,
+    "items": []
+  },
+  "nonstandard_categories": [],
+  "all_fps": [
+    {
+      "sc": "D1",
+      "id": "B6_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        513,
+        52,
+        160,
+        172
+      ],
+      "reason": "extra_fp",
+      "fp_pred": {
+        "category": "crack",
+        "bbox": [
+          657,
+          210,
+          17,
+          18
+        ],
+        "source": "STREAM_V10_DINOV2_PAIRWISE",
+        "label": "CRACK (97%)",
+        "area_pixels": 66.0
+      }
+    },
+    {
+      "sc": "D2",
+      "id": "B6_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        513,
+        52,
+        160,
+        172
+      ],
+      "reason": "extra_fp",
+      "fp_pred": {
+        "category": "crack",
+        "bbox": [
+          657,
+          210,
+          17,
+          18
+        ],
+        "source": "STREAM_V10_DINOV2_PAIRWISE",
+        "label": "CRACK (97%)",
+        "area_pixels": 66.0
+      }
+    },
+    {
+      "sc": "D3",
+      "id": "B6_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        513,
+        52,
+        160,
+        172
+      ],
+      "reason": "extra_fp",
+      "fp_pred": {
+        "category": "crack",
+        "bbox": [
+          657,
+          210,
+          17,
+          18
+        ],
+        "source": "STREAM_V10_DINOV2_PAIRWISE",
+        "label": "CRACK (97%)",
+        "area_pixels": 70.0
+      }
+    },
+    {
+      "sc": "D4",
+      "id": "B20_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        431,
+        495,
+        170,
+        112
+      ],
+      "reason": "extra_fp",
+      "fp_pred": {
+        "category": "crack",
+        "bbox": [
+          380,
+          294,
+          16,
+          21
+        ],
+        "source": "STREAM_V10_DINOV2_PAIRWISE",
+        "label": "CRACK (96%)",
+        "area_pixels": 66.0
+      }
+    },
+    {
+      "sc": "D4",
+      "id": "B6_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        495,
+        48,
+        179,
+        173
+      ],
+      "reason": "extra_fp",
+      "fp_pred": {
+        "category": "crack",
+        "bbox": [
+          652,
+          196,
+          21,
+          19
+        ],
+        "source": "STREAM_V10_DINOV2_PAIRWISE",
+        "label": "CRACK (97%)",
+        "area_pixels": 77.0
+      }
+    },
+    {
+      "sc": "D4",
+      "id": "B7_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        385,
+        435,
+        68,
+        64
+      ],
+      "reason": "extra_fp",
+      "fp_pred": {
+        "category": "crack",
+        "bbox": [
+          204,
+          549,
+          18,
+          9
+        ],
+        "source": "STREAM_V10_DINOV2_PAIRWISE",
+        "label": "CRACK (95%)",
+        "area_pixels": 54.0
+      }
+    },
+    {
+      "sc": "D4",
+      "id": "B1_02_back_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        495,
+        561,
+        70,
+        65
+      ],
+      "reason": "extra_fp",
+      "fp_pred": {
+        "category": "stain",
+        "bbox": [
+          589,
+          635,
+          5,
+          9
+        ],
+        "source": "STREAM_V10_DINOV2_PAIRWISE",
+        "label": "STAIN (95%)",
+        "area_pixels": 28.0
+      }
+    },
+    {
+      "sc": "D4",
+      "id": "B10_02_back_stain_01",
+      "gt_type": "stain",
+      "gt_b": [
+        535,
+        584,
+        77,
+        62
+      ],
+      "reason": "extra_fp",
+      "fp_pred": {
+        "category": "stain",
+        "bbox": [
+          436,
+          627,
+          97,
+          37
+        ],
+        "source": "STREAM_V10_DINOV2_PAIRWISE",
+        "label": "STAIN (95%)",
+        "area_pixels": 860.0
+      }
+    },
+    {
+      "sc": "D4",
+      "id": "B17_03_left_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        587,
+        736,
+        62,
+        108
+      ],
+      "reason": "extra_fp",
+      "fp_pred": {
+        "category": "stain",
+        "bbox": [
+          416,
+          896,
+          32,
+          32
+        ],
+        "source": "STREAM_V10_DINOV2_PAIRWISE",
+        "label": "STAIN (94%)",
+        "area_pixels": 1024.0
+      }
+    },
+    {
+      "sc": "D4",
+      "id": "B20_03_left_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        412,
+        406,
+        95,
+        85
+      ],
+      "reason": "extra_fp",
+      "fp_pred": {
+        "category": "crack",
+        "bbox": [
+          576,
+          557,
+          28,
+          19
+        ],
+        "source": "STREAM_V10_DINOV2_PAIRWISE",
+        "label": "CRACK (88%)",
+        "area_pixels": 31.0
+      }
+    },
+    {
+      "sc": "D4",
+      "id": "B21_01_front_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        539,
+        533,
+        42,
+        42
+      ],
+      "reason": "misclassified",
+      "fp_pred": {
+        "category": "stain",
+        "bbox": [
+          545,
+          540,
+          34,
+          33
+        ],
+        "source": "STREAM_SIFT_DIFF",
+        "label": "STAIN (98%)",
+        "area_pixels": 637.0
+      }
+    },
+    {
+      "sc": "D4",
+      "id": "B7_04_right_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        538,
+        455,
+        101,
+        89
+      ],
+      "reason": "extra_fp",
+      "fp_pred": {
+        "category": "stain",
+        "bbox": [
+          564,
+          423,
+          6,
+          13
+        ],
+        "source": "STREAM_V10_DINOV2_PAIRWISE",
+        "label": "STAIN (94%)",
+        "area_pixels": 36.0
+      }
+    },
+    {
+      "sc": "D4",
+      "id": "B7_04_right_stain_01",
+      "gt_type": "stain",
+      "gt_b": [
+        480,
+        580,
+        77,
+        59
+      ],
+      "reason": "extra_fp",
+      "fp_pred": {
+        "category": "stain",
+        "bbox": [
+          568,
+          568,
+          11,
+          277
+        ],
+        "source": "STREAM_V10_DINOV2_PAIRWISE",
+        "label": "STAIN (95%)",
+        "area_pixels": 1093.0
+      }
+    }
+  ],
+  "all_fns": [
+    {
+      "sc": "D1",
+      "id": "B20_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        446,
+        702,
+        80,
+        72
+      ],
+      "reason": "missed",
+      "matched_pred": null,
+      "all_preds": []
+    },
+    {
+      "sc": "D1",
+      "id": "B21_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        427,
+        600,
+        90,
+        77
+      ],
+      "reason": "missed",
+      "matched_pred": null,
+      "all_preds": []
+    },
+    {
+      "sc": "D2",
+      "id": "B20_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        446,
+        702,
+        80,
+        72
+      ],
+      "reason": "missed",
+      "matched_pred": null,
+      "all_preds": []
+    },
+    {
+      "sc": "D2",
+      "id": "B21_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        427,
+        600,
+        90,
+        77
+      ],
+      "reason": "missed",
+      "matched_pred": null,
+      "all_preds": []
+    },
+    {
+      "sc": "D3",
+      "id": "B20_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        446,
+        702,
+        80,
+        72
+      ],
+      "reason": "missed",
+      "matched_pred": null,
+      "all_preds": []
+    },
+    {
+      "sc": "D3",
+      "id": "B21_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        427,
+        600,
+        90,
+        77
+      ],
+      "reason": "missed",
+      "matched_pred": null,
+      "all_preds": []
+    },
+    {
+      "sc": "D4",
+      "id": "B2_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        527,
+        344,
+        47,
+        28
+      ],
+      "reason": "missed",
+      "matched_pred": null,
+      "all_preds": []
+    },
+    {
+      "sc": "D4",
+      "id": "B20_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        439,
+        696,
+        82,
+        75
+      ],
+      "reason": "missed",
+      "matched_pred": null,
+      "all_preds": []
+    },
+    {
+      "sc": "D4",
+      "id": "B21_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        433,
+        586,
+        97,
+        88
+      ],
+      "reason": "missed",
+      "matched_pred": null,
+      "all_preds": []
+    },
+    {
+      "sc": "D4",
+      "id": "B1_02_back_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        519,
+        379,
+        48,
+        36
+      ],
+      "reason": "missed",
+      "matched_pred": null,
+      "all_preds": []
+    },
+    {
+      "sc": "D4",
+      "id": "B10_03_left_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        548,
+        426,
+        50,
+        40
+      ],
+      "reason": "missed",
+      "matched_pred": null,
+      "all_preds": []
+    },
+    {
+      "sc": "D4",
+      "id": "B13_03_left_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        500,
+        659,
+        101,
+        119
+      ],
+      "reason": "missed",
+      "matched_pred": null,
+      "all_preds": []
+    },
+    {
+      "sc": "D4",
+      "id": "B17_03_left_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        587,
+        736,
+        62,
+        108
+      ],
+      "reason": "missed",
+      "matched_pred": null,
+      "all_preds": [
+        {
+          "category": "stain",
+          "bbox": [
+            416,
+            896,
+            32,
+            32
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (94%)",
+          "area_pixels": 1024.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B20_03_left_crack_01",
+      "gt_type": "crack",
+      "gt_b": [
+        454,
+        478,
+        102,
+        61
+      ],
+      "reason": "missed",
+      "matched_pred": null,
+      "all_preds": []
+    },
+    {
+      "sc": "D4",
+      "id": "B21_01_front_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        539,
+        533,
+        42,
+        42
+      ],
+      "reason": "misclassified",
+      "matched_pred": {
+        "category": "stain",
+        "bbox": [
+          545,
+          540,
+          34,
+          33
+        ],
+        "source": "STREAM_SIFT_DIFF",
+        "label": "STAIN (98%)",
+        "area_pixels": 637.0
+      },
+      "all_preds": [
+        {
+          "category": "stain",
+          "bbox": [
+            545,
+            540,
+            34,
+            33
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 637.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B21_02_back_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        361,
+        57,
+        36,
+        43
+      ],
+      "reason": "missed",
+      "matched_pred": null,
+      "all_preds": []
+    },
+    {
+      "sc": "D4",
+      "id": "B21_03_left_crack_01",
+      "gt_type": "crack",
+      "gt_b": [
+        377,
+        626,
+        84,
+        74
+      ],
+      "reason": "missed",
+      "matched_pred": null,
+      "all_preds": []
+    },
+    {
+      "sc": "D4",
+      "id": "B7_04_right_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        597,
+        469,
+        48,
+        39
+      ],
+      "reason": "missed",
+      "matched_pred": null,
+      "all_preds": []
+    }
+  ],
+  "items": [
+    {
+      "sc": "D1",
+      "id": "B1_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        557,
+        53,
+        44,
+        34
+      ],
+      "sift_rmse": 0.417,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.0293,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            562,
+            54,
+            39,
+            32
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 181.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B1_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        509,
+        52,
+        54,
+        182
+      ],
+      "sift_rmse": 0.424,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.7609,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            508,
+            56,
+            58,
+            180
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 880.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B1_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        512,
+        466,
+        85,
+        75
+      ],
+      "sift_rmse": 0.419,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.4698,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            517,
+            470,
+            77,
+            67
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 3931.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B10_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        516,
+        408,
+        37,
+        27
+      ],
+      "sift_rmse": 0.366,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.8862,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            518,
+            413,
+            31,
+            22
+          ],
+          "source": "STREAM_GLAZE_CRATER",
+          "label": "CHIP (90%)",
+          "area_pixels": 432.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B10_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        531,
+        438,
+        189,
+        119
+      ],
+      "sift_rmse": 0.463,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 18.2576,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            531,
+            438,
+            190,
+            121
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 804.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B10_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        409,
+        444,
+        83,
+        70
+      ],
+      "sift_rmse": 0.399,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.1351,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            413,
+            448,
+            75,
+            62
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1712.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B11_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        404,
+        59,
+        38,
+        31
+      ],
+      "sift_rmse": 0.26,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 15.2858,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            404,
+            61,
+            34,
+            28
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 102.5
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B11_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        433,
+        443,
+        146,
+        172
+      ],
+      "sift_rmse": 0.315,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.0661,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            432,
+            444,
+            148,
+            173
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 851.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B11_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        536,
+        657,
+        67,
+        63
+      ],
+      "sift_rmse": 0.312,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 17.608,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            540,
+            662,
+            58,
+            51
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2013.5
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B12_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        311,
+        843,
+        33,
+        35
+      ],
+      "sift_rmse": 0.437,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.9501,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            312,
+            844,
+            29,
+            30
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 89.5
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B12_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        510,
+        52,
+        92,
+        176
+      ],
+      "sift_rmse": 0.452,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.7987,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            513,
+            59,
+            91,
+            172
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 859.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B12_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        480,
+        576,
+        73,
+        56
+      ],
+      "sift_rmse": 0.408,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.8044,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            486,
+            580,
+            64,
+            62
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (96%)",
+          "area_pixels": 2238.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B13_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        560,
+        54,
+        39,
+        33
+      ],
+      "sift_rmse": 0.361,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.8827,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            565,
+            53,
+            39,
+            33
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 184.5
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B13_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        439,
+        381,
+        194,
+        110
+      ],
+      "sift_rmse": 0.377,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.9982,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            435,
+            378,
+            200,
+            86
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 2395.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B13_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        508,
+        578,
+        91,
+        69
+      ],
+      "sift_rmse": 0.357,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.536,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            512,
+            582,
+            83,
+            61
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1824.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B14_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        398,
+        375,
+        37,
+        32
+      ],
+      "sift_rmse": 0.508,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.225,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            402,
+            378,
+            33,
+            28
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CHIP (97%)",
+          "area_pixels": 606.5
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B14_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        500,
+        410,
+        152,
+        96
+      ],
+      "sift_rmse": 0.477,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.3861,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            501,
+            410,
+            154,
+            96
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (53%)",
+          "area_pixels": 803.5
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B14_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        484,
+        586,
+        81,
+        68
+      ],
+      "sift_rmse": 0.559,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 10.3579,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            489,
+            591,
+            72,
+            59
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2899.5
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B15_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        570,
+        487,
+        40,
+        37
+      ],
+      "sift_rmse": 0.297,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.6653,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            575,
+            513,
+            12,
+            5
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 18.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B15_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        512,
+        52,
+        170,
+        201
+      ],
+      "sift_rmse": 0.319,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 16.5338,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            518,
+            58,
+            166,
+            198
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 950.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B15_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        441,
+        435,
+        87,
+        76
+      ],
+      "sift_rmse": 0.349,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 16.4652,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            446,
+            440,
+            79,
+            68
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 4037.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B17_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        592,
+        53,
+        34,
+        34
+      ],
+      "sift_rmse": 0.448,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.564,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            558,
+            66,
+            49,
+            18
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (97%)",
+          "area_pixels": 269.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B17_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        542,
+        358,
+        136,
+        160
+      ],
+      "sift_rmse": 0.485,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.7443,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            543,
+            359,
+            137,
+            160
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (97%)",
+          "area_pixels": 671.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B17_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        457,
+        557,
+        60,
+        49
+      ],
+      "sift_rmse": 0.494,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.5235,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            451,
+            560,
+            64,
+            42
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (96%)",
+          "area_pixels": 933.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B19_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        264,
+        833,
+        35,
+        38
+      ],
+      "sift_rmse": 0.361,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.7004,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            256,
+            832,
+            56,
+            64
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 201.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B19_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        486,
+        52,
+        61,
+        165
+      ],
+      "sift_rmse": 0.366,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.5995,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            484,
+            57,
+            65,
+            163
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 803.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B19_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        395,
+        492,
+        59,
+        53
+      ],
+      "sift_rmse": 0.361,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.5034,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            398,
+            496,
+            53,
+            47
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (95%)",
+          "area_pixels": 1822.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B2_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        525,
+        345,
+        45,
+        25
+      ],
+      "sift_rmse": 0.351,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.9384,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            559,
+            352,
+            5,
+            14
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 18.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B2_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        548,
+        508,
+        110,
+        75
+      ],
+      "sift_rmse": 0.359,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.3449,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            591,
+            518,
+            49,
+            26
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (97%)",
+          "area_pixels": 120.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B2_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        405,
+        322,
+        86,
+        74
+      ],
+      "sift_rmse": 0.352,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 16.2268,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            410,
+            327,
+            77,
+            66
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 3644.5
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B20_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        414,
+        446,
+        42,
+        32
+      ],
+      "sift_rmse": 0.645,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.9637,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            417,
+            453,
+            31,
+            24
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 164.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B20_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        441,
+        492,
+        166,
+        107
+      ],
+      "sift_rmse": 0.631,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 16.5073,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            448,
+            480,
+            127,
+            84
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 746.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B20_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        446,
+        702,
+        80,
+        72
+      ],
+      "sift_rmse": 0.63,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.2119,
+      "defects": []
+    },
+    {
+      "sc": "D1",
+      "id": "B21_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        380,
+        59,
+        31,
+        29
+      ],
+      "sift_rmse": 0.434,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 14.8166,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            394,
+            70,
+            16,
+            10
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (95%)",
+          "area_pixels": 36.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B21_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        427,
+        600,
+        90,
+        77
+      ],
+      "sift_rmse": 0.482,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.2155,
+      "defects": []
+    },
+    {
+      "sc": "D1",
+      "id": "B21_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        545,
+        514,
+        61,
+        58
+      ],
+      "sift_rmse": 0.48,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.6937,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            520,
+            521,
+            69,
+            68
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (96%)",
+          "area_pixels": 194.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B3_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        736,
+        839,
+        38,
+        40
+      ],
+      "sift_rmse": 0.38,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.0055,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            742,
+            841,
+            37,
+            33
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 170.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B3_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        481,
+        52,
+        44,
+        178
+      ],
+      "sift_rmse": 0.377,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.575,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            480,
+            55,
+            47,
+            178
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 783.5
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B3_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        502,
+        633,
+        68,
+        59
+      ],
+      "sift_rmse": 0.401,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.5081,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            512,
+            638,
+            53,
+            47
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 829.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B4_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        569,
+        478,
+        37,
+        40
+      ],
+      "sift_rmse": 0.372,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 10.984,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            580,
+            479,
+            22,
+            36
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 453.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B4_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        506,
+        52,
+        159,
+        171
+      ],
+      "sift_rmse": 0.372,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 9.4832,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            509,
+            57,
+            157,
+            168
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 761.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B4_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        424,
+        443,
+        78,
+        74
+      ],
+      "sift_rmse": 0.374,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 10.6223,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            429,
+            448,
+            64,
+            57
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2192.5
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B5_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        403,
+        58,
+        35,
+        29
+      ],
+      "sift_rmse": 0.444,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 13.2312,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            401,
+            60,
+            33,
+            27
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 85.5
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B5_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        500,
+        52,
+        49,
+        179
+      ],
+      "sift_rmse": 0.514,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.4629,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            498,
+            56,
+            53,
+            177
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 842.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B5_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        551,
+        487,
+        71,
+        71
+      ],
+      "sift_rmse": 0.539,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.8447,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            556,
+            492,
+            61,
+            61
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2536.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B6_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        428,
+        404,
+        42,
+        40
+      ],
+      "sift_rmse": 0.51,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 17.3099,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            435,
+            410,
+            35,
+            31
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 462.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B6_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        513,
+        52,
+        160,
+        172
+      ],
+      "sift_rmse": 0.51,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 19.0111,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            511,
+            56,
+            114,
+            110
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 526.5
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            657,
+            210,
+            17,
+            18
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (97%)",
+          "area_pixels": 66.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B6_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        551,
+        349,
+        67,
+        55
+      ],
+      "sift_rmse": 0.514,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 18.1163,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            557,
+            360,
+            56,
+            28
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 510.5
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B7_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        744,
+        842,
+        34,
+        35
+      ],
+      "sift_rmse": 0.41,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.0223,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            748,
+            845,
+            29,
+            31
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 102.5
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B7_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        232,
+        714,
+        71,
+        65
+      ],
+      "sift_rmse": 0.41,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.0266,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            249,
+            733,
+            43,
+            42
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (97%)",
+          "area_pixels": 85.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B7_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        394,
+        440,
+        62,
+        58
+      ],
+      "sift_rmse": 0.462,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.7782,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            402,
+            445,
+            45,
+            47
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 1462.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B8_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        594,
+        581,
+        42,
+        32
+      ],
+      "sift_rmse": 0.578,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.9716,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            610,
+            582,
+            25,
+            26
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 305.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B8_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        507,
+        52,
+        47,
+        168
+      ],
+      "sift_rmse": 0.563,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.2284,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            505,
+            56,
+            51,
+            168
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 1078.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B8_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        436,
+        511,
+        79,
+        67
+      ],
+      "sift_rmse": 0.597,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.3554,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            441,
+            515,
+            70,
+            59
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 2966.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B9_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        544,
+        415,
+        37,
+        27
+      ],
+      "sift_rmse": 0.344,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 13.2104,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            557,
+            416,
+            17,
+            26
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CHIP (95%)",
+          "area_pixels": 252.5
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B9_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        547,
+        477,
+        185,
+        127
+      ],
+      "sift_rmse": 0.354,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 12.483,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            543,
+            473,
+            175,
+            119
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 2312.0
+        }
+      ]
+    },
+    {
+      "sc": "D1",
+      "id": "B9_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        397,
+        392,
+        77,
+        64
+      ],
+      "sift_rmse": 0.343,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 12.7352,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            401,
+            396,
+            68,
+            56
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2698.5
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B1_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        557,
+        53,
+        44,
+        34
+      ],
+      "sift_rmse": 0.416,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.0986,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            562,
+            54,
+            39,
+            32
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 181.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B1_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        509,
+        52,
+        54,
+        182
+      ],
+      "sift_rmse": 0.424,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.3783,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            508,
+            56,
+            58,
+            180
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 880.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B1_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        512,
+        466,
+        85,
+        75
+      ],
+      "sift_rmse": 0.424,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.1085,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            517,
+            470,
+            77,
+            67
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 3931.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B10_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        516,
+        408,
+        37,
+        27
+      ],
+      "sift_rmse": 0.421,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.3983,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            518,
+            413,
+            31,
+            22
+          ],
+          "source": "STREAM_GLAZE_CRATER",
+          "label": "CHIP (90%)",
+          "area_pixels": 432.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B10_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        531,
+        438,
+        189,
+        119
+      ],
+      "sift_rmse": 0.497,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.1183,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            531,
+            438,
+            190,
+            121
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 801.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B10_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        409,
+        444,
+        83,
+        70
+      ],
+      "sift_rmse": 0.427,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.3357,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            413,
+            448,
+            75,
+            62
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1712.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B11_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        404,
+        59,
+        38,
+        31
+      ],
+      "sift_rmse": 0.259,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 13.3781,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            404,
+            61,
+            34,
+            28
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 102.5
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B11_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        433,
+        443,
+        146,
+        172
+      ],
+      "sift_rmse": 0.314,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.1059,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            432,
+            444,
+            148,
+            173
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 846.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B11_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        536,
+        657,
+        67,
+        63
+      ],
+      "sift_rmse": 0.319,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.9468,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            540,
+            662,
+            58,
+            51
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2006.5
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B12_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        311,
+        843,
+        33,
+        35
+      ],
+      "sift_rmse": 0.431,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.4756,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            312,
+            844,
+            29,
+            30
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 89.5
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B12_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        510,
+        52,
+        92,
+        176
+      ],
+      "sift_rmse": 0.442,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.6007,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            513,
+            59,
+            91,
+            172
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 859.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B12_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        480,
+        576,
+        73,
+        56
+      ],
+      "sift_rmse": 0.409,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.0923,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            486,
+            580,
+            64,
+            62
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (96%)",
+          "area_pixels": 2238.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B13_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        560,
+        54,
+        39,
+        33
+      ],
+      "sift_rmse": 0.361,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.6056,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            565,
+            53,
+            39,
+            33
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 184.5
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B13_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        439,
+        381,
+        194,
+        110
+      ],
+      "sift_rmse": 0.373,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.0598,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            435,
+            378,
+            200,
+            86
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 2395.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B13_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        508,
+        578,
+        91,
+        69
+      ],
+      "sift_rmse": 0.358,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.9406,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            512,
+            582,
+            83,
+            61
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1824.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B14_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        398,
+        375,
+        37,
+        32
+      ],
+      "sift_rmse": 0.503,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.3019,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            402,
+            378,
+            33,
+            28
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CHIP (97%)",
+          "area_pixels": 606.5
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B14_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        500,
+        410,
+        152,
+        96
+      ],
+      "sift_rmse": 0.547,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 16.3368,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            501,
+            410,
+            154,
+            96
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (53%)",
+          "area_pixels": 799.5
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B14_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        484,
+        586,
+        81,
+        68
+      ],
+      "sift_rmse": 0.47,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.0137,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            489,
+            591,
+            72,
+            59
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2899.5
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B15_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        570,
+        487,
+        40,
+        37
+      ],
+      "sift_rmse": 0.328,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.772,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            575,
+            513,
+            12,
+            5
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 18.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B15_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        512,
+        52,
+        170,
+        201
+      ],
+      "sift_rmse": 0.319,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.745,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            518,
+            58,
+            166,
+            198
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 950.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B15_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        441,
+        435,
+        87,
+        76
+      ],
+      "sift_rmse": 0.27,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.6918,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            446,
+            440,
+            79,
+            68
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 4037.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B17_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        592,
+        53,
+        34,
+        34
+      ],
+      "sift_rmse": 0.472,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.0788,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            567,
+            66,
+            40,
+            18
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (97%)",
+          "area_pixels": 230.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B17_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        542,
+        358,
+        136,
+        160
+      ],
+      "sift_rmse": 0.498,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.0135,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            543,
+            359,
+            137,
+            160
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (96%)",
+          "area_pixels": 671.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B17_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        457,
+        557,
+        60,
+        49
+      ],
+      "sift_rmse": 0.484,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.5488,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            461,
+            560,
+            54,
+            42
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (96%)",
+          "area_pixels": 930.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B19_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        264,
+        833,
+        35,
+        38
+      ],
+      "sift_rmse": 0.36,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.2535,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            256,
+            832,
+            56,
+            64
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 201.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B19_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        486,
+        52,
+        61,
+        165
+      ],
+      "sift_rmse": 0.366,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.7878,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            484,
+            57,
+            65,
+            163
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 803.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B19_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        395,
+        492,
+        59,
+        53
+      ],
+      "sift_rmse": 0.362,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.5828,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            398,
+            496,
+            53,
+            47
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (95%)",
+          "area_pixels": 1822.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B2_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        525,
+        345,
+        45,
+        25
+      ],
+      "sift_rmse": 0.37,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.3445,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            559,
+            352,
+            5,
+            14
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 18.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B2_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        548,
+        508,
+        110,
+        75
+      ],
+      "sift_rmse": 0.35,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.7429,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            591,
+            518,
+            49,
+            26
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (97%)",
+          "area_pixels": 119.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B2_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        405,
+        322,
+        86,
+        74
+      ],
+      "sift_rmse": 0.352,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 17.6531,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            410,
+            327,
+            77,
+            66
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 3641.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B20_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        414,
+        446,
+        42,
+        32
+      ],
+      "sift_rmse": 0.642,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 16.5428,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            417,
+            453,
+            31,
+            24
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 163.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B20_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        441,
+        492,
+        166,
+        107
+      ],
+      "sift_rmse": 0.642,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.9105,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            448,
+            492,
+            127,
+            72
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 709.5
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B20_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        446,
+        702,
+        80,
+        72
+      ],
+      "sift_rmse": 0.63,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.0436,
+      "defects": []
+    },
+    {
+      "sc": "D2",
+      "id": "B21_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        380,
+        59,
+        31,
+        29
+      ],
+      "sift_rmse": 0.497,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.2639,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            412,
+            84,
+            34,
+            25
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 352.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B21_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        427,
+        600,
+        90,
+        77
+      ],
+      "sift_rmse": 0.433,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 14.1487,
+      "defects": []
+    },
+    {
+      "sc": "D2",
+      "id": "B21_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        545,
+        514,
+        61,
+        58
+      ],
+      "sift_rmse": 0.48,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.5052,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            547,
+            515,
+            54,
+            53
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (96%)",
+          "area_pixels": 1739.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B3_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        736,
+        839,
+        38,
+        40
+      ],
+      "sift_rmse": 0.364,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.7975,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            742,
+            841,
+            37,
+            33
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 170.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B3_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        481,
+        52,
+        44,
+        178
+      ],
+      "sift_rmse": 0.486,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.1025,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            480,
+            55,
+            47,
+            178
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 783.5
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B3_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        502,
+        633,
+        68,
+        59
+      ],
+      "sift_rmse": 0.387,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 10.5393,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            512,
+            638,
+            53,
+            47
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 829.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B4_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        569,
+        478,
+        37,
+        40
+      ],
+      "sift_rmse": 0.372,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.7197,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            579,
+            479,
+            23,
+            36
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 470.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B4_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        506,
+        52,
+        159,
+        171
+      ],
+      "sift_rmse": 0.374,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.3188,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            509,
+            57,
+            157,
+            168
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 762.5
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B4_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        424,
+        443,
+        78,
+        74
+      ],
+      "sift_rmse": 0.375,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 9.0384,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            429,
+            448,
+            64,
+            57
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2196.5
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B5_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        403,
+        58,
+        35,
+        29
+      ],
+      "sift_rmse": 0.547,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.9273,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            401,
+            60,
+            33,
+            27
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 85.5
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B5_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        500,
+        52,
+        49,
+        179
+      ],
+      "sift_rmse": 0.539,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.0254,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            498,
+            56,
+            53,
+            177
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 840.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B5_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        551,
+        487,
+        71,
+        71
+      ],
+      "sift_rmse": 0.466,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 11.5985,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            556,
+            492,
+            61,
+            61
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2532.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B6_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        428,
+        404,
+        42,
+        40
+      ],
+      "sift_rmse": 0.452,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 18.3885,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            435,
+            410,
+            35,
+            31
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 507.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B6_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        513,
+        52,
+        160,
+        172
+      ],
+      "sift_rmse": 0.51,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 16.8718,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            511,
+            56,
+            114,
+            110
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 526.5
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            657,
+            210,
+            17,
+            18
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (97%)",
+          "area_pixels": 66.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B6_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        551,
+        349,
+        67,
+        55
+      ],
+      "sift_rmse": 0.483,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 18.9928,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            557,
+            360,
+            56,
+            28
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 516.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B7_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        744,
+        842,
+        34,
+        35
+      ],
+      "sift_rmse": 0.396,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.3003,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            748,
+            845,
+            29,
+            31
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 102.5
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B7_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        232,
+        714,
+        71,
+        65
+      ],
+      "sift_rmse": 0.423,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.8748,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            249,
+            733,
+            43,
+            42
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (97%)",
+          "area_pixels": 85.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B7_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        394,
+        440,
+        62,
+        58
+      ],
+      "sift_rmse": 0.443,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.5348,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            402,
+            445,
+            45,
+            47
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 1462.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B8_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        594,
+        581,
+        42,
+        32
+      ],
+      "sift_rmse": 0.578,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.2443,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            610,
+            582,
+            25,
+            26
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 305.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B8_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        507,
+        52,
+        47,
+        168
+      ],
+      "sift_rmse": 0.615,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.4382,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            505,
+            56,
+            51,
+            168
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 1083.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B8_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        436,
+        511,
+        79,
+        67
+      ],
+      "sift_rmse": 0.663,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.5679,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            441,
+            515,
+            70,
+            59
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 2969.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B9_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        544,
+        415,
+        37,
+        27
+      ],
+      "sift_rmse": 0.312,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 14.9292,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            557,
+            416,
+            17,
+            26
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CHIP (95%)",
+          "area_pixels": 252.5
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B9_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        547,
+        477,
+        185,
+        127
+      ],
+      "sift_rmse": 0.315,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 12.864,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            548,
+            477,
+            154,
+            104
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 723.0
+        }
+      ]
+    },
+    {
+      "sc": "D2",
+      "id": "B9_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        397,
+        392,
+        77,
+        64
+      ],
+      "sift_rmse": 0.347,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 12.1471,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            401,
+            396,
+            68,
+            56
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2698.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B1_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        557,
+        53,
+        44,
+        34
+      ],
+      "sift_rmse": 0.428,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 9.1544,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            562,
+            54,
+            39,
+            32
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 181.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B1_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        509,
+        52,
+        54,
+        182
+      ],
+      "sift_rmse": 0.37,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 10.8387,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            508,
+            55,
+            58,
+            181
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 890.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B1_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        512,
+        466,
+        85,
+        75
+      ],
+      "sift_rmse": 0.433,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.8694,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            517,
+            470,
+            77,
+            68
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 3970.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B10_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        516,
+        408,
+        37,
+        27
+      ],
+      "sift_rmse": 0.378,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.2223,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            518,
+            413,
+            31,
+            22
+          ],
+          "source": "STREAM_GLAZE_CRATER",
+          "label": "CHIP (90%)",
+          "area_pixels": 435.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B10_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        531,
+        438,
+        189,
+        119
+      ],
+      "sift_rmse": 0.465,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 16.4845,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            531,
+            438,
+            190,
+            121
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 805.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B10_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        409,
+        444,
+        83,
+        70
+      ],
+      "sift_rmse": 0.433,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.2169,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            413,
+            448,
+            75,
+            62
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1714.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B11_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        404,
+        59,
+        38,
+        31
+      ],
+      "sift_rmse": 0.334,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 18.8147,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            404,
+            61,
+            34,
+            28
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 102.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B11_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        433,
+        443,
+        146,
+        172
+      ],
+      "sift_rmse": 0.324,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.03,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            432,
+            444,
+            148,
+            173
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 756.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B11_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        536,
+        657,
+        67,
+        63
+      ],
+      "sift_rmse": 0.26,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 11.5639,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            541,
+            662,
+            57,
+            49
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 1912.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B12_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        311,
+        843,
+        33,
+        35
+      ],
+      "sift_rmse": 0.507,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.6063,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            312,
+            844,
+            28,
+            28
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 74.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B12_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        510,
+        52,
+        92,
+        176
+      ],
+      "sift_rmse": 0.498,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 16.0842,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            514,
+            60,
+            89,
+            171
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 782.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B12_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        480,
+        576,
+        73,
+        56
+      ],
+      "sift_rmse": 0.403,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 15.3608,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            492,
+            580,
+            48,
+            28
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (96%)",
+          "area_pixels": 638.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B13_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        560,
+        54,
+        39,
+        33
+      ],
+      "sift_rmse": 0.434,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.5167,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            565,
+            53,
+            39,
+            33
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 184.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B13_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        439,
+        381,
+        194,
+        110
+      ],
+      "sift_rmse": 0.397,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.6562,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            435,
+            377,
+            200,
+            87
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 2484.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B13_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        508,
+        578,
+        91,
+        69
+      ],
+      "sift_rmse": 0.39,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.0759,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            512,
+            582,
+            82,
+            61
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1760.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B14_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        398,
+        375,
+        37,
+        32
+      ],
+      "sift_rmse": 0.433,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 9.1862,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            402,
+            378,
+            33,
+            28
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CHIP (97%)",
+          "area_pixels": 591.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B14_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        500,
+        410,
+        152,
+        96
+      ],
+      "sift_rmse": 0.51,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 8.7352,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            501,
+            410,
+            148,
+            92
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (53%)",
+          "area_pixels": 753.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B14_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        484,
+        586,
+        81,
+        68
+      ],
+      "sift_rmse": 0.497,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 10.901,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            489,
+            592,
+            72,
+            58
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2889.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B15_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        570,
+        487,
+        40,
+        37
+      ],
+      "sift_rmse": 0.334,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.8382,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            575,
+            495,
+            34,
+            22
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (95%)",
+          "area_pixels": 154.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B15_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        512,
+        52,
+        170,
+        201
+      ],
+      "sift_rmse": 0.344,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.7184,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            518,
+            58,
+            166,
+            198
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 928.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B15_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        441,
+        435,
+        87,
+        76
+      ],
+      "sift_rmse": 0.319,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.943,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            446,
+            440,
+            78,
+            67
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1793.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B17_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        592,
+        53,
+        34,
+        34
+      ],
+      "sift_rmse": 0.458,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.9735,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            570,
+            66,
+            37,
+            18
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 231.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B17_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        542,
+        358,
+        136,
+        160
+      ],
+      "sift_rmse": 0.446,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 16.8898,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            543,
+            359,
+            137,
+            160
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (94%)",
+          "area_pixels": 671.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B17_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        457,
+        557,
+        60,
+        49
+      ],
+      "sift_rmse": 0.431,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.7231,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            461,
+            560,
+            54,
+            42
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (96%)",
+          "area_pixels": 929.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B19_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        264,
+        833,
+        35,
+        38
+      ],
+      "sift_rmse": 0.331,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.5146,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            256,
+            832,
+            57,
+            64
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 219.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B19_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        486,
+        52,
+        61,
+        165
+      ],
+      "sift_rmse": 0.368,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.2349,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            484,
+            57,
+            64,
+            163
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 753.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B19_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        395,
+        492,
+        59,
+        53
+      ],
+      "sift_rmse": 0.398,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.1188,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            399,
+            496,
+            52,
+            47
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (95%)",
+          "area_pixels": 1813.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B2_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        525,
+        345,
+        45,
+        25
+      ],
+      "sift_rmse": 0.362,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.8974,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            559,
+            350,
+            5,
+            16
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 22.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B2_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        548,
+        508,
+        110,
+        75
+      ],
+      "sift_rmse": 0.423,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 17.5283,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            592,
+            532,
+            31,
+            15
+          ],
+          "source": "STREAM_GLAZE_HAIRLINE",
+          "label": "CRACK (90%)",
+          "area_pixels": 26.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B2_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        405,
+        322,
+        86,
+        74
+      ],
+      "sift_rmse": 0.341,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.2868,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            410,
+            327,
+            77,
+            66
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 3644.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B20_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        414,
+        446,
+        42,
+        32
+      ],
+      "sift_rmse": 0.538,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 19.5359,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            417,
+            451,
+            31,
+            26
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 170.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B20_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        441,
+        492,
+        166,
+        107
+      ],
+      "sift_rmse": 0.564,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.554,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            445,
+            493,
+            130,
+            71
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 680.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B20_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        446,
+        702,
+        80,
+        72
+      ],
+      "sift_rmse": 0.536,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 16.4835,
+      "defects": []
+    },
+    {
+      "sc": "D3",
+      "id": "B21_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        380,
+        59,
+        31,
+        29
+      ],
+      "sift_rmse": 0.495,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.9707,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            412,
+            82,
+            36,
+            27
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (97%)",
+          "area_pixels": 321.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B21_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        427,
+        600,
+        90,
+        77
+      ],
+      "sift_rmse": 0.479,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.1968,
+      "defects": []
+    },
+    {
+      "sc": "D3",
+      "id": "B21_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        545,
+        514,
+        61,
+        58
+      ],
+      "sift_rmse": 0.492,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.0557,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            557,
+            521,
+            32,
+            39
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (96%)",
+          "area_pixels": 189.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B3_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        736,
+        839,
+        38,
+        40
+      ],
+      "sift_rmse": 0.418,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 10.6093,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            742,
+            841,
+            37,
+            33
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 166.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B3_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        481,
+        52,
+        44,
+        178
+      ],
+      "sift_rmse": 0.331,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.6048,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            480,
+            55,
+            47,
+            178
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 781.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B3_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        502,
+        633,
+        68,
+        59
+      ],
+      "sift_rmse": 0.362,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.4781,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            514,
+            638,
+            51,
+            47
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 777.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B4_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        569,
+        478,
+        37,
+        40
+      ],
+      "sift_rmse": 0.456,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.4287,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            582,
+            482,
+            19,
+            33
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (95%)",
+          "area_pixels": 310.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B4_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        506,
+        52,
+        159,
+        171
+      ],
+      "sift_rmse": 0.457,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.648,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            509,
+            57,
+            157,
+            168
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 769.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B4_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        424,
+        443,
+        78,
+        74
+      ],
+      "sift_rmse": 0.457,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.4872,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            429,
+            448,
+            64,
+            58
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2194.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B5_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        403,
+        58,
+        35,
+        29
+      ],
+      "sift_rmse": 0.602,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.804,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            413,
+            62,
+            67,
+            32
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 56.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B5_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        500,
+        52,
+        49,
+        179
+      ],
+      "sift_rmse": 0.588,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.6749,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            498,
+            56,
+            53,
+            177
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 836.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B5_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        551,
+        487,
+        71,
+        71
+      ],
+      "sift_rmse": 0.594,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.649,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            556,
+            492,
+            61,
+            62
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2594.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B6_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        428,
+        404,
+        42,
+        40
+      ],
+      "sift_rmse": 0.508,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 18.1283,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            435,
+            410,
+            35,
+            31
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 529.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B6_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        513,
+        52,
+        160,
+        172
+      ],
+      "sift_rmse": 0.567,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 16.9526,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            511,
+            56,
+            114,
+            110
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 620.5
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            657,
+            210,
+            17,
+            18
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (97%)",
+          "area_pixels": 70.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B6_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        551,
+        349,
+        67,
+        55
+      ],
+      "sift_rmse": 0.569,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 19.3886,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            557,
+            360,
+            56,
+            28
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 532.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B7_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        744,
+        842,
+        34,
+        35
+      ],
+      "sift_rmse": 0.469,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.8933,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            740,
+            838,
+            37,
+            39
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 260.5
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B7_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        232,
+        714,
+        71,
+        65
+      ],
+      "sift_rmse": 0.454,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.8186,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            249,
+            733,
+            43,
+            42
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (97%)",
+          "area_pixels": 81.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B7_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        394,
+        440,
+        62,
+        58
+      ],
+      "sift_rmse": 0.535,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.2596,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            401,
+            445,
+            48,
+            47
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 1483.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B8_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        594,
+        581,
+        42,
+        32
+      ],
+      "sift_rmse": 0.647,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.5795,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            610,
+            582,
+            30,
+            26
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 314.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B8_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        507,
+        52,
+        47,
+        168
+      ],
+      "sift_rmse": 0.601,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.6851,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            505,
+            57,
+            51,
+            167
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 1072.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B8_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        436,
+        511,
+        79,
+        67
+      ],
+      "sift_rmse": 0.621,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.0372,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            441,
+            515,
+            70,
+            59
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 2990.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B9_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        544,
+        415,
+        37,
+        27
+      ],
+      "sift_rmse": 0.373,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 13.7153,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            557,
+            416,
+            18,
+            26
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CHIP (97%)",
+          "area_pixels": 271.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B9_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        547,
+        477,
+        185,
+        127
+      ],
+      "sift_rmse": 0.315,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 11.5687,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            543,
+            473,
+            175,
+            120
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 2324.0
+        }
+      ]
+    },
+    {
+      "sc": "D3",
+      "id": "B9_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        397,
+        392,
+        77,
+        64
+      ],
+      "sift_rmse": 0.284,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 12.4368,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            401,
+            396,
+            69,
+            56
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2696.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B1_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        514,
+        48,
+        50,
+        15
+      ],
+      "sift_rmse": 0.738,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 11.1716,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            352,
+            47,
+            223,
+            33
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (94%)",
+          "area_pixels": 209.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B1_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        525,
+        48,
+        74,
+        186
+      ],
+      "sift_rmse": 0.674,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 12.5057,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            544,
+            55,
+            38,
+            167
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 777.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B1_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        507,
+        461,
+        88,
+        78
+      ],
+      "sift_rmse": 0.497,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 15.243,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            513,
+            467,
+            77,
+            67
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 3987.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B10_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        526,
+        398,
+        40,
+        30
+      ],
+      "sift_rmse": 0.42,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 17.9331,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            530,
+            404,
+            30,
+            22
+          ],
+          "source": "STREAM_GLAZE_CRATER",
+          "label": "CHIP (90%)",
+          "area_pixels": 210.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B10_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        526,
+        422,
+        198,
+        135
+      ],
+      "sift_rmse": 0.515,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 17.2577,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            527,
+            438,
+            195,
+            99
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 761.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B10_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        402,
+        449,
+        88,
+        75
+      ],
+      "sift_rmse": 0.456,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 18.042,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            409,
+            456,
+            75,
+            62
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1758.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B11_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        404,
+        48,
+        41,
+        31
+      ],
+      "sift_rmse": 0.499,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 16.9402,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            363,
+            47,
+            284,
+            81
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 302.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B11_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        431,
+        446,
+        150,
+        173
+      ],
+      "sift_rmse": 0.546,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 16.9207,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            431,
+            447,
+            149,
+            174
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 709.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B11_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        525,
+        651,
+        74,
+        70
+      ],
+      "sift_rmse": 0.505,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 17.4009,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            533,
+            660,
+            58,
+            50
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2034.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B12_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        340,
+        852,
+        36,
+        39
+      ],
+      "sift_rmse": 0.537,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 16.9482,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            343,
+            856,
+            30,
+            28
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 84.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B12_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        541,
+        48,
+        114,
+        190
+      ],
+      "sift_rmse": 0.634,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.746,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            563,
+            55,
+            77,
+            184
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 1034.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B12_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        466,
+        576,
+        83,
+        70
+      ],
+      "sift_rmse": 0.487,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.0906,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            475,
+            584,
+            70,
+            61
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (96%)",
+          "area_pixels": 2520.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B13_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        592,
+        60,
+        42,
+        37
+      ],
+      "sift_rmse": 0.593,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 13.8511,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            598,
+            61,
+            37,
+            33
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 190.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B13_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        428,
+        383,
+        203,
+        118
+      ],
+      "sift_rmse": 0.452,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 13.853,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            424,
+            384,
+            213,
+            86
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 2512.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B13_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        493,
+        574,
+        99,
+        81
+      ],
+      "sift_rmse": 0.499,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.1922,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            503,
+            584,
+            82,
+            62
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1826.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B14_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        389,
+        378,
+        38,
+        34
+      ],
+      "sift_rmse": 0.655,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 13.8392,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            393,
+            381,
+            33,
+            28
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CHIP (97%)",
+          "area_pixels": 598.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B14_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        489,
+        395,
+        162,
+        112
+      ],
+      "sift_rmse": 0.576,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.9217,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            489,
+            412,
+            156,
+            75
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (53%)",
+          "area_pixels": 782.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B14_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        487,
+        578,
+        84,
+        73
+      ],
+      "sift_rmse": 0.776,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 15.8033,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            495,
+            586,
+            70,
+            58
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2848.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B15_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        557,
+        477,
+        46,
+        43
+      ],
+      "sift_rmse": 0.303,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.8756,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            585,
+            484,
+            12,
+            31
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 183.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B15_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        460,
+        48,
+        201,
+        209
+      ],
+      "sift_rmse": 0.738,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 13.8463,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            470,
+            55,
+            194,
+            184
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 1178.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B15_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        436,
+        429,
+        90,
+        80
+      ],
+      "sift_rmse": 0.525,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 12.1924,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            442,
+            435,
+            78,
+            68
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 4030.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B17_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        555,
+        46,
+        38,
+        38
+      ],
+      "sift_rmse": 0.644,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 16.1568,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            544,
+            32,
+            32,
+            32
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 248.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B17_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        544,
+        363,
+        150,
+        171
+      ],
+      "sift_rmse": 0.524,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 18.5936,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            557,
+            364,
+            125,
+            169
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 663.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B17_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        442,
+        555,
+        65,
+        54
+      ],
+      "sift_rmse": 0.583,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 16.5558,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            438,
+            560,
+            63,
+            43
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (96%)",
+          "area_pixels": 895.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B19_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        226,
+        805,
+        40,
+        42
+      ],
+      "sift_rmse": 0.539,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 15.0317,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            240,
+            811,
+            16,
+            9
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 38.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B19_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        480,
+        48,
+        67,
+        165
+      ],
+      "sift_rmse": 0.57,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.4649,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            482,
+            55,
+            64,
+            159
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 820.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B19_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        391,
+        502,
+        64,
+        60
+      ],
+      "sift_rmse": 0.607,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.5156,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            396,
+            483,
+            52,
+            73
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (96%)",
+          "area_pixels": 1530.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B2_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        527,
+        344,
+        47,
+        28
+      ],
+      "sift_rmse": 0.369,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 13.901,
+      "defects": []
+    },
+    {
+      "sc": "D4",
+      "id": "B2_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        532,
+        515,
+        121,
+        86
+      ],
+      "sift_rmse": 0.372,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 12.1903,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            578,
+            548,
+            30,
+            22
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (96%)",
+          "area_pixels": 148.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B2_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        413,
+        319,
+        91,
+        79
+      ],
+      "sift_rmse": 0.581,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 15.3587,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            420,
+            326,
+            77,
+            66
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 3674.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B20_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        411,
+        449,
+        44,
+        34
+      ],
+      "sift_rmse": 0.729,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 15.4533,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            417,
+            458,
+            31,
+            22
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (95%)",
+          "area_pixels": 145.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B20_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        431,
+        495,
+        170,
+        112
+      ],
+      "sift_rmse": 0.582,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 16.3092,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            508,
+            531,
+            51,
+            76
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 661.5
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            380,
+            294,
+            16,
+            21
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (96%)",
+          "area_pixels": 66.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B20_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        439,
+        696,
+        82,
+        75
+      ],
+      "sift_rmse": 0.613,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 13.7665,
+      "defects": []
+    },
+    {
+      "sc": "D4",
+      "id": "B21_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        353,
+        71,
+        34,
+        32
+      ],
+      "sift_rmse": 0.451,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 12.6016,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            377,
+            83,
+            7,
+            11
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 30.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B21_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        433,
+        586,
+        97,
+        88
+      ],
+      "sift_rmse": 0.683,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 13.992,
+      "defects": []
+    },
+    {
+      "sc": "D4",
+      "id": "B21_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        534,
+        518,
+        67,
+        64
+      ],
+      "sift_rmse": 0.78,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.685,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            542,
+            524,
+            50,
+            49
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (96%)",
+          "area_pixels": 1672.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B3_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        749,
+        822,
+        41,
+        42
+      ],
+      "sift_rmse": 0.742,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 13.8219,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            697,
+            827,
+            80,
+            112
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 258.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B3_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        465,
+        48,
+        53,
+        166
+      ],
+      "sift_rmse": 0.445,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.3221,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            466,
+            55,
+            53,
+            161
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 799.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B3_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        485,
+        639,
+        76,
+        68
+      ],
+      "sift_rmse": 0.461,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 13.7025,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            503,
+            648,
+            49,
+            49
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 743.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B4_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        579,
+        474,
+        39,
+        42
+      ],
+      "sift_rmse": 0.586,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.4033,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            608,
+            480,
+            32,
+            32
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (97%)",
+          "area_pixels": 1024.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B4_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        449,
+        48,
+        181,
+        177
+      ],
+      "sift_rmse": 0.617,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.1437,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            454,
+            58,
+            179,
+            150
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 761.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B4_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        417,
+        435,
+        81,
+        78
+      ],
+      "sift_rmse": 0.647,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 17.0948,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            423,
+            442,
+            65,
+            57
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2262.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B5_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        408,
+        60,
+        35,
+        29
+      ],
+      "sift_rmse": 1.059,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 11.7517,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            384,
+            54,
+            96,
+            40
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 177.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B5_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        481,
+        48,
+        61,
+        181
+      ],
+      "sift_rmse": 0.602,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 12.5771,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            482,
+            55,
+            61,
+            172
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 907.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B5_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        542,
+        491,
+        77,
+        77
+      ],
+      "sift_rmse": 0.61,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 12.1151,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            549,
+            499,
+            63,
+            62
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2710.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B6_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        438,
+        390,
+        48,
+        46
+      ],
+      "sift_rmse": 0.535,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 17.7559,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            469,
+            412,
+            14,
+            19
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CHIP (95%)",
+          "area_pixels": 124.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B6_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        495,
+        48,
+        179,
+        173
+      ],
+      "sift_rmse": 0.654,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 19.0586,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            494,
+            55,
+            126,
+            99
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 421.5
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            652,
+            196,
+            21,
+            19
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (97%)",
+          "area_pixels": 77.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B6_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        552,
+        351,
+        69,
+        59
+      ],
+      "sift_rmse": 0.731,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 19.8348,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            558,
+            363,
+            56,
+            29
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 536.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B7_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        748,
+        835,
+        36,
+        36
+      ],
+      "sift_rmse": 0.491,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 15.0322,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            754,
+            838,
+            28,
+            33
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 110.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B7_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        220,
+        702,
+        74,
+        68
+      ],
+      "sift_rmse": 0.589,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.8122,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            234,
+            715,
+            48,
+            50
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (97%)",
+          "area_pixels": 111.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B7_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        385,
+        435,
+        68,
+        64
+      ],
+      "sift_rmse": 0.648,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.5874,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            204,
+            549,
+            18,
+            9
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (95%)",
+          "area_pixels": 54.0
+        },
+        {
+          "category": "stain",
+          "bbox": [
+            396,
+            443,
+            46,
+            47
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 1483.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B8_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        589,
+        592,
+        49,
+        39
+      ],
+      "sift_rmse": 0.642,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.4134,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            461,
+            592,
+            195,
+            141
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 8684.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B8_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        467,
+        51,
+        62,
+        172
+      ],
+      "sift_rmse": 0.683,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 11.4079,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            468,
+            60,
+            63,
+            162
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 1193.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B8_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        433,
+        509,
+        84,
+        73
+      ],
+      "sift_rmse": 0.62,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 12.9362,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            439,
+            517,
+            71,
+            58
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1697.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B9_01_front_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        545,
+        414,
+        40,
+        31
+      ],
+      "sift_rmse": 0.45,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 14.9265,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            560,
+            417,
+            17,
+            25
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CHIP (95%)",
+          "area_pixels": 249.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B9_01_front_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        546,
+        480,
+        190,
+        135
+      ],
+      "sift_rmse": 0.373,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 15.0647,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            550,
+            479,
+            269,
+            164
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (97%)",
+          "area_pixels": 6024.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B9_01_front_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        397,
+        398,
+        84,
+        71
+      ],
+      "sift_rmse": 0.338,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 15.5893,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            404,
+            404,
+            70,
+            59
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2883.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B1_02_back_crack_01",
+      "gt_type": "crack",
+      "gt_b": [
+        393,
+        340,
+        180,
+        146
+      ],
+      "sift_rmse": 0.663,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 13.9172,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            394,
+            354,
+            180,
+            122
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 2063.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B1_02_back_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        519,
+        379,
+        48,
+        36
+      ],
+      "sift_rmse": 0.672,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 12.6423,
+      "defects": []
+    },
+    {
+      "sc": "D4",
+      "id": "B1_02_back_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        495,
+        561,
+        70,
+        65
+      ],
+      "sift_rmse": 0.705,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 13.9979,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            502,
+            569,
+            51,
+            50
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 1678.0
+        },
+        {
+          "category": "stain",
+          "bbox": [
+            589,
+            635,
+            5,
+            9
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (95%)",
+          "area_pixels": 28.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B1_03_left_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        451,
+        390,
+        201,
+        179
+      ],
+      "sift_rmse": 0.734,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 16.7298,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            453,
+            414,
+            201,
+            133
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 837.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B1_03_left_crack_01",
+      "gt_type": "crack",
+      "gt_b": [
+        454,
+        477,
+        199,
+        125
+      ],
+      "sift_rmse": 1.389,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 14.0818,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            458,
+            477,
+            195,
+            126
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 493.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B1_03_left_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        515,
+        47,
+        45,
+        38
+      ],
+      "sift_rmse": 0.517,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.8092,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            522,
+            53,
+            37,
+            28
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 123.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B1_03_left_stain_01",
+      "gt_type": "stain",
+      "gt_b": [
+        540,
+        616,
+        69,
+        65
+      ],
+      "sift_rmse": 1.802,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 13.6665,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            555,
+            625,
+            47,
+            47
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 786.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B10_01_front_crack_01",
+      "gt_type": "crack",
+      "gt_b": [
+        760,
+        416,
+        31,
+        36
+      ],
+      "sift_rmse": 0.468,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.2351,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            770,
+            431,
+            14,
+            12
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (96%)",
+          "area_pixels": 24.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B10_02_back_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        513,
+        403,
+        43,
+        43
+      ],
+      "sift_rmse": 0.501,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 16.4605,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            521,
+            412,
+            30,
+            27
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 150.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B10_02_back_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        444,
+        569,
+        83,
+        67
+      ],
+      "sift_rmse": 0.471,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 16.5704,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            450,
+            577,
+            71,
+            53
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 2815.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B10_02_back_stain_01",
+      "gt_type": "stain",
+      "gt_b": [
+        535,
+        584,
+        77,
+        62
+      ],
+      "sift_rmse": 0.568,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 16.9892,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            436,
+            627,
+            97,
+            37
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (95%)",
+          "area_pixels": 860.0
+        },
+        {
+          "category": "stain",
+          "bbox": [
+            567,
+            599,
+            35,
+            33
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 352.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B10_03_left_crack_01",
+      "gt_type": "crack",
+      "gt_b": [
+        517,
+        54,
+        145,
+        211
+      ],
+      "sift_rmse": 0.448,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.8492,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            566,
+            90,
+            103,
+            135
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 300.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B10_03_left_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        548,
+        426,
+        50,
+        40
+      ],
+      "sift_rmse": 0.618,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 15.4,
+      "defects": []
+    },
+    {
+      "sc": "D4",
+      "id": "B10_04_right_crack_01",
+      "gt_type": "crack",
+      "gt_b": [
+        575,
+        472,
+        187,
+        152
+      ],
+      "sift_rmse": 0.56,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 18.8713,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            577,
+            482,
+            183,
+            134
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 1209.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B10_04_right_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        490,
+        365,
+        41,
+        35
+      ],
+      "sift_rmse": 0.569,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 19.5697,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            494,
+            370,
+            17,
+            25
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 174.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B10_04_right_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        382,
+        385,
+        60,
+        58
+      ],
+      "sift_rmse": 0.551,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 18.2283,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            393,
+            394,
+            40,
+            39
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 1154.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B10_04_right_stain_01",
+      "gt_type": "stain",
+      "gt_b": [
+        408,
+        460,
+        69,
+        65
+      ],
+      "sift_rmse": 0.67,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 18.0714,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            419,
+            470,
+            50,
+            46
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 1498.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B12_03_left_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        437,
+        51,
+        44,
+        37
+      ],
+      "sift_rmse": 0.42,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.2819,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            438,
+            55,
+            38,
+            30
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 170.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B12_04_right_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        411,
+        350,
+        94,
+        80
+      ],
+      "sift_rmse": 0.54,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 15.1311,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            417,
+            356,
+            82,
+            68
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 3998.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B13_01_front_crack_01",
+      "gt_type": "crack",
+      "gt_b": [
+        662,
+        261,
+        84,
+        89
+      ],
+      "sift_rmse": 0.578,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 15.5152,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            674,
+            271,
+            22,
+            17
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (96%)",
+          "area_pixels": 36.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B13_02_back_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        624,
+        245,
+        72,
+        80
+      ],
+      "sift_rmse": 0.362,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 13.2469,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            653,
+            275,
+            13,
+            27
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (96%)",
+          "area_pixels": 56.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B13_02_back_crack_01",
+      "gt_type": "crack",
+      "gt_b": [
+        531,
+        48,
+        157,
+        156
+      ],
+      "sift_rmse": 0.358,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.479,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            540,
+            55,
+            125,
+            129
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 665.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B13_02_back_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        423,
+        474,
+        51,
+        41
+      ],
+      "sift_rmse": 1.262,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 16.262,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            429,
+            483,
+            19,
+            17
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 213.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B13_03_left_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        500,
+        659,
+        101,
+        119
+      ],
+      "sift_rmse": 0.473,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 16.5746,
+      "defects": []
+    },
+    {
+      "sc": "D4",
+      "id": "B13_03_left_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        396,
+        372,
+        78,
+        74
+      ],
+      "sift_rmse": 0.466,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 13.5128,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            404,
+            379,
+            63,
+            61
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 3128.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B13_04_right_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        542,
+        327,
+        124,
+        183
+      ],
+      "sift_rmse": 0.491,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 17.5427,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            565,
+            327,
+            82,
+            185
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 745.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B13_04_right_crack_01",
+      "gt_type": "crack",
+      "gt_b": [
+        646,
+        481,
+        81,
+        106
+      ],
+      "sift_rmse": 0.431,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.9587,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            667,
+            501,
+            45,
+            59
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (97%)",
+          "area_pixels": 110.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B13_04_right_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        546,
+        458,
+        90,
+        76
+      ],
+      "sift_rmse": 0.491,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 13.3464,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            557,
+            469,
+            72,
+            55
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 2916.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B15_03_left_stain_01",
+      "gt_type": "stain",
+      "gt_b": [
+        399,
+        493,
+        81,
+        78
+      ],
+      "sift_rmse": 0.529,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 16.3343,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            409,
+            502,
+            63,
+            60
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 3018.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B17_03_left_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        587,
+        736,
+        62,
+        108
+      ],
+      "sift_rmse": 0.688,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 12.7845,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            416,
+            896,
+            32,
+            32
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (94%)",
+          "area_pixels": 1024.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B2_03_left_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        486,
+        48,
+        192,
+        180
+      ],
+      "sift_rmse": 0.894,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 7.7518,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            488,
+            55,
+            189,
+            166
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 1142.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B2_03_left_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        569,
+        504,
+        44,
+        40
+      ],
+      "sift_rmse": 0.615,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 7.2112,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            572,
+            507,
+            40,
+            38
+          ],
+          "source": "STREAM_GLAZE_CRATER",
+          "label": "CHIP (90%)",
+          "area_pixels": 984.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B20_03_left_crack_01",
+      "gt_type": "crack",
+      "gt_b": [
+        454,
+        478,
+        102,
+        61
+      ],
+      "sift_rmse": 0.587,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 16.9473,
+      "defects": []
+    },
+    {
+      "sc": "D4",
+      "id": "B20_03_left_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        412,
+        406,
+        95,
+        85
+      ],
+      "sift_rmse": 0.716,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 15.7629,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            576,
+            557,
+            28,
+            19
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (88%)",
+          "area_pixels": 31.0
+        },
+        {
+          "category": "stain",
+          "bbox": [
+            420,
+            414,
+            79,
+            68
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1662.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B20_03_left_stain_01",
+      "gt_type": "stain",
+      "gt_b": [
+        452,
+        654,
+        75,
+        62
+      ],
+      "sift_rmse": 0.618,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 16.6901,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            422,
+            624,
+            100,
+            87
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (96%)",
+          "area_pixels": 2054.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B20_04_right_stain_01",
+      "gt_type": "stain",
+      "gt_b": [
+        498,
+        584,
+        90,
+        80
+      ],
+      "sift_rmse": 0.622,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.8596,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            506,
+            592,
+            74,
+            57
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1163.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B21_01_front_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        539,
+        533,
+        42,
+        42
+      ],
+      "sift_rmse": 0.574,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.6773,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            545,
+            540,
+            34,
+            33
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 637.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B21_02_back_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        567,
+        484,
+        133,
+        137
+      ],
+      "sift_rmse": 0.507,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.2163,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            569,
+            497,
+            131,
+            114
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (62%)",
+          "area_pixels": 459.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B21_02_back_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        361,
+        57,
+        36,
+        43
+      ],
+      "sift_rmse": 0.566,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 11.7405,
+      "defects": []
+    },
+    {
+      "sc": "D4",
+      "id": "B21_02_back_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        399,
+        838,
+        38,
+        44
+      ],
+      "sift_rmse": 0.688,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 13.305,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            414,
+            843,
+            18,
+            30
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (95%)",
+          "area_pixels": 103.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B21_02_back_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        435,
+        478,
+        89,
+        76
+      ],
+      "sift_rmse": 0.546,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.4241,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            442,
+            484,
+            77,
+            65
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1668.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B21_02_back_stain_01",
+      "gt_type": "stain",
+      "gt_b": [
+        518,
+        359,
+        81,
+        65
+      ],
+      "sift_rmse": 0.731,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.4382,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            526,
+            370,
+            65,
+            46
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 2297.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B21_03_left_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        546,
+        58,
+        69,
+        183
+      ],
+      "sift_rmse": 0.947,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 15.1267,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            557,
+            66,
+            36,
+            168
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 850.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B21_03_left_crack_01",
+      "gt_type": "crack",
+      "gt_b": [
+        377,
+        626,
+        84,
+        74
+      ],
+      "sift_rmse": 0.737,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.9596,
+      "defects": []
+    },
+    {
+      "sc": "D4",
+      "id": "B21_03_left_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        526,
+        531,
+        48,
+        39
+      ],
+      "sift_rmse": 0.817,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.1262,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            530,
+            538,
+            36,
+            29
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 113.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B21_03_left_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        521,
+        581,
+        80,
+        69
+      ],
+      "sift_rmse": 0.908,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 15.3912,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            526,
+            586,
+            69,
+            60
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1677.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B21_04_right_crack_01",
+      "gt_type": "crack",
+      "gt_b": [
+        631,
+        609,
+        27,
+        99
+      ],
+      "sift_rmse": 0.657,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.7703,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            638,
+            627,
+            34,
+            45
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CRACK (97%)",
+          "area_pixels": 111.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B21_04_right_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        554,
+        392,
+        53,
+        40
+      ],
+      "sift_rmse": 0.706,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.5461,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            561,
+            398,
+            38,
+            29
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 114.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B21_04_right_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        470,
+        525,
+        83,
+        74
+      ],
+      "sift_rmse": 0.75,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 13.8935,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            478,
+            534,
+            68,
+            58
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1557.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B3_03_left_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        613,
+        349,
+        138,
+        130
+      ],
+      "sift_rmse": 0.666,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.8778,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            658,
+            379,
+            91,
+            102
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 714.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B3_03_left_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        268,
+        846,
+        34,
+        38
+      ],
+      "sift_rmse": 0.681,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 15.433,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            268,
+            849,
+            30,
+            32
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 111.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B3_03_left_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        602,
+        48,
+        42,
+        30
+      ],
+      "sift_rmse": 0.602,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 13.789,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            610,
+            49,
+            33,
+            29
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 108.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B3_03_left_stain_01",
+      "gt_type": "stain",
+      "gt_b": [
+        492,
+        485,
+        81,
+        72
+      ],
+      "sift_rmse": 0.634,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.1911,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            503,
+            493,
+            63,
+            58
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 1772.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B4_03_left_stain_01",
+      "gt_type": "stain",
+      "gt_b": [
+        483,
+        417,
+        94,
+        75
+      ],
+      "sift_rmse": 0.544,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 11.6841,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            491,
+            426,
+            78,
+            58
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 3463.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B4_04_right_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        288,
+        854,
+        43,
+        45
+      ],
+      "sift_rmse": 1.253,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 20.3886,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            224,
+            769,
+            101,
+            128
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 150.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B5_03_left_crack_01",
+      "gt_type": "crack",
+      "gt_b": [
+        595,
+        401,
+        140,
+        127
+      ],
+      "sift_rmse": 0.667,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 16.5443,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            596,
+            401,
+            141,
+            129
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 1240.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B5_03_left_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        736,
+        826,
+        36,
+        39
+      ],
+      "sift_rmse": 0.694,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 17.6601,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            743,
+            829,
+            27,
+            31
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 81.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B5_04_right_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        374,
+        491,
+        47,
+        32
+      ],
+      "sift_rmse": 0.638,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 12.4039,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            401,
+            494,
+            17,
+            29
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (96%)",
+          "area_pixels": 129.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B5_04_right_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        478,
+        465,
+        67,
+        57
+      ],
+      "sift_rmse": 0.53,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 12.0599,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            484,
+            473,
+            54,
+            43
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (97%)",
+          "area_pixels": 1226.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B6_01_front_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        698,
+        853,
+        42,
+        45
+      ],
+      "sift_rmse": 0.725,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 16.2704,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            707,
+            859,
+            32,
+            36
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 138.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B6_02_back_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        481,
+        482,
+        77,
+        61
+      ],
+      "sift_rmse": 0.748,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 18.0553,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            534,
+            496,
+            18,
+            37
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 399.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B6_04_right_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        535,
+        48,
+        35,
+        42
+      ],
+      "sift_rmse": 0.506,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 15.5008,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            542,
+            49,
+            29,
+            39
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 162.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B6_04_right_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        534,
+        419,
+        83,
+        76
+      ],
+      "sift_rmse": 0.456,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 12.5946,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            541,
+            427,
+            69,
+            60
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1413.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B6_04_right_stain_01",
+      "gt_type": "stain",
+      "gt_b": [
+        405,
+        478,
+        82,
+        76
+      ],
+      "sift_rmse": 1.504,
+      "alignment_method": "SIFT_RANSAC",
+      "elapsed_s": 12.6023,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            418,
+            489,
+            58,
+            54
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (98%)",
+          "area_pixels": 1908.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B7_03_left_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        525,
+        573,
+        43,
+        31
+      ],
+      "sift_rmse": 0.503,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 13.9221,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            528,
+            589,
+            7,
+            17
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (97%)",
+          "area_pixels": 62.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B7_04_right_crack_00",
+      "gt_type": "crack",
+      "gt_b": [
+        415,
+        55,
+        59,
+        173
+      ],
+      "sift_rmse": 0.525,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.9509,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            427,
+            60,
+            32,
+            162
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 718.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B7_04_right_chip_00",
+      "gt_type": "chip",
+      "gt_b": [
+        582,
+        62,
+        35,
+        29
+      ],
+      "sift_rmse": 0.574,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.52,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            588,
+            65,
+            32,
+            26
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 71.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B7_04_right_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        597,
+        469,
+        48,
+        39
+      ],
+      "sift_rmse": 0.738,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 13.9459,
+      "defects": []
+    },
+    {
+      "sc": "D4",
+      "id": "B7_04_right_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        538,
+        455,
+        101,
+        89
+      ],
+      "sift_rmse": 0.703,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 16.356,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            547,
+            465,
+            84,
+            69
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1903.0
+        },
+        {
+          "category": "stain",
+          "bbox": [
+            564,
+            423,
+            6,
+            13
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (94%)",
+          "area_pixels": 36.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B7_04_right_stain_01",
+      "gt_type": "stain",
+      "gt_b": [
+        480,
+        580,
+        77,
+        59
+      ],
+      "sift_rmse": 0.736,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 15.4952,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            568,
+            568,
+            11,
+            277
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (95%)",
+          "area_pixels": 1093.0
+        },
+        {
+          "category": "stain",
+          "bbox": [
+            486,
+            602,
+            52,
+            21
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "STAIN (97%)",
+          "area_pixels": 427.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B8_03_left_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        525,
+        455,
+        101,
+        90
+      ],
+      "sift_rmse": 0.381,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 12.3257,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            533,
+            463,
+            86,
+            74
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 4746.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B8_03_left_stain_01",
+      "gt_type": "stain",
+      "gt_b": [
+        514,
+        448,
+        66,
+        71
+      ],
+      "sift_rmse": 1.304,
+      "alignment_method": "SIFT_AFFINE6",
+      "elapsed_s": 15.0815,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            486,
+            443,
+            97,
+            228
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "STAIN (96%)",
+          "area_pixels": 8008.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B8_04_right_crack_01",
+      "gt_type": "crack",
+      "gt_b": [
+        472,
+        44,
+        150,
+        170
+      ],
+      "sift_rmse": 0.555,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 19.7705,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            476,
+            60,
+            147,
+            144
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 1082.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B8_04_right_stain_00",
+      "gt_type": "stain",
+      "gt_b": [
+        505,
+        305,
+        81,
+        71
+      ],
+      "sift_rmse": 0.44,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 9.9333,
+      "defects": [
+        {
+          "category": "stain",
+          "bbox": [
+            510,
+            312,
+            70,
+            59
+          ],
+          "source": "STREAM_CHROMATIC_S1",
+          "label": "STAIN (94%)",
+          "area_pixels": 1232.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B9_03_left_crack_01",
+      "gt_type": "crack",
+      "gt_b": [
+        613,
+        481,
+        139,
+        154
+      ],
+      "sift_rmse": 0.439,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 14.7008,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            613,
+            489,
+            122,
+            131
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 1010.5
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B9_03_left_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        420,
+        503,
+        45,
+        33
+      ],
+      "sift_rmse": 0.46,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 11.643,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            461,
+            452,
+            24,
+            93
+          ],
+          "source": "STREAM_V10_DINOV2_PAIRWISE",
+          "label": "CHIP (94%)",
+          "area_pixels": 872.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B9_04_right_crack_01",
+      "gt_type": "crack",
+      "gt_b": [
+        496,
+        48,
+        140,
+        172
+      ],
+      "sift_rmse": 0.58,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 8.724,
+      "defects": [
+        {
+          "category": "crack",
+          "bbox": [
+            505,
+            55,
+            130,
+            158
+          ],
+          "source": "STREAM_SIFT_DIFF",
+          "label": "CRACK (98%)",
+          "area_pixels": 633.0
+        }
+      ]
+    },
+    {
+      "sc": "D4",
+      "id": "B9_04_right_chip_01",
+      "gt_type": "chip",
+      "gt_b": [
+        648,
+        51,
+        42,
+        35
+      ],
+      "sift_rmse": 0.469,
+      "alignment_method": "SIFT_HOMOGRAPHY",
+      "elapsed_s": 9.0678,
+      "defects": [
+        {
+          "category": "chip",
+          "bbox": [
+            657,
+            56,
+            31,
+            27
+          ],
+          "source": "STREAM_BOUNDARY_CHIP",
+          "label": "CHIP (96%)",
+          "area_pixels": 81.5
+        }
+      ]
+    }
+  ]
+}

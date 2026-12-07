@@ -1,0 +1,4 @@
+﻿defect_head.pt: 220037 bytes (0.21 MB)
+spatial_pairwise_verifier.pt: 497989 bytes (0.47 MB)
+dinov2_vits14_pretrain.pth: 88283115 bytes (84.19 MB)
+u2netp.onnx: 4574861 bytes (4.36 MB) [C:\Users\Admin\.rembg\models\u2netp\u2netp.onnx]

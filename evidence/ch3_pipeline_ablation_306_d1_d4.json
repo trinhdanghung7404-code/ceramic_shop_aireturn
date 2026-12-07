@@ -1,0 +1,434 @@
+{
+  "no_pillar2b": {
+    "completed": true,
+    "wall_s": 1008.48,
+    "errors": 0,
+    "latency_s": {
+      "mean": 13.0214,
+      "p95": 16.3355
+    },
+    "mean_mf1": 0.9595,
+    "scenarios": {
+      "D1": {
+        "n": 57,
+        "macro_f1": 0.9734,
+        "mean_iou_all": 0.6492,
+        "total_fp": 1,
+        "total_fn": 2,
+        "per_class": {
+          "crack": {
+            "tp": 18,
+            "fp": 1,
+            "fn": 1,
+            "prec": 94.74,
+            "rec": 94.74,
+            "f1": 0.9474
+          },
+          "chip": {
+            "tp": 19,
+            "fp": 0,
+            "fn": 0,
+            "prec": 100.0,
+            "rec": 100.0,
+            "f1": 1.0
+          },
+          "stain": {
+            "tp": 18,
+            "fp": 0,
+            "fn": 1,
+            "prec": 100.0,
+            "rec": 94.74,
+            "f1": 0.973
+          }
+        }
+      },
+      "D2": {
+        "n": 57,
+        "macro_f1": 0.9734,
+        "mean_iou_all": 0.6532,
+        "total_fp": 1,
+        "total_fn": 2,
+        "per_class": {
+          "crack": {
+            "tp": 18,
+            "fp": 1,
+            "fn": 1,
+            "prec": 94.74,
+            "rec": 94.74,
+            "f1": 0.9474
+          },
+          "chip": {
+            "tp": 19,
+            "fp": 0,
+            "fn": 0,
+            "prec": 100.0,
+            "rec": 100.0,
+            "f1": 1.0
+          },
+          "stain": {
+            "tp": 18,
+            "fp": 0,
+            "fn": 1,
+            "prec": 100.0,
+            "rec": 94.74,
+            "f1": 0.973
+          }
+        }
+      },
+      "D3": {
+        "n": 57,
+        "macro_f1": 0.9734,
+        "mean_iou_all": 0.6345,
+        "total_fp": 1,
+        "total_fn": 2,
+        "per_class": {
+          "crack": {
+            "tp": 18,
+            "fp": 1,
+            "fn": 1,
+            "prec": 94.74,
+            "rec": 94.74,
+            "f1": 0.9474
+          },
+          "chip": {
+            "tp": 19,
+            "fp": 0,
+            "fn": 0,
+            "prec": 100.0,
+            "rec": 100.0,
+            "f1": 1.0
+          },
+          "stain": {
+            "tp": 18,
+            "fp": 0,
+            "fn": 1,
+            "prec": 100.0,
+            "rec": 94.74,
+            "f1": 0.973
+          }
+        }
+      },
+      "D4": {
+        "n": 135,
+        "macro_f1": 0.9176,
+        "mean_iou_all": 0.4915,
+        "total_fp": 10,
+        "total_fn": 12,
+        "per_class": {
+          "crack": {
+            "tp": 39,
+            "fp": 4,
+            "fn": 5,
+            "prec": 90.7,
+            "rec": 88.64,
+            "f1": 0.8966
+          },
+          "chip": {
+            "tp": 38,
+            "fp": 0,
+            "fn": 6,
+            "prec": 100.0,
+            "rec": 86.36,
+            "f1": 0.9268
+          },
+          "stain": {
+            "tp": 46,
+            "fp": 6,
+            "fn": 1,
+            "prec": 88.46,
+            "rec": 97.87,
+            "f1": 0.9293
+          }
+        }
+      }
+    }
+  },
+  "no_farneback": {
+    "completed": true,
+    "wall_s": 1006.57,
+    "errors": 0,
+    "latency_s": {
+      "mean": 12.9756,
+      "p95": 16.3733
+    },
+    "mean_mf1": 0.9587,
+    "scenarios": {
+      "D1": {
+        "n": 57,
+        "macro_f1": 0.9734,
+        "mean_iou_all": 0.6342,
+        "total_fp": 1,
+        "total_fn": 2,
+        "per_class": {
+          "crack": {
+            "tp": 18,
+            "fp": 1,
+            "fn": 1,
+            "prec": 94.74,
+            "rec": 94.74,
+            "f1": 0.9474
+          },
+          "chip": {
+            "tp": 19,
+            "fp": 0,
+            "fn": 0,
+            "prec": 100.0,
+            "rec": 100.0,
+            "f1": 1.0
+          },
+          "stain": {
+            "tp": 18,
+            "fp": 0,
+            "fn": 1,
+            "prec": 100.0,
+            "rec": 94.74,
+            "f1": 0.973
+          }
+        }
+      },
+      "D2": {
+        "n": 57,
+        "macro_f1": 0.9734,
+        "mean_iou_all": 0.6373,
+        "total_fp": 1,
+        "total_fn": 2,
+        "per_class": {
+          "crack": {
+            "tp": 18,
+            "fp": 1,
+            "fn": 1,
+            "prec": 94.74,
+            "rec": 94.74,
+            "f1": 0.9474
+          },
+          "chip": {
+            "tp": 19,
+            "fp": 0,
+            "fn": 0,
+            "prec": 100.0,
+            "rec": 100.0,
+            "f1": 1.0
+          },
+          "stain": {
+            "tp": 18,
+            "fp": 0,
+            "fn": 1,
+            "prec": 100.0,
+            "rec": 94.74,
+            "f1": 0.973
+          }
+        }
+      },
+      "D3": {
+        "n": 57,
+        "macro_f1": 0.9734,
+        "mean_iou_all": 0.6345,
+        "total_fp": 1,
+        "total_fn": 2,
+        "per_class": {
+          "crack": {
+            "tp": 18,
+            "fp": 1,
+            "fn": 1,
+            "prec": 94.74,
+            "rec": 94.74,
+            "f1": 0.9474
+          },
+          "chip": {
+            "tp": 19,
+            "fp": 0,
+            "fn": 0,
+            "prec": 100.0,
+            "rec": 100.0,
+            "f1": 1.0
+          },
+          "stain": {
+            "tp": 18,
+            "fp": 0,
+            "fn": 1,
+            "prec": 100.0,
+            "rec": 94.74,
+            "f1": 0.973
+          }
+        }
+      },
+      "D4": {
+        "n": 135,
+        "macro_f1": 0.9145,
+        "mean_iou_all": 0.4833,
+        "total_fp": 11,
+        "total_fn": 12,
+        "per_class": {
+          "crack": {
+            "tp": 39,
+            "fp": 4,
+            "fn": 5,
+            "prec": 90.7,
+            "rec": 88.64,
+            "f1": 0.8966
+          },
+          "chip": {
+            "tp": 38,
+            "fp": 0,
+            "fn": 6,
+            "prec": 100.0,
+            "rec": 86.36,
+            "f1": 0.9268
+          },
+          "stain": {
+            "tp": 46,
+            "fp": 7,
+            "fn": 1,
+            "prec": 86.79,
+            "rec": 97.87,
+            "f1": 0.92
+          }
+        }
+      }
+    }
+  },
+  "no_pairwise_verifier": {
+    "completed": true,
+    "wall_s": 576.55,
+    "errors": 0,
+    "latency_s": {
+      "mean": 7.3436,
+      "p95": 8.3057
+    },
+    "mean_mf1": 0.7839,
+    "scenarios": {
+      "D1": {
+        "n": 57,
+        "macro_f1": 0.7985,
+        "mean_iou_all": 0.5175,
+        "total_fp": 1,
+        "total_fn": 18,
+        "per_class": {
+          "crack": {
+            "tp": 15,
+            "fp": 0,
+            "fn": 4,
+            "prec": 100.0,
+            "rec": 78.95,
+            "f1": 0.8824
+          },
+          "chip": {
+            "tp": 10,
+            "fp": 0,
+            "fn": 9,
+            "prec": 100.0,
+            "rec": 52.63,
+            "f1": 0.6897
+          },
+          "stain": {
+            "tp": 14,
+            "fp": 1,
+            "fn": 5,
+            "prec": 93.33,
+            "rec": 73.68,
+            "f1": 0.8235
+          }
+        }
+      },
+      "D2": {
+        "n": 57,
+        "macro_f1": 0.777,
+        "mean_iou_all": 0.5152,
+        "total_fp": 4,
+        "total_fn": 18,
+        "per_class": {
+          "crack": {
+            "tp": 15,
+            "fp": 0,
+            "fn": 4,
+            "prec": 100.0,
+            "rec": 78.95,
+            "f1": 0.8824
+          },
+          "chip": {
+            "tp": 10,
+            "fp": 3,
+            "fn": 9,
+            "prec": 76.92,
+            "rec": 52.63,
+            "f1": 0.625
+          },
+          "stain": {
+            "tp": 14,
+            "fp": 1,
+            "fn": 5,
+            "prec": 93.33,
+            "rec": 73.68,
+            "f1": 0.8235
+          }
+        }
+      },
+      "D3": {
+        "n": 57,
+        "macro_f1": 0.7936,
+        "mean_iou_all": 0.5038,
+        "total_fp": 1,
+        "total_fn": 18,
+        "per_class": {
+          "crack": {
+            "tp": 16,
+            "fp": 0,
+            "fn": 3,
+            "prec": 100.0,
+            "rec": 84.21,
+            "f1": 0.9143
+          },
+          "chip": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 10,
+            "prec": 100.0,
+            "rec": 47.37,
+            "f1": 0.6429
+          },
+          "stain": {
+            "tp": 14,
+            "fp": 1,
+            "fn": 5,
+            "prec": 93.33,
+            "rec": 73.68,
+            "f1": 0.8235
+          }
+        }
+      },
+      "D4": {
+        "n": 135,
+        "macro_f1": 0.7665,
+        "mean_iou_all": 0.4223,
+        "total_fp": 2,
+        "total_fn": 46,
+        "per_class": {
+          "crack": {
+            "tp": 32,
+            "fp": 0,
+            "fn": 12,
+            "prec": 100.0,
+            "rec": 72.73,
+            "f1": 0.8421
+          },
+          "chip": {
+            "tp": 17,
+            "fp": 1,
+            "fn": 27,
+            "prec": 94.44,
+            "rec": 38.64,
+            "f1": 0.5484
+          },
+          "stain": {
+            "tp": 40,
+            "fp": 1,
+            "fn": 7,
+            "prec": 97.56,
+            "rec": 85.11,
+            "f1": 0.9091
+          }
+        }
+      }
+    }
+  }
+}

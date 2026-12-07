@@ -1,0 +1,295 @@
+{
+  "protocol": "Zero synthetic defects in training. Positives = 100% real MVTec AD + VisA defects.",
+  "eval_2a_ceramic_d1_d4_pairs": {
+    "D1": {
+      "V13_PurePublic": {
+        "n": 1191,
+        "auroc": 0.879,
+        "accuracy_pct": 79.01,
+        "macro_f1": 0.7861,
+        "recall_pct": 73.8,
+        "far_pct": 12.19,
+        "tp": 552,
+        "tn": 389,
+        "fp": 54,
+        "fn": 196,
+        "threshold": 0.8297
+      },
+      "V13_Public_Plus_CeramicCleanNeg": {
+        "n": 1191,
+        "auroc": 0.8587,
+        "accuracy_pct": 42.82,
+        "macro_f1": 0.3649,
+        "recall_pct": 8.96,
+        "far_pct": 0.0,
+        "tp": 67,
+        "tn": 443,
+        "fp": 0,
+        "fn": 681,
+        "threshold": 0.0709
+      }
+    },
+    "D2": {
+      "V13_PurePublic": {
+        "n": 1654,
+        "auroc": 0.682,
+        "accuracy_pct": 66.75,
+        "macro_f1": 0.6674,
+        "recall_pct": 75.3,
+        "far_pct": 40.33,
+        "tp": 564,
+        "tn": 540,
+        "fp": 365,
+        "fn": 185,
+        "threshold": 0.8297
+      },
+      "V13_Public_Plus_CeramicCleanNeg": {
+        "n": 1654,
+        "auroc": 0.7981,
+        "accuracy_pct": 58.22,
+        "macro_f1": 0.4465,
+        "recall_pct": 9.61,
+        "far_pct": 1.55,
+        "tp": 72,
+        "tn": 891,
+        "fp": 14,
+        "fn": 677,
+        "threshold": 0.0709
+      }
+    },
+    "D3": {
+      "V13_PurePublic": {
+        "n": 1673,
+        "auroc": 0.8649,
+        "accuracy_pct": 82.01,
+        "macro_f1": 0.8157,
+        "recall_pct": 72.34,
+        "far_pct": 9.75,
+        "tp": 557,
+        "tn": 815,
+        "fp": 88,
+        "fn": 213,
+        "threshold": 0.8297
+      },
+      "V13_Public_Plus_CeramicCleanNeg": {
+        "n": 1673,
+        "auroc": 0.8337,
+        "accuracy_pct": 58.16,
+        "macro_f1": 0.4437,
+        "recall_pct": 9.09,
+        "far_pct": 0.0,
+        "tp": 70,
+        "tn": 903,
+        "fp": 0,
+        "fn": 700,
+        "threshold": 0.0709
+      }
+    },
+    "D4": {
+      "V13_PurePublic": {
+        "n": 1711,
+        "auroc": 0.8864,
+        "accuracy_pct": 82.58,
+        "macro_f1": 0.8211,
+        "recall_pct": 70.43,
+        "far_pct": 6.62,
+        "tp": 567,
+        "tn": 846,
+        "fp": 60,
+        "fn": 238,
+        "threshold": 0.8297
+      },
+      "V13_Public_Plus_CeramicCleanNeg": {
+        "n": 1711,
+        "auroc": 0.8504,
+        "accuracy_pct": 56.52,
+        "macro_f1": 0.4249,
+        "recall_pct": 7.58,
+        "far_pct": 0.0,
+        "tp": 61,
+        "tn": 906,
+        "fp": 0,
+        "fn": 744,
+        "threshold": 0.0709
+      }
+    }
+  },
+  "eval_2b_9_real_smartphone_sessions": {
+    "V13_PurePublic": {
+      "intact_zero_fp": "1/3",
+      "defective_detected": "6/6",
+      "overall_session_acc": "7/9",
+      "sessions": [
+        {
+          "session": "b710fcbb",
+          "sku": "B22",
+          "expected": "INTACT",
+          "verdict": "DEFECTIVE",
+          "total_defects": 15,
+          "elapsed_s": 21.21,
+          "match": false
+        },
+        {
+          "session": "a6221fba",
+          "sku": "B22",
+          "expected": "INTACT",
+          "verdict": "DEFECTIVE",
+          "total_defects": 6,
+          "elapsed_s": 16.41,
+          "match": false
+        },
+        {
+          "session": "82281fcd",
+          "sku": "B6",
+          "expected": "INTACT",
+          "verdict": "INTACT",
+          "total_defects": 0,
+          "elapsed_s": 11.4,
+          "match": true
+        },
+        {
+          "session": "02b2aaa6",
+          "sku": "B22",
+          "expected": "DEFECTIVE",
+          "verdict": "DEFECTIVE",
+          "total_defects": 15,
+          "elapsed_s": 24.43,
+          "match": true
+        },
+        {
+          "session": "b4b3df28",
+          "sku": "B22",
+          "expected": "DEFECTIVE",
+          "verdict": "DEFECTIVE",
+          "total_defects": 14,
+          "elapsed_s": 19.24,
+          "match": true
+        },
+        {
+          "session": "b85d5279",
+          "sku": "B22",
+          "expected": "DEFECTIVE",
+          "verdict": "DEFECTIVE",
+          "total_defects": 7,
+          "elapsed_s": 14.98,
+          "match": true
+        },
+        {
+          "session": "66379f44",
+          "sku": "B22",
+          "expected": "DEFECTIVE",
+          "verdict": "DEFECTIVE",
+          "total_defects": 9,
+          "elapsed_s": 19.33,
+          "match": true
+        },
+        {
+          "session": "d5fb7b1b",
+          "sku": "B6",
+          "expected": "DEFECTIVE",
+          "verdict": "DEFECTIVE",
+          "total_defects": 2,
+          "elapsed_s": 10.87,
+          "match": true
+        },
+        {
+          "session": "e5a41425",
+          "sku": "B15",
+          "expected": "DEFECTIVE",
+          "verdict": "DEFECTIVE",
+          "total_defects": 1,
+          "elapsed_s": 11.19,
+          "match": true
+        }
+      ]
+    },
+    "V13_Public_Plus_CeramicCleanNeg": {
+      "intact_zero_fp": "3/3",
+      "defective_detected": "5/6",
+      "overall_session_acc": "8/9",
+      "sessions": [
+        {
+          "session": "b710fcbb",
+          "sku": "B22",
+          "expected": "INTACT",
+          "verdict": "INTACT",
+          "total_defects": 0,
+          "elapsed_s": 20.61,
+          "match": true
+        },
+        {
+          "session": "a6221fba",
+          "sku": "B22",
+          "expected": "INTACT",
+          "verdict": "INTACT",
+          "total_defects": 0,
+          "elapsed_s": 16.34,
+          "match": true
+        },
+        {
+          "session": "82281fcd",
+          "sku": "B6",
+          "expected": "INTACT",
+          "verdict": "INTACT",
+          "total_defects": 0,
+          "elapsed_s": 10.82,
+          "match": true
+        },
+        {
+          "session": "02b2aaa6",
+          "sku": "B22",
+          "expected": "DEFECTIVE",
+          "verdict": "DEFECTIVE",
+          "total_defects": 1,
+          "elapsed_s": 24.11,
+          "match": true
+        },
+        {
+          "session": "b4b3df28",
+          "sku": "B22",
+          "expected": "DEFECTIVE",
+          "verdict": "DEFECTIVE",
+          "total_defects": 1,
+          "elapsed_s": 19.47,
+          "match": true
+        },
+        {
+          "session": "b85d5279",
+          "sku": "B22",
+          "expected": "DEFECTIVE",
+          "verdict": "DEFECTIVE",
+          "total_defects": 4,
+          "elapsed_s": 14.9,
+          "match": true
+        },
+        {
+          "session": "66379f44",
+          "sku": "B22",
+          "expected": "DEFECTIVE",
+          "verdict": "DEFECTIVE",
+          "total_defects": 2,
+          "elapsed_s": 18.8,
+          "match": true
+        },
+        {
+          "session": "d5fb7b1b",
+          "sku": "B6",
+          "expected": "DEFECTIVE",
+          "verdict": "INTACT",
+          "total_defects": 0,
+          "elapsed_s": 11.1,
+          "match": false
+        },
+        {
+          "session": "e5a41425",
+          "sku": "B15",
+          "expected": "DEFECTIVE",
+          "verdict": "DEFECTIVE",
+          "total_defects": 1,
+          "elapsed_s": 10.82,
+          "match": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,258 @@
+[
+  {
+    "session": "b710fcbb",
+    "sku": "B22",
+    "elapsed_s": 23.77,
+    "verdict": "INTACT",
+    "severity": "INTACT",
+    "raw": 0,
+    "total": 0,
+    "dedup": 0,
+    "summary": "INTACT",
+    "views_with_defects": {}
+  },
+  {
+    "session": "02b2aaa6",
+    "sku": "B22",
+    "elapsed_s": 26.86,
+    "verdict": "DEFECTIVE",
+    "severity": "SEVERE_DAMAGE",
+    "raw": 1,
+    "total": 1,
+    "dedup": 0,
+    "summary": "1 Thread",
+    "views_with_defects": {
+      "front": [
+        [
+          "thread",
+          [
+            625,
+            180,
+            115,
+            685
+          ],
+          "STREAM_V10_DINOV2_PAIRWISE"
+        ]
+      ]
+    }
+  },
+  {
+    "session": "b4b3df28",
+    "sku": "B22",
+    "elapsed_s": 21.79,
+    "verdict": "DEFECTIVE",
+    "severity": "SEVERE_DAMAGE",
+    "raw": 2,
+    "total": 1,
+    "dedup": 1,
+    "summary": "1 Ribbon",
+    "views_with_defects": {
+      "back": [
+        [
+          "ribbon",
+          [
+            686,
+            217,
+            135,
+            378
+          ],
+          "STREAM_CHROMATIC_S1"
+        ]
+      ],
+      "right": [
+        [
+          "ribbon",
+          [
+            294,
+            220,
+            98,
+            346
+          ],
+          "STREAM_CHROMATIC_S1"
+        ]
+      ]
+    }
+  },
+  {
+    "session": "b85d5279",
+    "sku": "B22",
+    "elapsed_s": 15.76,
+    "verdict": "DEFECTIVE",
+    "severity": "SEVERE_DAMAGE",
+    "raw": 4,
+    "total": 4,
+    "dedup": 0,
+    "summary": "4 Ribbon",
+    "views_with_defects": {
+      "front": [
+        [
+          "ribbon",
+          [
+            415,
+            92,
+            141,
+            265
+          ],
+          "STREAM_CHROMATIC_S1"
+        ]
+      ],
+      "back": [
+        [
+          "ribbon",
+          [
+            369,
+            93,
+            149,
+            416
+          ],
+          "STREAM_CHROMATIC_S1"
+        ]
+      ],
+      "left": [
+        [
+          "ribbon",
+          [
+            80,
+            95,
+            616,
+            410
+          ],
+          "STREAM_CHROMATIC_S1"
+        ]
+      ],
+      "right": [
+        [
+          "ribbon",
+          [
+            174,
+            89,
+            647,
+            439
+          ],
+          "STREAM_CHROMATIC_S1"
+        ]
+      ]
+    }
+  },
+  {
+    "session": "d5fb7b1b",
+    "sku": "B6",
+    "elapsed_s": 11.67,
+    "verdict": "DEFECTIVE",
+    "severity": "DEFECTIVE",
+    "raw": 1,
+    "total": 1,
+    "dedup": 0,
+    "summary": "1 Crack",
+    "views_with_defects": {
+      "right": [
+        [
+          "crack",
+          [
+            502,
+            200,
+            45,
+            235
+          ],
+          "STREAM_SIFT_DIFF"
+        ]
+      ]
+    }
+  },
+  {
+    "session": "e5a41425",
+    "sku": "B15",
+    "elapsed_s": 11.32,
+    "verdict": "DEFECTIVE",
+    "severity": "DEFECTIVE",
+    "raw": 1,
+    "total": 1,
+    "dedup": 0,
+    "summary": "1 Crack",
+    "views_with_defects": {
+      "front": [
+        [
+          "crack",
+          [
+            526,
+            142,
+            122,
+            155
+          ],
+          "STREAM_SE2_ELASTICA_GLOBAL"
+        ]
+      ]
+    }
+  },
+  {
+    "session": "66379f44",
+    "sku": "B22",
+    "elapsed_s": 21.06,
+    "verdict": "DEFECTIVE",
+    "severity": "SEVERE_DAMAGE",
+    "raw": 3,
+    "total": 3,
+    "dedup": 0,
+    "summary": "2 Ribbon, 1 Crack",
+    "views_with_defects": {
+      "front": [
+        [
+          "ribbon",
+          [
+            442,
+            64,
+            165,
+            319
+          ],
+          "STREAM_CHROMATIC_S1"
+        ]
+      ],
+      "back": [
+        [
+          "ribbon",
+          [
+            389,
+            70,
+            190,
+            599
+          ],
+          "STREAM_CHROMATIC_S1"
+        ],
+        [
+          "crack",
+          [
+            357,
+            800,
+            27,
+            20
+          ],
+          "STREAM_V10_DINOV2_PAIRWISE"
+        ]
+      ]
+    }
+  },
+  {
+    "session": "a6221fba",
+    "sku": "B22",
+    "elapsed_s": 18.19,
+    "verdict": "INTACT",
+    "severity": "INTACT",
+    "raw": 0,
+    "total": 0,
+    "dedup": 0,
+    "summary": "INTACT",
+    "views_with_defects": {}
+  },
+  {
+    "session": "82281fcd",
+    "sku": "B6",
+    "elapsed_s": 11.16,
+    "verdict": "INTACT",
+    "severity": "INTACT",
+    "raw": 0,
+    "total": 0,
+    "dedup": 0,
+    "summary": "INTACT",
+    "views_with_defects": {}
+  }
+]

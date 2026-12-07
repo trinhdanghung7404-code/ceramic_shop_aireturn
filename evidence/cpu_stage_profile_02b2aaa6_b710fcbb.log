@@ -1,0 +1,34 @@
+E:\Ceramic_Defect_Benchmark\cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+E:\Ceramic_Defect_Benchmark\cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+E:\Ceramic_Defect_Benchmark\cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+[INIT] Loading DINOv2 foundation backbone (dinov2_vits14)...
+[INIT] Loaded CeramicDefectHead neural classifier from: C:\Users\Admin\Documents\Module4_AIReturn\models\defect_head.pt
+[INIT] Loaded SpatialPairwiseVerifier (16x16, bij=True, tau=0.05221271887421608, phone_dual=True(tau_phone=0.12)) from: C:\Users\Admin\Documents\Module4_AIReturn\models\spatial_pairwise_verifier.pt
+[INIT] ReferencePipeline initialized successfully.
+
+[INSPECT] Inspecting return image: C:\Users\Admin\.gemini\antigravity\brain\0be54c72-c011-48ac-8bc0-05b3b2dece32\scratch\_b710fcbb_diag\customer_back_processed.png | Reference profile: C:\Users\Admin\Documents\Module4_AIReturn\data\profiles\B22_02_back_profile.pt
+[INSPECT] Complete! Detected 0 defect(s). Output: uploads\B22_02_back_customer_back_processed_result.jpg
+
+=== b710fcbb/back (clean) | total=3795.1 ms | defects=0 | torch_threads=4 cv2_threads=8 ===
+  dino_gil_(1, 3, 448, 448)             :   2 calls |    666.3 ms ( 17.6%)
+  dino_gil_(2, 3, 224, 224)             :   4 calls |    568.2 ms ( 15.0%)
+  cv2_SIFT_(1024, 1024)                 :   2 calls |    217.8 ms (  5.7%)
+  cv2_Farneback                         :   1 calls |     65.6 ms (  1.7%)
+  _filter_silhouette_rim_halos          :   1 calls |     29.6 ms (  0.8%)
+  _complete_linear_se2_elastica         :   1 calls |      0.0 ms (  0.0%)
+
+[INSPECT] Inspecting return image: C:\Users\Admin\Documents\Module4_AIReturn\uploads\02b2aaa6\customer_front_processed.png | Reference profile: C:\Users\Admin\Documents\Module4_AIReturn\data\profiles\B22_01_front_profile.pt
+[INSPECT] Complete! Detected 1 defect(s). Output: uploads\B22_01_front_customer_front_processed_result.jpg
+
+=== 02b2aaa6/front (defect) | total=8900.8 ms | defects=1 | torch_threads=4 cv2_threads=8 ===
+  dino_gil_(16, 3, 224, 224)            :   4 calls |   4153.2 ms ( 46.7%)
+  dino_gil_(2, 3, 224, 224)             :   7 calls |    946.7 ms ( 10.6%)
+  dino_gil_(1, 3, 448, 448)             :   2 calls |    715.1 ms (  8.0%)
+  dino_gil_(4, 3, 224, 224)             :   1 calls |    288.5 ms (  3.2%)
+  cv2_SIFT_(1024, 1024)                 :   2 calls |    211.3 ms (  2.4%)
+  _complete_linear_se2_elastica         :   1 calls |     99.3 ms (  1.1%)
+  cv2_Farneback                         :   1 calls |     62.7 ms (  0.7%)
+  _filter_silhouette_rim_halos          :   1 calls |     17.4 ms (  0.2%)
