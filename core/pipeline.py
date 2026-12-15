@@ -1120,6 +1120,56 @@ class ReferencePipeline:
         return m_u8 > 0
 
     @staticmethod
+    def _compute_reference_polar_gamut(
+        ref_bgr: np.ndarray,
+        ref_fg: np.ndarray,
+        n_bins: int = 36,
+    ) -> Tuple[np.ndarray, np.ndarray]:
+        """
+        Compute per-vase 360-degree CIELab polar chromatic gamut envelopes:
+          - r_glob[k]: 99.5th-percentile reference chroma for ANY natural color (>= 0.04% area),
+                       circularly dilated +-20 deg (protects entire blind ring outside ref_fg_warped).
+          - r_dom[k]:  99.5th-percentile reference chroma for dominant natural glaze/artwork (>= 2% area),
+                       circularly dilated +-20 deg (protects colored-glaze vases such as red/gold/blue/olive).
+        """
+        fg_u8 = (ref_fg > 0).astype(np.uint8) * 255
+        fg_er = cv2.erode(fg_u8, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (7, 7))) > 0
+        if int(np.count_nonzero(fg_er)) < 200:
+            fg_er = ref_fg > 0
+        if not np.any(fg_er):
+            z = np.zeros(n_bins, dtype=np.float32)
+            return z, z
+
+        lab = cv2.cvtColor(ref_bgr, cv2.COLOR_BGR2LAB).astype(np.float32)
+        da = lab[..., 1][fg_er] - 128.0
+        db = lab[..., 2][fg_er] - 128.0
+        chroma = np.hypot(da, db)
+        ang = (np.degrees(np.arctan2(db, da)) + 360.0) % 360.0
+        bins = np.floor(ang / (360.0 / float(n_bins))).astype(np.int32) % n_bins
+
+        n_tot = max(1, int(np.count_nonzero(fg_er)))
+        n_min_glob = max(40, int(0.0004 * n_tot))
+        n_min_dom = max(200, int(0.02 * n_tot))
+
+        r_glob = np.zeros(n_bins, dtype=np.float32)
+        r_dom = np.zeros(n_bins, dtype=np.float32)
+        for k in range(n_bins):
+            mk = (bins == k) & (chroma >= 4.0)
+            cnt = int(np.count_nonzero(mk))
+            if cnt >= n_min_glob:
+                r_glob[k] = float(np.percentile(chroma[mk], 99.5))
+            if cnt >= n_min_dom:
+                r_dom[k] = float(np.percentile(chroma[mk], 99.5))
+
+        def _circ_dilate(arr: np.ndarray, rad: int = 2) -> np.ndarray:
+            out = arr.copy()
+            for shift in range(-rad, rad + 1):
+                out = np.maximum(out, np.roll(arr, shift))
+            return out
+
+        return _circ_dilate(r_glob, 2), _circ_dilate(r_dom, 2)
+
+    @staticmethod
     def _complete_chromatic_support(
         defect_items: List[Dict[str, Any]],
         ret_bgr_phot: np.ndarray,
@@ -3099,6 +3149,232 @@ class ReferencePipeline:
                     "source": "STREAM_CHROMATIC_S1",
                     "_contours": [c1]
                 })
+
+        # =========================================================================
+        # STREAM 1B: HUE-AGNOSTIC 360-DEGREE CIELAB POLAR GAMUT OOD DETECTOR
+        # Catches foreign chromatic stains/pigments of ANY hue (red, orange, yellow,
+        # lime, green, emerald/teal, cyan, blue, purple, magenta/pink) even inside the
+        # perspective/pitch blind ring (ret_fg \ ref_fg_warped), while protecting each
+        # vase's own natural glaze gamut via R_ref(theta) and rejecting smooth lighting
+        # casts & RemBG background protrusions via local ring contrast + body opening.
+        # =========================================================================
+        n_gamut_bins = 36
+        r_glob_gamut, r_dom_gamut = self._compute_reference_polar_gamut(ref_bgr, ref_fg, n_bins=n_gamut_bins)
+
+        r_lab_ood = cv2.cvtColor(ret_bgr_phot, cv2.COLOR_BGR2LAB).astype(np.float32)
+        p_lab_ood = cv2.cvtColor(ref_warped, cv2.COLOR_BGR2LAB).astype(np.float32)
+        da_ret_raw_ood = r_lab_ood[..., 1] - 128.0
+        db_ret_raw_ood = r_lab_ood[..., 2] - 128.0
+        da_ref_w_ood = p_lab_ood[..., 1] - 128.0
+        db_ref_w_ood = p_lab_ood[..., 2] - 128.0
+
+        if int(np.count_nonzero(valid_inspect_mask)) >= 200:
+            sh_a_ood = float(np.median(da_ret_raw_ood[valid_inspect_mask] - da_ref_w_ood[valid_inspect_mask]))
+            sh_b_ood = float(np.median(db_ret_raw_ood[valid_inspect_mask] - db_ref_w_ood[valid_inspect_mask]))
+            sh_norm_ood = float(np.hypot(sh_a_ood, sh_b_ood))
+            if sh_norm_ood > 12.0:
+                sh_a_ood *= 12.0 / sh_norm_ood
+                sh_b_ood *= 12.0 / sh_norm_ood
+        else:
+            sh_a_ood, sh_b_ood = 0.0, 0.0
+
+        da_ret_ood = da_ret_raw_ood - sh_a_ood
+        db_ret_ood = db_ret_raw_ood - sh_b_ood
+        C_ret_ood = np.hypot(da_ret_ood, db_ret_ood)
+        ang_ret_ood = (np.degrees(np.arctan2(db_ret_ood, da_ret_ood)) + 360.0) % 360.0
+        bin_ret_ood = np.floor(ang_ret_ood / (360.0 / float(n_gamut_bins))).astype(np.int32) % n_gamut_bins
+
+        C_ref_w_ood = np.hypot(da_ref_w_ood, db_ref_w_ood)
+        C_ref_loc_ood = cv2.dilate(C_ref_w_ood, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (31, 31)))
+        if alignment_method == "SILHOUETTE_FALLBACK":
+            R_eff_ood = r_glob_gamut[bin_ret_ood]
+        else:
+            R_eff_ood = np.where(
+                base_surface_s1,
+                np.maximum(r_dom_gamut[bin_ret_ood], C_ref_loc_ood),
+                r_glob_gamut[bin_ret_ood],
+            )
+        dC_ood_map = np.maximum(0.0, C_ret_ood - R_eff_ood)
+
+        # Scale-adaptive morphological opening shears off protruding RemBG background jars/desk clutter
+        # while keeping the entire true vase body (including narrow bottle necks and upper egg dome).
+        _, _, w_fg_ood, h_fg_ood = cv2.boundingRect(ret_fg)
+        k_open_ood = int(np.clip(round(0.14 * float(min(w_fg_ood, h_fg_ood))), 41, 111)) | 1
+        ret_fg_body_ood = cv2.morphologyEx(
+            (ret_fg > 0).astype(np.uint8) * 255,
+            cv2.MORPH_OPEN,
+            cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k_open_ood, k_open_ood)),
+        )
+        ret_body_er21_ood = cv2.erode(
+            ret_fg_body_ood,
+            cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (21, 21)),
+        ) > 0
+        dist_body_fg_ood = cv2.distanceTransform((ret_fg_body_ood > 0).astype(np.uint8), cv2.DIST_L2, 5)
+
+        ys_ret_ood = np.where(ret_fg > 0)[0]
+        bottom_limit_ood = bottom_limit
+        if len(ys_ret_ood) > 0:
+            ret_bot_cut_ood = int(ys_ret_ood.max() - 0.05 * max(10, ys_ret_ood.max() - ys_ret_ood.min()))
+            bottom_limit_ood = min(bottom_limit_ood, ret_bot_cut_ood)
+
+        surf_ood = (
+            (base_surface_s1 | ((dist_from_valid_s1 <= 125.0) & ret_body_er21_ood))
+            & (~is_stand)
+            & (y_coords <= bottom_limit_ood)
+        )
+        if ret_ignore_mask is not None:
+            surf_ood = surf_ood & (ret_ignore_mask == 0)
+
+        ood_seed = (
+            surf_ood
+            & (dC_ood_map >= 15.0)
+            & (hsv_ret_s1[..., 1] >= 55)
+            & (r_lab_ood[..., 0] < 245.0)
+        )
+        ood_closed = cv2.morphologyEx(
+            ood_seed.astype(np.uint8) * 255,
+            cv2.MORPH_CLOSE,
+            cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (7, 7)),
+        )
+        cnts_ood, _ = cv2.findContours(ood_closed, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+        k_ring_out_ood = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (39, 39))
+        k_ring_in_ood = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (11, 11))
+
+        for c_ood in cnts_ood:
+            a_ood = float(cv2.contourArea(c_ood))
+            x_o, y_o, w_o, h_o = cv2.boundingRect(c_ood)
+            if a_ood < 120.0 or max(w_o, h_o) < 14:
+                continue
+
+            # Skip if already covered by Branch 1A (Stream 1 red/blue/cyan)
+            dup_s1a = False
+            for (sx, sy, sw, sh, _, _, _) in stream1_boxes:
+                xi1, yi1 = max(x_o, sx), max(y_o, sy)
+                xi2, yi2 = min(x_o + w_o, sx + sw), min(y_o + h_o, sy + sh)
+                if xi2 > xi1 and yi2 > yi1:
+                    inter_o = float((xi2 - xi1) * (yi2 - yi1))
+                    if inter_o >= 0.20 * min(float(w_o * h_o), float(sw * sh)):
+                        dup_s1a = True
+                        break
+            if dup_s1a:
+                continue
+
+            cm_ood = np.zeros((h_o, w_o), dtype=np.uint8)
+            cv2.drawContours(cm_ood, [c_ood - np.array([x_o, y_o])], -1, 255, -1)
+            mb_ood = cm_ood > 0
+            act_ood = mb_ood & ood_seed[y_o:y_o + h_o, x_o:x_o + w_o]
+            if int(np.count_nonzero(act_ood)) < 60:
+                continue
+
+            mean_L_ood = float(np.mean(r_lab_ood[..., 0][y_o:y_o + h_o, x_o:x_o + w_o][act_ood]))
+            # Reject tiny bright incandescent bulb through-glaze hotspots on translucent lamp vases
+            if a_ood < 250.0 and mean_L_ood >= 210.0:
+                continue
+
+            p90_dC_ood = float(np.percentile(dC_ood_map[y_o:y_o + h_o, x_o:x_o + w_o][act_ood], 90))
+            p90_S_ood = float(np.percentile(hsv_ret_s1[..., 1][y_o:y_o + h_o, x_o:x_o + w_o][act_ood], 90))
+            max_dist_body = float(np.max(dist_body_fg_ood[y_o:y_o + h_o, x_o:x_o + w_o][act_ood]))
+            body_ov_frac = float(np.mean(ret_body_er21_ood[y_o:y_o + h_o, x_o:x_o + w_o][act_ood]))
+            in_core_ood = bool(np.any(base_surface_s1[y_o:y_o + h_o, x_o:x_o + w_o][mb_ood]))
+
+            # Annular local chromatic contrast & vase-body perimeter enclosure
+            pad_o = 40
+            rx0, ry0 = max(0, x_o - pad_o), max(0, y_o - pad_o)
+            rx1, ry1 = min(w_r, x_o + w_o + pad_o), min(h_r, y_o + h_o + pad_o)
+            full_cm_o = np.zeros((ry1 - ry0, rx1 - rx0), dtype=np.uint8)
+            full_cm_o[y_o - ry0:y_o - ry0 + h_o, x_o - rx0:x_o - rx0 + w_o] = cm_ood
+            annulus_all = (
+                (cv2.dilate(full_cm_o, k_ring_out_ood) > 0)
+                & (cv2.dilate(full_cm_o, k_ring_in_ood) == 0)
+            )
+            ring_valid_o = annulus_all & ret_body_er21_ood[ry0:ry1, rx0:rx1] & (~is_stand[ry0:ry1, rx0:rx1])
+            n_ann_all = max(1, int(np.count_nonzero(annulus_all)))
+            n_ring_val = int(np.count_nonzero(ring_valid_o))
+            ring_body_frac = float(n_ring_val) / float(n_ann_all)
+
+            in_a_o = float(np.median(da_ret_ood[y_o:y_o + h_o, x_o:x_o + w_o][act_ood]))
+            in_b_o = float(np.median(db_ret_ood[y_o:y_o + h_o, x_o:x_o + w_o][act_ood]))
+            if n_ring_val >= 30:
+                rg_a_o = float(np.median(da_ret_ood[ry0:ry1, rx0:rx1][ring_valid_o]))
+                rg_b_o = float(np.median(db_ret_ood[ry0:ry1, rx0:rx1][ring_valid_o]))
+            else:
+                rg_a_o, rg_b_o = 0.0, 0.0
+            dC_ring_ood = float(np.hypot(in_a_o - rg_a_o, in_b_o - rg_b_o))
+
+            if in_core_ood:
+                passed_ood = (
+                    p90_dC_ood >= 18.0
+                    and dC_ring_ood >= 16.0
+                    and p90_S_ood >= 65.0
+                    and max_dist_body >= 20.0
+                    and (bool(np.all(base_surface_s1[y_o:y_o + h_o, x_o:x_o + w_o][act_ood])) or ring_body_frac >= 0.45)
+                )
+            else:
+                # Pure blind-ring regime (ret_fg_body \ common_vase): strict vase-body enclosure
+                # guarantees protruding RemBG background objects are rejected while real dome/shoulder stains pass.
+                passed_ood = (
+                    a_ood >= 250.0
+                    and max(w_o, h_o) >= 18
+                    and max_dist_body >= 35.0
+                    and body_ov_frac >= 0.85
+                    and ring_body_frac >= 0.70
+                    and p90_dC_ood >= 22.0
+                    and dC_ring_ood >= 20.0
+                    and p90_S_ood >= 80.0
+                )
+
+            if not passed_ood:
+                continue
+
+            confirmed_score[y_o:y_o + h_o, x_o:x_o + w_o][mb_ood] = np.maximum(
+                confirmed_score[y_o:y_o + h_o, x_o:x_o + w_o][mb_ood], 0.95
+            )
+            aspect_o = max(w_o, h_o) / float(max(1, min(w_o, h_o)))
+            cy_o = int(np.clip(y_o + h_o / 2.0, 0, h_r - 1))
+            cx_o = x_o + w_o / 2.0
+            row_pts_o = np.where(ret_fg[cy_o] > 0)[0]
+            if len(row_pts_o) > 5:
+                xl_o, xr_o = float(row_pts_o[0]), float(row_pts_o[-1])
+                x_norm_o = float(np.clip((cx_o - xl_o) / max(10.0, xr_o - xl_o), 0.0, 1.0))
+            else:
+                x_norm_o = float(np.clip(cx_o / float(w_r), 0.0, 1.0))
+            if len(ys_ret_ood) > 0:
+                y_top_o = float(ys_ret_ood.min())
+                h_vase_o = float(max(10, ys_ret_ood.max() - ys_ret_ood.min()))
+                y_norm_o = float(np.clip((cy_o - y_top_o) / h_vase_o, 0.0, 1.0))
+                h_norm_o = float(h_o / h_vase_o)
+            else:
+                y_norm_o = float(cy_o / float(h_r))
+                h_norm_o = float(h_o / float(h_r))
+
+            is_ribbon_o = (
+                a_ood >= 3500.0
+                and max(w_o, h_o) >= 140
+                and (aspect_o >= 1.6 or y_norm_o <= 0.25)
+                and (p90_S_ood / 255.0) >= 0.30
+            )
+            if is_ribbon_o:
+                cat_o = "ribbon"
+                conf_o = 0.96
+                label_o = f"RIBBON ({int(conf_o * 100)}%)"
+            else:
+                cat_o = "stain"
+                conf_o = 0.94
+                label_o = f"STAIN ({int(conf_o * 100)}%)"
+
+            total_damaged_pixels += a_ood
+            stream1_boxes.append((x_o, y_o, w_o, h_o, cat_o, False, len(defect_items)))
+            defect_items.append({
+                "category": cat_o,
+                "label": label_o,
+                "bbox": [int(x_o), int(y_o), int(w_o), int(h_o)],
+                "area_pixels": float(a_ood),
+                "x_norm": round(x_norm_o, 4),
+                "y_norm": round(y_norm_o, 4),
+                "h_norm": round(h_norm_o, 4),
+                "source": "STREAM_CHROMATIC_GAMUT_OOD",
+                "_contours": [c_ood]
+            })
 
 
 
