@@ -33,6 +33,8 @@ for d in [DATA_DIR, PROFILES_DIR, REFERENCE_IMAGES_DIR, GHOST_IMAGES_DIR, MODELS
 SERVER_HOST = os.environ.get("SERVER_HOST", "0.0.0.0")
 SERVER_PORT = int(os.environ.get("SERVER_PORT", 8000))
 SHOP_FRONTEND_URL = os.environ.get("SHOP_FRONTEND_URL", "https://gomsuhuunhat.io.vn").rstrip("/")
+SHOP_API_BASE_URL = os.environ.get("SHOP_API_BASE_URL", "").strip().rstrip("/")
+AI_SERVICE_KEY = os.environ.get("AI_SERVICE_KEY", "module4_secret").strip()
 
 # --- Cloudinary Credentials ---
 CLOUDINARY_CLOUD_NAME = os.environ.get("CLOUDINARY_CLOUD_NAME", "velll47x")

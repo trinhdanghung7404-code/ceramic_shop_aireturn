@@ -37,7 +37,7 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
 from config import (
-    SERVER_HOST, SERVER_PORT, SHOP_FRONTEND_URL,
+    SERVER_HOST, SERVER_PORT, SHOP_FRONTEND_URL, SHOP_API_BASE_URL, AI_SERVICE_KEY,
     CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY, CLOUDINARY_API_SECRET,
     DATA_DIR, REFERENCE_IMAGES_DIR, PROFILES_DIR, GHOST_IMAGES_DIR,
     TEMPLATES_DIR, UPLOADS_DIR, CLOUDFLARED_BIN,
@@ -573,66 +573,113 @@ def _save_session_disk(session_id: str, session: Dict[str, Any]):
     except Exception as e:
         print(f"[WARN] Không thể ghi session.json cho {session_id}: {e}")
 
+def _build_shop_ai_payload(session_id: str, results: Dict[str, Any], session: Dict[str, Any]) -> Dict[str, Any]:
+    """Chuẩn hóa payload giám định AI gửi sang return-service và trả cho frontend."""
+    view_results = {v: results.get(v) for v in VIEWS if isinstance(results.get(v), dict)}
+    is_damaged = bool(results.get("is_damaged", any(v.get("is_damaged", False) for v in view_results.values())))
+    max_pct = float(results.get("damage_percentage") or max([v.get("damage_percentage", 0.0) for v in view_results.values()] or [0.0]))
+    score = round(min(max(max_pct / 100.0, 0.0), 1.0), 4)
+
+    categories = set()
+    all_defects = []
+    for view_name, r in view_results.items():
+        for d in r.get("defects", []):
+            cat = str(d.get("category", "CRACK")).upper()
+            categories.add(cat)
+            d_copy = dict(d)
+            d_copy["view"] = view_name
+            all_defects.append(d_copy)
+
+    defect_type = ", ".join(sorted(categories)) if categories else ("DEFECTIVE" if is_damaged else "INTACT")
+
+    views_info = session.get("views", {})
+    captured_imgs = {
+        "truoc": views_info.get("front", {}).get("url") or views_info.get("truoc", {}).get("url") or f"/uploads/{session_id}/front.jpg",
+        "sau": views_info.get("back", {}).get("url") or views_info.get("sau", {}).get("url") or f"/uploads/{session_id}/back.jpg",
+        "trai": views_info.get("left", {}).get("url") or views_info.get("trai", {}).get("url") or f"/uploads/{session_id}/left.jpg",
+        "phai": views_info.get("right", {}).get("url") or views_info.get("phai", {}).get("url") or f"/uploads/{session_id}/right.jpg",
+    }
+
+    result_imgs = {}
+    for k, v in view_results.items():
+        if v.get("result_image_url"):
+            result_imgs[k] = v.get("result_image_url")
+        if v.get("annotated_image_url"):
+            result_imgs[f"annotated_{k}"] = v.get("annotated_image_url")
+
+    return {
+        "captureSessionId": session_id,
+        "capturedImages": captured_imgs,
+        "aiDetectedDamage": is_damaged,
+        "aiDamageScore": score,
+        "aiDefectType": defect_type,
+        "customerAgreedWithAi": True,
+        "defectDetails": all_defects,
+        "resultImages": result_imgs,
+    }
+
+
 def _trigger_shop_webhook(session_id: str, return_id: str, results: Dict[str, Any], session: Dict[str, Any]):
-    """Gửi Webhook callback sang ceramic_shop_server (cổng 5000) để cập nhật PostgreSQL."""
-    try:
-        import urllib.request
-        import json
+    """Gửi Webhook callback sang Shop API Gateway (ưu tiên SHOP_API_BASE_URL, tự fallback local -> production)."""
+    import urllib.request
+    import urllib.error
+    import json
 
-        is_damaged = any(v.get("is_damaged", False) for v in results.values() if isinstance(v, dict))
-        max_pct = max([v.get("damage_percentage", 0.0) for v in results.values() if isinstance(v, dict)] or [0.0])
-        score = round(min(max(max_pct / 100.0, 0.0), 1.0), 4)
+    payload = _build_shop_ai_payload(session_id, results, session)
+    body_bytes = json.dumps(payload).encode("utf-8")
 
-        categories = set()
-        all_defects = []
-        for view_name, r in results.items():
-            if isinstance(r, dict):
-                for d in r.get("defects", []):
-                    cat = d.get("category", "CRACK").upper()
-                    categories.add(cat)
-                    d_copy = dict(d)
-                    d_copy["view"] = view_name
-                    all_defects.append(d_copy)
+    # Xây dựng danh sách đích: nếu set SHOP_API_BASE_URL dùng đúng URL đó; ngược lại thử localhost:5000 rồi fallback production
+    if SHOP_API_BASE_URL:
+        targets = [(SHOP_API_BASE_URL, 15)]
+    else:
+        targets = [
+            ("http://localhost:5000", 4),
+            (SHOP_FRONTEND_URL, 15),
+        ]
 
-        defect_type = ", ".join(sorted(categories)) if categories else ("DEFECTIVE" if is_damaged else "INTACT")
+    last_err = None
+    for base_url, timeout_sec in targets:
+        shop_url = f"{base_url.rstrip('/')}/api/v1/returns/{return_id}/ai-inspection"
+        for attempt in range(2):
+            try:
+                req = urllib.request.Request(
+                    shop_url,
+                    data=body_bytes,
+                    headers={
+                        "Content-Type": "application/json",
+                        "x-ai-service-key": AI_SERVICE_KEY,
+                        "User-Agent": "Module4-AIReturn/2.0",
+                    },
+                    method="POST",
+                )
+                with urllib.request.urlopen(req, timeout=timeout_sec) as resp:
+                    print(f"[WEBHOOK] Đã đồng bộ kết quả AI sang {shop_url}: Status {resp.status}")
+                    session["webhook_synced"] = True
+                    session["webhook_error"] = None
+                    _save_session_disk(session_id, session)
+                    return True
+            except urllib.error.HTTPError as he:
+                err_body = ""
+                try:
+                    err_body = he.read().decode("utf-8", errors="ignore")[:200]
+                except Exception:
+                    pass
+                # 400 do đã nộp trước đó (idempotent) hoặc 404 không thuộc môi trường này -> không cần retry cùng host
+                last_err = f"HTTP {he.code} at {shop_url}: {err_body}"
+                print(f"[WEBHOOK WARN] {last_err}")
+                if he.code in (400, 401, 403, 404):
+                    break
+            except Exception as ex:
+                last_err = f"{shop_url}: {ex}"
+                print(f"[WEBHOOK WARN] Attempt {attempt + 1} failed for {last_err}")
+                if attempt == 0 and "localhost" not in base_url:
+                    time.sleep(1.0)
 
-        views_info = session.get("views", {})
-        captured_imgs = {
-            "truoc": views_info.get("front", {}).get("url") or views_info.get("truoc", {}).get("url") or f"/uploads/{session_id}/front.jpg",
-            "sau": views_info.get("back", {}).get("url") or views_info.get("sau", {}).get("url") or f"/uploads/{session_id}/back.jpg",
-            "trai": views_info.get("left", {}).get("url") or views_info.get("trai", {}).get("url") or f"/uploads/{session_id}/left.jpg",
-            "phai": views_info.get("right", {}).get("url") or views_info.get("phai", {}).get("url") or f"/uploads/{session_id}/right.jpg",
-        }
-
-        result_imgs = {
-            k: v.get("result_image_url") for k, v in results.items() if isinstance(v, dict)
-        }
-
-        payload = {
-            "captureSessionId": session_id,
-            "capturedImages": captured_imgs,
-            "aiDetectedDamage": is_damaged,
-            "aiDamageScore": score,
-            "aiDefectType": defect_type,
-            "customerAgreedWithAi": True,
-            "defectDetails": all_defects,
-            "resultImages": result_imgs,
-        }
-
-        shop_url = f"http://localhost:5000/api/v1/returns/{return_id}/ai-inspection"
-        req = urllib.request.Request(
-            shop_url,
-            data=json.dumps(payload).encode("utf-8"),
-            headers={
-                "Content-Type": "application/json",
-                "x-ai-service-key": "module4_secret"
-            },
-            method="POST"
-        )
-        with urllib.request.urlopen(req, timeout=10) as resp:
-            print(f"[WEBHOOK] Đã đồng bộ kết quả AI sang Shop Server ({return_id}): Status {resp.status}")
-    except Exception as ex:
-        print(f"[WEBHOOK ERROR] Không thể gửi webhook đồng bộ sang Shop Server: {ex}")
+    session["webhook_synced"] = False
+    session["webhook_error"] = str(last_err) if last_err else "Unknown webhook error"
+    _save_session_disk(session_id, session)
+    print(f"[WEBHOOK ERROR] Không thể gửi webhook đồng bộ sang Shop Server: {last_err}")
+    return False
 
 
 
@@ -696,12 +743,22 @@ def _get_or_recover_session(session_id: str) -> Optional[Dict[str, Any]]:
 
 @app.get("/api/session/{session_id}/status")
 async def session_status(session_id: str):
-    """Desktop polling kiểm tra tiến độ chụp."""
+    """Desktop polling kiểm tra tiến độ chụp & trả kết quả tóm tắt chi tiết cho trang khách hàng."""
     session = _get_or_recover_session(session_id)
     if not session:
         return JSONResponse({"error": "Session không tồn tại"}, status_code=404)
 
-    return {
+    detect_res = session.get("detect_results")
+    if not isinstance(detect_res, dict):
+        det_p = os.path.join(UPLOADS_DIR, session_id, "detect_meta.json")
+        if os.path.exists(det_p):
+            try:
+                with open(det_p, "r", encoding="utf-8") as df:
+                    detect_res = json.load(df)
+            except Exception:
+                detect_res = None
+
+    resp_data = {
         "status": session["status"],
         "product_id": session["product_id"],
         "return_id": session.get("return_id"),
@@ -711,7 +768,30 @@ async def session_status(session_id: str):
         "is_damaged": session.get("is_damaged"),
         "severity": session.get("severity"),
         "queue_size": inspection_queue.qsize(),
+        "webhook_synced": bool(session.get("webhook_synced", False)),
     }
+
+    if isinstance(detect_res, dict):
+        payload = _build_shop_ai_payload(session_id, detect_res, session)
+        annotated_imgs = {}
+        for v in VIEWS:
+            vr = detect_res.get(v)
+            if isinstance(vr, dict) and vr.get("annotated_image_url"):
+                annotated_imgs[v] = vr.get("annotated_image_url")
+        resp_data.update({
+            "is_damaged": payload["aiDetectedDamage"],
+            "damage_percentage": round(payload["aiDamageScore"] * 100.0, 2),
+            "ai_damage_score": payload["aiDamageScore"],
+            "defect_type": payload["aiDefectType"],
+            "total_defects": int(detect_res.get("total_defects", len(payload["defectDetails"]))),
+            "classification_summary": detect_res.get("classification_summary", payload["aiDefectType"]),
+            "defect_details": payload["defectDetails"],
+            "result_images": payload["resultImages"],
+            "annotated_images": annotated_imgs,
+            "captured_images": payload["capturedImages"],
+        })
+
+    return resp_data
 
 
 @app.get("/api/session/{session_id}/qr")
@@ -864,8 +944,53 @@ def _execute_detect_sync(session_id: str) -> Dict[str, Any]:
         for view in VIEWS:
             report = view_reports.get(view)
             if report:
-                res_img_name = os.path.basename(report.get("result_image", ""))
+                res_img_full = report.get("result_image", "")
+                res_img_name = os.path.basename(res_img_full)
                 res_img_url = f"/uploads/{session_id}/{res_img_name}" if res_img_name else None
+                ann_img_url = None
+
+                # Trích xuất ảnh đơn panel 3 (ảnh sản phẩm có khoanh/tô màu lỗi) và đồng bộ Cloudinary
+                if res_img_full and os.path.isfile(res_img_full):
+                    try:
+                        trip = cv2.imread(res_img_full)
+                        if trip is not None and trip.shape[1] >= 300:
+                            pw = trip.shape[1] // 3
+                            ann_panel = trip[:, pw * 2:]
+                            ann_name = f"{view}_annotated.jpg"
+                            ann_full = os.path.join(session_dir, ann_name)
+                            cv2.imwrite(ann_full, ann_panel, [int(cv2.IMWRITE_JPEG_QUALITY), 92])
+                            ann_img_url = f"/uploads/{session_id}/{ann_name}"
+                            if _cloudinary_ready:
+                                import cloudinary.uploader
+                                try:
+                                    up_ann = cloudinary.uploader.upload(
+                                        ann_full,
+                                        folder=f"damage_detection/{session_id}",
+                                        public_id=f"{view}_annotated",
+                                        overwrite=True,
+                                        resource_type="image",
+                                    )
+                                    if up_ann.get("secure_url"):
+                                        ann_img_url = up_ann["secure_url"]
+                                except Exception as ce_a:
+                                    print(f"[WARN] Cloudinary upload annotated {view} failed: {ce_a}")
+                        if _cloudinary_ready:
+                            import cloudinary.uploader
+                            try:
+                                up_res = cloudinary.uploader.upload(
+                                    res_img_full,
+                                    folder=f"damage_detection/{session_id}",
+                                    public_id=f"{view}_result",
+                                    overwrite=True,
+                                    resource_type="image",
+                                )
+                                if up_res.get("secure_url"):
+                                    res_img_url = up_res["secure_url"]
+                            except Exception as ce_r:
+                                print(f"[WARN] Cloudinary upload result {view} failed: {ce_r}")
+                    except Exception as ex_img:
+                        print(f"[WARN] Export annotated panel failed for {view}: {ex_img}")
+
                 view_res = {
                     "status": "ok",
                     "product_id": report.get("product_id"),
@@ -877,6 +1002,7 @@ def _execute_detect_sync(session_id: str) -> Dict[str, Any]:
                     "needs_review": report.get("needs_review", False),
                     "review_reason": report.get("review_reason", ""),
                     "result_image_url": res_img_url,
+                    "annotated_image_url": ann_img_url or res_img_url,
                     "side_by_side_url": res_img_url,
                     "defects": report.get("defects", []),
                 }
