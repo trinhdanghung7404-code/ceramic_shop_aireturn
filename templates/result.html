@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Forensic AI Inspection Report — {{ product_id }}</title>
+    <title>Báo Cáo Giám Định AI — {{ product_id }}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -539,40 +539,40 @@
 <div class="container">
 
     <header class="header">
-        <div class="header-eyebrow">Quality Assurance &amp; Legal Forensics</div>
-        <h1>Forensic AI Inspection Report</h1>
-        <div class="sub">Vase Profile: <b>{{ product_id }}</b> &bull; Raw Uncompressed Sensor Verification</div>
-        <div class="session-id">Session Token: {{ session_id }}</div>
+        <div class="header-eyebrow">Kiểm Định Chất Lượng &amp; Đối Chiếu Quang Học</div>
+        <h1>Báo Cáo Giám Định AI</h1>
+        <div class="sub">Hồ sơ sản phẩm: <b>{{ product_id }}</b> &bull; Đối chiếu từ ảnh cảm biến nguyên bản</div>
+        <div class="session-id">Mã phiên kiểm định: {{ session_id }}</div>
     </header>
 
     {% if pipeline_status in ['queued', 'preprocessing', 'inspecting'] %}
     <div class="processing-banner">
         <div class="processing-title">
-            Automated AI Analysis In Progress: {{ pipeline_step or "Preprocessing &amp; DINOv2 differential scan..." }}
+            Đang thực hiện giám định AI tự động: {{ pipeline_step or "Tiền xử lý &amp; quét vi sai DINOv2..." }}
         </div>
-        <div class="processing-desc">The inspection queue is executing. This report will automatically refresh upon completion.</div>
+        <div class="processing-desc">Hệ thống đang xử lý trong hàng đợi. Trang báo cáo sẽ tự động tải lại khi hoàn tất.</div>
     </div>
     <script>
         setTimeout(function() { window.location.reload(); }, 2500);
     </script>
     {% elif has_preprocessed and has_detected %}
     <div style="background: var(--status-success-bg); border: 1px solid var(--status-success-border); border-radius: 8px; padding: 12px 18px; text-align: center; margin-bottom: 20px; font-weight: 600; color: var(--status-success); font-size: 13px;">
-        AI verification pipeline completed: RemBG background isolation &amp; DINOv2 differential surface inspection.
+        Quy trình giám định AI đã hoàn tất: Tách nền tự động &amp; đối chiếu vi sai bề mặt DINOv2.
     </div>
     {% endif %}
 
     <div class="action-bar">
         <div class="action-info">
-            <b>Two-Tier Differential Verification Protocol (v2):</b><br>
-            Phase 1: Background segmentation (gray-40) and specular reflection mask.<br>
-            Phase 2: Two-layer defect head (Structural fissures + Chromatic glaze anomalies).
+            <b>Quy Trình Kiểm Định Vi Sai Hai Tầng (v2):</b><br>
+            Giai đoạn 1: Tách nền sản phẩm (nền xám-40) và khoanh vùng mặt nạ lóa sáng.<br>
+            Giai đoạn 2: Đầu phân loại khuyết tật 2 tầng (Vết nứt/mẻ cấu trúc + Vết ố/dị vật màu men).
         </div>
         <div style="display: flex; gap: 10px; flex-wrap: wrap;">
             <button id="prep-btn" class="btn-action-secondary" onclick="runPreprocessing()">
-                {% if has_preprocessed %}Rerun Preprocessing{% else %}Run Preprocessing &amp; Mask{% endif %}
+                {% if has_preprocessed %}Chạy Lại Tiền Xử Lý{% else %}Chạy Tiền Xử Lý &amp; Mặt Nạ{% endif %}
             </button>
             <button id="detect-btn" class="btn-action-primary" onclick="runDamageDetection()">
-                {% if has_detected %}Rerun AI Inspection{% else %}Run Reference AI Inspection{% endif %}
+                {% if has_detected %}Chạy Lại Giám Định AI{% else %}Chạy Giám Định AI Đối Chiếu{% endif %}
             </button>
         </div>
     </div>
@@ -581,22 +581,22 @@
     <div class="tester-toolbar">
         <div>
             <div class="tester-title">
-                <span>Quality Assurance Sandbox: Defect Simulation &amp; Stress Testing</span>
+                <span>Hộp Cát Kiểm Thử: Mô Phỏng Khuyết Tật &amp; Đánh Giá Độ Nhạy</span>
                 {% if is_simulated %}
-                    <span class="tag danger">FLAW INJECTED</span>
+                    <span class="tag danger">ĐÃ CẤY LỖI MÔ PHỎNG</span>
                 {% endif %}
             </div>
             <div class="tester-sub">
-                Inject calibrated synthetic flaws directly into frames to benchmark inspection sensitivity and localization accuracy.
+                Cấy trực tiếp khuyết tật mô phỏng đã hiệu chuẩn vào ảnh chụp để kiểm tra độ nhạy và độ chính xác định vị của AI.
             </div>
         </div>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-            <button class="btn-sim" onclick="runDefectSimulation('crack')">Inject Crack</button>
-            <button class="btn-sim" onclick="runDefectSimulation('stain')">Inject Stain</button>
-            <button class="btn-sim" onclick="runDefectSimulation('chip')">Inject Chip</button>
-            <button class="btn-sim" onclick="runDefectSimulation('random')">Inject Random Flaw</button>
+            <button class="btn-sim" onclick="runDefectSimulation('crack')">Cấy Vết Nứt</button>
+            <button class="btn-sim" onclick="runDefectSimulation('stain')">Cấy Vết Ố</button>
+            <button class="btn-sim" onclick="runDefectSimulation('chip')">Cấy Vết Mẻ</button>
+            <button class="btn-sim" onclick="runDefectSimulation('random')">Cấy Lỗi Ngẫu Nhiên</button>
             {% if is_simulated %}
-                <button class="btn-sim reset" onclick="runResetSimulation()">Reset to Original</button>
+                <button class="btn-sim reset" onclick="runResetSimulation()">Khôi Phục Ảnh Gốc</button>
             {% endif %}
         </div>
     </div>
@@ -606,71 +606,72 @@
     <!-- EXECUTIVE VERDICT CARD -->
     {% if inspection_summary and inspection_summary.verdict == 'INTACT' %}
         <div class="executive-card intact">
-            <h2 class="executive-title">INSPECTION VERDICT: RETURN APPROVED (INTACT)</h2>
+            <h2 class="executive-title">KẾT LUẬN GIÁM ĐỊNH: ĐỦ ĐIỀU KIỆN HOÀN TRẢ (NGUYÊN VẸN)</h2>
             <div class="executive-desc">
-                All 4 viewing angles show zero structural cracks, chips, or glaze degradation beyond calibrated manufacturing tolerances.
+                Cả 4 góc chụp đều không ghi nhận vết nứt cấu trúc, vết mẻ hay biến đổi màu men vượt ngưỡng dung sai tiêu chuẩn.
             </div>
             <div class="executive-tags">
-                <span class="tag success">0 Defects Detected</span>
-                <span class="tag success">Matched with Profile {{ product_id }}</span>
-                <span class="tag success">4/4 Angles Passed Calibration</span>
+                <span class="tag success">0 Khuyết Tật Phát Hiện</span>
+                <span class="tag success">Khớp Hồ Sơ Chuẩn {{ product_id }}</span>
+                <span class="tag success">4/4 Góc Đạt Hiệu Chuẩn</span>
             </div>
         </div>
     {% elif inspection_summary and inspection_summary.verdict == 'DEFECTIVE' %}
         <div class="executive-card defective">
-            <h2 class="executive-title">INSPECTION VERDICT: DEFECT DETECTED (REJECTED / CLAIM)</h2>
+            <h2 class="executive-title">KẾT LUẬN GIÁM ĐỊNH: PHÁT HIỆN KHUYẾT TẬT (TỪ CHỐI / KHIẾU NẠI)</h2>
             <div class="executive-desc">
-                Detected a total of <b>{{ inspection_summary.total_defects }}</b> flaw(s) across <b>{{ inspection_summary.damaged_views_count }}</b> angle(s). Escalated to claims settlement.
+                Phát hiện tổng cộng <b>{{ inspection_summary.total_defects }}</b> khuyết tật trên <b>{{ inspection_summary.damaged_views_count }}</b> góc chụp. Đã chuyển sang quy trình xử lý khiếu nại.
             </div>
             <div class="executive-tags">
-                <span class="tag danger">{{ inspection_summary.total_defects }} Anomalies Localized</span>
-                <span class="tag danger">{{ inspection_summary.damaged_views_count }}/4 Angles Damaged</span>
+                <span class="tag danger">{{ inspection_summary.total_defects }} Vùng Bất Thường Đã Định Vị</span>
+                <span class="tag danger">{{ inspection_summary.damaged_views_count }}/4 Góc Có Khuyết Tật</span>
                 {% if inspection_summary.dedup_pairs and inspection_summary.dedup_pairs|length > 0 %}
-                    <span class="tag info">{{ inspection_summary.dedup_pairs|length }} 3D Cross-View Merge(s)</span>
+                    <span class="tag info">{{ inspection_summary.dedup_pairs|length }} Cặp Khử Trùng Lặp Đa Góc 3D</span>
                 {% endif %}
-                <span class="tag warning">Warehouse Confirmation Pending</span>
+                <span class="tag warning">Chờ Xác Nhận Từ Xưởng</span>
             </div>
         </div>
     {% elif inspection_summary and inspection_summary.verdict == 'NEEDS_REVIEW' %}
         <div class="executive-card pending" style="border-left: 6px solid #e08c26;">
-            <h2 class="executive-title" style="color: #c97210;">INSPECTION VERDICT: NEEDS MANUAL REVIEW</h2>
+            <h2 class="executive-title" style="color: #c97210;">KẾT LUẬN GIÁM ĐỊNH: CẦN KIỂM TRA THỦ CÔNG</h2>
             <div class="executive-desc">
-                Quality Gate flagged potential alignment uncertainty, excessive glare, or occlusion. Human inspection verification required before decision.
+                Cổng chất lượng ghi nhận dấu hiệu lệch căn chỉnh, lóa sáng mạnh hoặc bị che khuất. Cần nhân viên kiểm tra trực tiếp trước khi ra quyết định.
             </div>
             <div class="executive-tags">
-                <span class="tag warning">Manual Review Required</span>
-                <span class="tag info">{{ inspection_summary.uploaded_count if inspection_summary else 4 }}/4 Views Inspected</span>
+                <span class="tag warning">Yêu Cầu Duyệt Thủ Công</span>
+                <span class="tag info">{{ inspection_summary.uploaded_count if inspection_summary else 4 }}/4 Góc Đã Kiểm Tra</span>
             </div>
         </div>
     {% else %}
         <div class="executive-card pending">
-            <h2 class="executive-title">4-ANGLE DATASET READY FOR INSPECTION</h2>
+            <h2 class="executive-title">BỘ ẢNH 4 GÓC ĐÃ SẴN SÀNG GIÁM ĐỊNH</h2>
             <div class="executive-desc">
-                Collected {{ inspection_summary.uploaded_count if inspection_summary else 4 }}/4 angles passing Level 1 Gate. Click <b>"Run Reference AI Inspection"</b> to run differential DINOv2 analysis.
+                Đã thu thập {{ inspection_summary.uploaded_count if inspection_summary else 4 }}/4 góc chụp vượt qua Cổng Chất Lượng Cấp 1. Nhấn <b>"Chạy Giám Định AI Đối Chiếu"</b> để phân tích vi sai DINOv2.
             </div>
             <div class="executive-tags">
-                <span class="tag info">{{ inspection_summary.uploaded_count if inspection_summary else 4 }}/4 Views Uploaded</span>
-                <span class="tag success">Gate Level 1: Sharpness &amp; Anti-Glare Passed</span>
+                <span class="tag info">{{ inspection_summary.uploaded_count if inspection_summary else 4 }}/4 Góc Đã Tải Lên</span>
+                <span class="tag success">Cổng Cấp 1: Đạt Độ Nét &amp; Chống Lóa</span>
             </div>
         </div>
     {% endif %}
 
     <div class="pairs-grid">
     {% for p in pairs %}
+        {% set sev_map = {'INTACT': 'Nguyên vẹn', 'MINOR_DAMAGE': 'Hư hỏng nhẹ', 'DEFECTIVE': 'Có khuyết tật', 'SEVERE_DAMAGE': 'Hư hỏng nặng'} %}
         {% if p.detect and p.detect.status == 'ok' %}
             {% if p.detect.is_damaged %}
                 {% set badge_cls = 'low' %}
-                {% set badge_text = p.detect.defect_count ~ ' defect(s)' %}
+                {% set badge_text = p.detect.defect_count ~ ' khuyết tật' %}
             {% else %}
                 {% set badge_cls = 'high' %}
-                {% set badge_text = '100% Intact' %}
+                {% set badge_text = '100% Nguyên vẹn' %}
             {% endif %}
         {% elif p.captured_url %}
             {% set badge_cls = 'high' %}
-            {% set badge_text = 'Angle Uploaded' %}
+            {% set badge_text = 'Đã tải lên' %}
         {% else %}
             {% set badge_cls = 'none' %}
-            {% set badge_text = 'Pending Upload' %}
+            {% set badge_text = 'Đang chờ chụp' %}
         {% endif %}
 
         <div class="pair-card">
@@ -681,19 +682,19 @@
 
             <div class="images-row">
                 <div class="img-cell">
-                    <span>Reference Standard (Profile)</span>
+                    <span>Ảnh Mẫu Chuẩn (Hồ Sơ Gốc)</span>
                     {% if p.ghost_url %}
-                        <img src="{{ p.ghost_url }}" alt="Standard {{ p.label }}" loading="lazy">
+                        <img src="{{ p.ghost_url }}" alt="Mẫu chuẩn {{ p.label }}" loading="lazy">
                     {% else %}
-                        <div class="img-missing">Reference Missing</div>
+                        <div class="img-missing">Thiếu ảnh mẫu</div>
                     {% endif %}
                 </div>
                 <div class="img-cell">
-                    <span>Customer Uploaded (Raw Sensor)</span>
+                    <span>Ảnh Khách Hàng Chụp (Gốc)</span>
                     {% if p.captured_url %}
-                        <img src="{{ p.captured_url }}" alt="Capture {{ p.label }}" loading="lazy">
+                        <img src="{{ p.captured_url }}" alt="Ảnh chụp {{ p.label }}" loading="lazy">
                     {% else %}
-                        <div class="img-missing">Awaiting Capture</div>
+                        <div class="img-missing">Đang chờ chụp</div>
                     {% endif %}
                 </div>
             </div>
@@ -701,31 +702,31 @@
             {% if p.prep and p.prep.status == 'ok' %}
             <div class="prep-section">
                 <div class="prep-header">
-                    <div class="prep-title">Preprocessing &amp; Specular Analysis (Phase 1 &amp; Phase 2)</div>
+                    <div class="prep-title">Tiền Xử Lý &amp; Phân Tích Lóa Sáng (Giai Đoạn 1 &amp; 2)</div>
                     {% if p.prep.should_reshoot %}
-                        <div class="badge-pill low">Glare: {{ p.prep.ignore_ratio }}% (High Reflection)</div>
+                        <div class="badge-pill low">Độ lóa: {{ p.prep.ignore_ratio }}% (Phản quang cao)</div>
                     {% else %}
-                        <div class="badge-pill high">Glare: {{ p.prep.ignore_ratio }}% (Within Tolerance)</div>
+                        <div class="badge-pill high">Độ lóa: {{ p.prep.ignore_ratio }}% (Trong ngưỡng cho phép)</div>
                     {% endif %}
                 </div>
                 <div class="prep-grid">
                     <div class="prep-card">
                         <a href="{{ p.prep.processed_url }}" target="_blank">
-                            <img src="{{ p.prep.processed_url }}?t={{ session_id }}" alt="Segmented Canvas" loading="lazy">
+                            <img src="{{ p.prep.processed_url }}?t={{ session_id }}" alt="Ảnh đã tách nền" loading="lazy">
                         </a>
-                        <span>Isolated Contour (Gray 40)</span>
+                        <span>Tách Nền Chuẩn (Xám 40)</span>
                     </div>
                     <div class="prep-card">
                         <a href="{{ p.prep.ignore_mask_url }}" target="_blank">
-                            <img src="{{ p.prep.ignore_mask_url }}?t={{ session_id }}" alt="Ignore Mask" loading="lazy">
+                            <img src="{{ p.prep.ignore_mask_url }}?t={{ session_id }}" alt="Mặt nạ bỏ qua" loading="lazy">
                         </a>
-                        <span>Specular &amp; Saturation Mask</span>
+                        <span>Mặt Nạ Lóa &amp; Bão Hòa</span>
                     </div>
                     <div class="prep-card">
                         <a href="{{ p.prep.overlay_contour_url }}" target="_blank">
-                            <img src="{{ p.prep.overlay_contour_url }}?t={{ session_id }}" alt="Overlay Contour" loading="lazy">
+                            <img src="{{ p.prep.overlay_contour_url }}?t={{ session_id }}" alt="Lớp phủ vùng lóa" loading="lazy">
                         </a>
-                        <span>Glare Region Overlay</span>
+                        <span>Lớp Phủ Vùng Lóa Sáng</span>
                     </div>
                 </div>
             </div>
@@ -734,35 +735,35 @@
             {% if p.detect and p.detect.status == 'ok' %}
             <div class="detect-section">
                 <div class="detect-header">
-                    <div class="detect-title">Reference-Guided Differential Examination</div>
+                    <div class="detect-title">Kiểm Định Vi Sai Đối Chiếu Mẫu Chuẩn</div>
                     {% if p.detect.is_damaged %}
-                        <div class="badge-pill low">{{ p.detect.severity }}: {{ p.detect.defect_count }} flaw(s) ({{ p.detect.damage_percentage }}% surface)</div>
+                        <div class="badge-pill low">{{ sev_map.get(p.detect.severity, p.detect.severity) }}: {{ p.detect.defect_count }} lỗi ({{ p.detect.damage_percentage }}% bề mặt)</div>
                     {% else %}
-                        <div class="badge-pill high">Surface Verified Intact (0 defects)</div>
+                        <div class="badge-pill high">Bề Mặt Nguyên Vẹn (0 lỗi)</div>
                     {% endif %}
                 </div>
 
                 <div class="detect-metrics">
-                    <div>Reference Profile: <b>{{ p.detect.product_id or product_id }}</b></div>
-                    <div>Condition Verdict: <b style="color: {{ 'var(--status-danger)' if p.detect.is_damaged else 'var(--status-success)' }};">{{ p.detect.severity }}</b></div>
-                    <div>Flaw Count: <b style="color: {{ 'var(--status-danger)' if p.detect.is_damaged else 'var(--status-success)' }};">{{ p.detect.defect_count }}</b></div>
-                    <div>Damage Ratio: <b>{{ p.detect.damage_percentage }}%</b></div>
+                    <div>Hồ sơ đối chiếu: <b>{{ p.detect.product_id or product_id }}</b></div>
+                    <div>Tình trạng: <b style="color: {{ 'var(--status-danger)' if p.detect.is_damaged else 'var(--status-success)' }};">{{ sev_map.get(p.detect.severity, p.detect.severity) }}</b></div>
+                    <div>Số khuyết tật: <b style="color: {{ 'var(--status-danger)' if p.detect.is_damaged else 'var(--status-success)' }};">{{ p.detect.defect_count }}</b></div>
+                    <div>Tỷ lệ hư hại: <b>{{ p.detect.damage_percentage }}%</b></div>
                 </div>
 
                 {% if p.detect.result_image_url %}
                 <div style="text-align:center; margin-top: 14px;">
                     <div class="detect-triplet-title">
-                        3-Panel Forensic Comparison: 1. Customer Raw | 2. Color Difference (&Delta;E) | 3. Annotated Flaw Bounding Boxes
+                        Đối Chiếu 3 Khung Hình: 1. Ảnh Khách Chụp | 2. Bản Đồ Sai Lệch Màu (&Delta;E) | 3. Khoanh Vùng Khuyết Tật
                     </div>
                     <a href="{{ p.detect.result_image_url }}" target="_blank">
-                        <img class="detect-side-img" src="{{ p.detect.result_image_url }}?t={{ session_id }}" alt="Forensic Inspection Result" loading="lazy">
+                        <img class="detect-side-img" src="{{ p.detect.result_image_url }}?t={{ session_id }}" alt="Kết quả giám định AI" loading="lazy">
                     </a>
                 </div>
                 {% endif %}
 
                 {% if p.detect.defects and p.detect.defects | length > 0 %}
                 <div class="defects-list-title">
-                    Detailed Localization of {{ p.detect.defects | length }} Detected Anomaly Region(s):
+                    Chi Tiết Định Vị {{ p.detect.defects | length }} Vùng Bất Thường Phát Hiện Được:
                 </div>
                 <div style="display:flex; flex-direction:column; gap:6px; margin-top:6px;">
                     {% for d in p.detect.defects %}
@@ -772,7 +773,7 @@
                                 #{{ loop.index }}. {{ d.label }}
                             </span>
                             <span style="color:var(--text-muted); margin-left:8px;">
-                                (BBox X={{ d.bbox[0] }}, Y={{ d.bbox[1] }}, W={{ d.bbox[2] }}, H={{ d.bbox[3] }})
+                                (Khung X={{ d.bbox[0] }}, Y={{ d.bbox[1] }}, Rộng={{ d.bbox[2] }}, Cao={{ d.bbox[3] }})
                             </span>
                         </div>
                         <div style="color:var(--text-heading); font-weight:600; font-family: monospace;">
@@ -786,17 +787,17 @@
             {% elif p.detect and p.detect.status == 'error' %}
             <div class="detect-section" style="border-left: 3px solid var(--status-danger);">
                 <div class="detect-header">
-                    <div class="detect-title">Defect Inspection</div>
+                    <div class="detect-title">Kiểm Định Khuyết Tật</div>
                     <div class="badge-pill low">{{ p.detect.message }}</div>
                 </div>
-                <div style="font-size: 12px; color: var(--text-muted); padding: 4px 0;">Please click "Run Reference AI Inspection" above to re-execute.</div>
+                <div style="font-size: 12px; color: var(--text-muted); padding: 4px 0;">Vui lòng nhấn "Chạy Giám Định AI Đối Chiếu" ở phía trên để thực hiện lại.</div>
             </div>
             {% endif %}
 
             {% if p.similarity is not none %}
             <div class="quality-gate-footer">
-                <span>Gate Level 1: <b style="color: var(--brand-terracotta);">Passed</b></span>
-                <span>Contour &amp; Glaze Alignment: <b style="color: var(--status-success);">{{ (p.similarity * 100) | round(1) }}%</b></span>
+                <span>Cổng Chất Lượng Cấp 1: <b style="color: var(--brand-terracotta);">Đạt</b></span>
+                <span>Độ Khớp Biên Dạng &amp; Men: <b style="color: var(--status-success);">{{ (p.similarity * 100) | round(1) }}%</b></span>
             </div>
             {% endif %}
         </div>
@@ -804,11 +805,11 @@
     </div>
 
     <div class="forensic-note-card">
-        <strong>Forensic Integrity &amp; Evidence Assurance Protocol:</strong>
-        &bull; <b>Zero Warping Principle:</b> Customer uploaded photographs are preserved 100% in their native camera sensor fidelity without artificial warping or interpolation artifacts.<br>
-        &bull; <b>Optical Ghost Silhouette:</b> Guides the user in physical space to establish correct perspective and focal distance prior to shutter actuation, eliminating geometric perspective skew.<br>
-        &bull; <b>Specular Reflection Filtering:</b> Specular highlights and saturated reflections are isolated into ignore masks to prevent false-positive anomaly detections on glossy ceramic glazes.<br>
-        &bull; <b>Two-Layer Differential Architecture:</b> Integrates foundation vision embeddings (DINOv2) with CIELAB colorimetric disparity analysis to deliver transparent, auditable evidence for claims resolution.
+        <strong>Nguyên Tắc Bảo Toàn Chứng Cứ &amp; Minh Bạch Giám Định:</strong>
+        &bull; <b>Nguyên tắc Bảo toàn Ảnh gốc:</b> Ảnh do khách hàng chụp được lưu giữ nguyên vẹn độ trung thực từ cảm biến camera, không chỉnh sửa sai lệch dữ liệu gốc.<br>
+        &bull; <b>Khung Bóng Mờ Quang Học:</b> Hướng dẫn người dùng căn chỉnh đúng góc nhìn và khoảng cách ngay trước khi bấm chụp, giảm thiểu tối đa méo phối cảnh.<br>
+        &bull; <b>Lọc Phản Quang Men Bóng:</b> Các đốm lóa sáng và vùng cháy sáng được tự động khoanh vào mặt nạ bỏ qua nhằm hạn chế báo giả trên bề mặt men sứ bóng.<br>
+        &bull; <b>Kiến Trúc Vi Sai Hai Tầng:</b> Kết hợp đặc trưng thị giác nền tảng (DINOv2) với phân tích sai lệch màu CIELAB mang lại bằng chứng trực quan, minh bạch cho quy trình xử lý đổi trả.
     </div>
 
 </div>
@@ -818,25 +819,25 @@ async function runPreprocessing() {
     const btn = document.getElementById('prep-btn');
     const status = document.getElementById('prep-status');
     btn.disabled = true;
-    btn.textContent = 'Processing...';
+    btn.textContent = 'Đang xử lý...';
     status.style.display = 'block';
-    status.innerHTML = 'Executing preprocessing pipeline: Background isolation (gray-40), bounding crop, and specular reflection masking...';
+    status.innerHTML = 'Đang chạy tiền xử lý: Tách nền sản phẩm (xám-40), cắt khung và tạo mặt nạ lọc lóa sáng...';
 
     try {
         const res = await fetch('/api/session/{{ session_id }}/preprocess', { method: 'POST' });
         const data = await res.json();
         if (data.status === 'ok') {
-            status.innerHTML = 'Preprocessing completed. Refreshing inspection report...';
+            status.innerHTML = 'Tiền xử lý hoàn tất. Đang tải lại báo cáo...';
             setTimeout(() => { window.location.reload(); }, 800);
         } else {
-            status.innerHTML = 'Error: ' + (data.error || 'Preprocessing failed');
+            status.innerHTML = 'Lỗi: ' + (data.error || 'Tiền xử lý thất bại');
             btn.disabled = false;
-            btn.textContent = 'Run Preprocessing & Mask';
+            btn.textContent = 'Chạy Tiền Xử Lý & Mặt Nạ';
         }
     } catch (e) {
-        status.innerHTML = 'Connection error: ' + e.message;
+        status.innerHTML = 'Lỗi kết nối: ' + e.message;
         btn.disabled = false;
-        btn.textContent = 'Run Preprocessing & Mask';
+        btn.textContent = 'Chạy Tiền Xử Lý & Mặt Nạ';
     }
 }
 
@@ -844,9 +845,9 @@ async function runDamageDetection() {
     const btn = document.getElementById('detect-btn');
     const status = document.getElementById('prep-status');
     btn.disabled = true;
-    btn.textContent = 'Inspecting...';
+    btn.textContent = 'Đang giám định...';
     status.style.display = 'block';
-    status.innerHTML = 'Executing reference-guided differential inspection (DINOv2 + CIELAB)...';
+    status.innerHTML = 'Đang thực hiện giám định vi sai đối chiếu mẫu chuẩn (DINOv2 + CIELAB)...';
 
     try {
         const res = await fetch('/api/session/{{ session_id }}/detect', { method: 'POST' });
@@ -855,27 +856,29 @@ async function runDamageDetection() {
         try {
             data = JSON.parse(text);
         } catch (err) {
-            throw new Error(`Invalid server response (status ${res.status}): ${text.slice(0, 100)}`);
+            throw new Error(`Phản hồi máy chủ không hợp lệ (mã ${res.status}): ${text.slice(0, 100)}`);
         }
         if (data.status === 'ok') {
-            status.innerHTML = 'Differential inspection complete. Reloading report...';
+            status.innerHTML = 'Giám định vi sai hoàn tất. Đang tải lại báo cáo...';
             setTimeout(() => { window.location.reload(); }, 800);
         } else {
-            status.innerHTML = 'Inspection Error: ' + (data.error || data.message || 'Inspection failed');
+            status.innerHTML = 'Lỗi giám định: ' + (data.error || data.message || 'Giám định thất bại');
             btn.disabled = false;
-            btn.textContent = 'Run Reference AI Inspection';
+            btn.textContent = 'Chạy Giám Định AI Đối Chiếu';
         }
     } catch (e) {
-        status.innerHTML = 'Connection error: ' + e.message;
+        status.innerHTML = 'Lỗi kết nối: ' + e.message;
         btn.disabled = false;
-        btn.textContent = 'Run Reference AI Inspection';
+        btn.textContent = 'Chạy Giám Định AI Đối Chiếu';
     }
 }
 
 async function runDefectSimulation(type) {
     const status = document.getElementById('prep-status');
+    const typeVi = { crack: 'VẾT NỨT', stain: 'VẾT Ố', chip: 'VẾT MẺ', random: 'NGẪU NHIÊN' };
+    const viewVi = { front: 'Mặt trước', back: 'Mặt sau', left: 'Mặt trái', right: 'Mặt phải' };
     status.style.display = 'block';
-    status.innerHTML = 'Injecting synthetic flaw (' + type.toUpperCase() + ') and executing differential inspection...';
+    status.innerHTML = 'Đang cấy lỗi mô phỏng (' + (typeVi[type] || type.toUpperCase()) + ') và chạy giám định vi sai...';
     
     const formData = new FormData();
     formData.append('defect_type', type);
@@ -888,20 +891,20 @@ async function runDefectSimulation(type) {
         });
         const data = await res.json();
         if (data.status === 'ok') {
-            status.innerHTML = 'Flaw (' + data.defect_type.toUpperCase() + ') injected into ' + data.view + ' view. Reloading report...';
+            status.innerHTML = 'Đã cấy lỗi (' + (typeVi[data.defect_type] || data.defect_type.toUpperCase()) + ') vào góc ' + (viewVi[data.view] || data.view) + '. Đang tải lại báo cáo...';
             setTimeout(() => window.location.reload(), 1200);
         } else {
-            status.innerHTML = 'Simulation error: ' + (data.message || 'Failed to inject defect');
+            status.innerHTML = 'Lỗi mô phỏng: ' + (data.message || 'Không thể cấy lỗi mô phỏng');
         }
     } catch (err) {
-        status.innerHTML = 'Connection error: ' + err.message;
+        status.innerHTML = 'Lỗi kết nối: ' + err.message;
     }
 }
 
 async function runResetSimulation() {
     const status = document.getElementById('prep-status');
     status.style.display = 'block';
-    status.innerHTML = 'Resetting to original raw capture frames and recomputing metrics...';
+    status.innerHTML = 'Đang khôi phục ảnh chụp gốc và tính toán lại kết quả...';
 
     try {
         const res = await fetch('/api/session/{{ session_id }}/reset-simulation', {
@@ -909,13 +912,13 @@ async function runResetSimulation() {
         });
         const data = await res.json();
         if (data.status === 'ok') {
-            status.innerHTML = 'Original frame restored. Reloading report...';
+            status.innerHTML = 'Đã khôi phục ảnh gốc. Đang tải lại báo cáo...';
             setTimeout(() => window.location.reload(), 1000);
         } else {
-            status.innerHTML = 'Reset error: ' + (data.message || 'Failed to reset simulation');
+            status.innerHTML = 'Lỗi khôi phục: ' + (data.message || 'Không thể khôi phục ảnh gốc');
         }
     } catch (err) {
-        status.innerHTML = 'Connection error: ' + err.message;
+        status.innerHTML = 'Lỗi kết nối: ' + err.message;
     }
 }
 </script>

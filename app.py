@@ -37,7 +37,7 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
 from config import (
-    SERVER_HOST, SERVER_PORT,
+    SERVER_HOST, SERVER_PORT, SHOP_FRONTEND_URL,
     CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY, CLOUDINARY_API_SECRET,
     DATA_DIR, REFERENCE_IMAGES_DIR, PROFILES_DIR, GHOST_IMAGES_DIR,
     TEMPLATES_DIR, UPLOADS_DIR, CLOUDFLARED_BIN,
@@ -458,6 +458,7 @@ async def capture_page(
         "config": AUTO_CAPTURE,
         "ghost_available": ghost_available,
         "cloudinary_cloud_name": CLOUDINARY_CLOUD_NAME,
+        "shop_frontend_url": SHOP_FRONTEND_URL,
     })
 
 
@@ -1196,6 +1197,7 @@ async def result_page(request: Request, session_id: str):
         "pipeline_step": pipe_msg,
         "inspection_summary": inspection_summary,
         "is_simulated": is_simulated,
+        "shop_frontend_url": SHOP_FRONTEND_URL,
     })
 
 

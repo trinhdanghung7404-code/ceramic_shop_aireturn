@@ -369,15 +369,16 @@ _REMBG_SESSION = None
 def get_rembg_session():
     global _REMBG_SESSION
     if _REMBG_SESSION is None:
-        try:
-            from rembg import new_session
-            _REMBG_SESSION = new_session('u2net')
-        except Exception:
+        from rembg import new_session
+        for model_name in ("isnet-general-use", "u2net", "u2netp"):
             try:
-                from rembg import new_session
-                _REMBG_SESSION = new_session('u2netp')
+                _REMBG_SESSION = new_session(model_name)
+                print(f"[PREPROCESS] Loaded RemBG model: {model_name}")
+                break
             except Exception:
-                _REMBG_SESSION = False
+                continue
+        if _REMBG_SESSION is None:
+            _REMBG_SESSION = False
     return _REMBG_SESSION
 
 
@@ -436,20 +437,24 @@ def clean_rembg_image(
         
         if mask is not None:
             # Cut table contact shadow (bottom 4% of object bounding box resting on table)
-            nz = cv2.findNonZero(mask)
+            nz = cv2.findNonZero((mask > 200).astype(np.uint8) * 255)
+            if nz is None:
+                nz = cv2.findNonZero(mask)
             if nz is not None:
                 bx_t, by_t, bw_t, bh_t = cv2.boundingRect(nz)
                 table_cut_y = by_t + int(bh_t * 0.96)
                 mask[table_cut_y:, :] = 0
 
-            contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
-            if contours:
-                c = max(contours, key=cv2.contourArea)
-                mask_clean = np.zeros_like(mask)
-                cv2.drawContours(mask_clean, [c], -1, 255, -1)
-                mask = mask_clean
-                
-            # Sharp alpha masking to completely eliminate gray halo around rim and foot
+            # Trim semi-transparent background-blended border pixels (alpha <= 210)
+            # and keep largest connected component directly (avoids jagged drawContours edges)
+            bin_mask = (mask > 210).astype(np.uint8) * 255
+            n_lbl, lbls, stats, _ = cv2.connectedComponentsWithStats(bin_mask)
+            if n_lbl > 1:
+                best_lbl = 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA]))
+                mask = (lbls == best_lbl).astype(np.uint8) * 255
+            else:
+                mask = bin_mask
+
             alpha_f = (mask > 128).astype(np.float32)
             clean_bgr = (bgr.astype(np.float32) * alpha_f[:, :, None] + 255.0 * (1.0 - alpha_f[:, :, None])).astype(np.uint8)
         else:

@@ -32,6 +32,7 @@ for d in [DATA_DIR, PROFILES_DIR, REFERENCE_IMAGES_DIR, GHOST_IMAGES_DIR, MODELS
 # --- Server Settings ---
 SERVER_HOST = os.environ.get("SERVER_HOST", "0.0.0.0")
 SERVER_PORT = int(os.environ.get("SERVER_PORT", 8000))
+SHOP_FRONTEND_URL = os.environ.get("SHOP_FRONTEND_URL", "https://gomsuhuunhat.io.vn").rstrip("/")
 
 # --- Cloudinary Credentials ---
 CLOUDINARY_CLOUD_NAME = os.environ.get("CLOUDINARY_CLOUD_NAME", "velll47x")
@@ -41,13 +42,13 @@ CLOUDINARY_API_SECRET = os.environ.get("CLOUDINARY_API_SECRET", "YZxcLiUx5_RqDHE
 # --- Session Management ---
 SESSION_EXPIRE_MINUTES = 30
 
-# --- Standard Inspection Views (100% English) ---
+# --- Standard Inspection Views (Tiếng Việt) ---
 VIEWS = ["front", "back", "left", "right"]
 VIEW_LABELS = {
-    "front": "Front View",
-    "back": "Back View",
-    "left": "Left View",
-    "right": "Right View",
+    "front": "Mặt trước",
+    "back": "Mặt sau",
+    "left": "Mặt trái",
+    "right": "Mặt phải",
 }
 
 # Legacy mapping for backwards-compatibility with old uploads

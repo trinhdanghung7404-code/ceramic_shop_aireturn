@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Developer Workbench — Gốm Mộc Inspection Engine</title>
+    <title>Bảng Điều Khiển Giám Định AI — Gốm Sứ Hữu Nhật</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -346,71 +346,71 @@
 <body>
     <div class="container">
         <header class="header">
-            <div class="brand-eyebrow">Engineering Lab &bull; Computer Vision</div>
-            <h1 class="brand-title">Artisan Model Workbench</h1>
-            <p class="brand-desc">Configure reference vase profiles, generate silhouettes, and simulate return inspections.</p>
+            <div class="brand-eyebrow">Hệ Thống Thị Giác Máy Tính &bull; Gốm Sứ Hữu Nhật</div>
+            <h1 class="brand-title">Bảng Điều Khiển Giám Định AI</h1>
+            <p class="brand-desc">Quản lý hồ sơ mẫu chuẩn 4 góc, tạo khung bóng mờ và khởi chạy phiên kiểm định đổi trả.</p>
         </header>
 
         <!-- Navigation Tabs -->
         <div class="tabs">
             <button class="tab-btn active" id="tab-upload-btn" onclick="switchTab('upload')">
-                1. Upload Reference Models
+                1. Nạp Mẫu Chuẩn 4 Góc
             </button>
             <button class="tab-btn" id="tab-qr-btn" onclick="switchTab('qr')">
-                2. Test Inspection Session &amp; QR
+                2. Tạo Phiên Kiểm Định &amp; Mã QR
             </button>
         </div>
 
         <!-- TAB 1: UPLOAD REFERENCE PROFILE -->
         <div id="tab-upload-content">
             <div class="card">
-                <h2 class="card-title">Upload 4-Angle Reference Standard</h2>
+                <h2 class="card-title">Tải Lên Ảnh Mẫu Chuẩn 4 Góc</h2>
                 <p class="card-sub">
-                    Uploaded reference frames are processed through RemBG to isolate transparent silhouettes (ghost overlays) and register manufacturing benchmarks.
+                    Ảnh mẫu tải lên sẽ được AI tự động tách nền để tạo khung bóng mờ trong suốt và đăng ký hồ sơ đối chiếu chuẩn cho sản phẩm.
                 </p>
 
-                <label for="upload-product-id">Product Reference SKU (Model ID):</label>
-                <input type="text" id="upload-product-id" placeholder="e.g. B22, B1, Vase01..." value="B22">
+                <label for="upload-product-id">Mã sản phẩm chuẩn (SKU / Model ID):</label>
+                <input type="text" id="upload-product-id" placeholder="VD: B21, B1, B7..." value="B21">
 
                 <div class="upload-grid">
                     <div class="upload-item" onclick="document.getElementById('file-front').click()">
-                        <div class="upload-title">Front View</div>
-                        <div class="upload-hint" id="hint-front">Click to select image...</div>
+                        <div class="upload-title">Mặt trước</div>
+                        <div class="upload-hint" id="hint-front">Nhấn để chọn ảnh...</div>
                         <img class="upload-preview" id="prev-front">
                         <input type="file" id="file-front" accept="image/*" style="display:none" onchange="previewFile('front')">
                     </div>
                     <div class="upload-item" onclick="document.getElementById('file-back').click()">
-                        <div class="upload-title">Back View</div>
-                        <div class="upload-hint" id="hint-back">Click to select image...</div>
+                        <div class="upload-title">Mặt sau</div>
+                        <div class="upload-hint" id="hint-back">Nhấn để chọn ảnh...</div>
                         <img class="upload-preview" id="prev-back">
                         <input type="file" id="file-back" accept="image/*" style="display:none" onchange="previewFile('back')">
                     </div>
                     <div class="upload-item" onclick="document.getElementById('file-left').click()">
-                        <div class="upload-title">Left View</div>
-                        <div class="upload-hint" id="hint-left">Click to select image...</div>
+                        <div class="upload-title">Mặt trái</div>
+                        <div class="upload-hint" id="hint-left">Nhấn để chọn ảnh...</div>
                         <img class="upload-preview" id="prev-left">
                         <input type="file" id="file-left" accept="image/*" style="display:none" onchange="previewFile('left')">
                     </div>
                     <div class="upload-item" onclick="document.getElementById('file-right').click()">
-                        <div class="upload-title">Right View</div>
-                        <div class="upload-hint" id="hint-right">Click to select image...</div>
+                        <div class="upload-title">Mặt phải</div>
+                        <div class="upload-hint" id="hint-right">Nhấn để chọn ảnh...</div>
                         <img class="upload-preview" id="prev-right">
                         <input type="file" id="file-right" accept="image/*" style="display:none" onchange="previewFile('right')">
                     </div>
                 </div>
 
                 <button class="btn btn-primary" id="upload-btn" onclick="uploadProductImages()">
-                    Process &amp; Generate Ghost Silhouettes
+                    Xử Lý &amp; Tạo Khung Bóng Mờ
                 </button>
 
                 <div class="info-box" id="upload-status-box"></div>
 
                 <!-- Ghost Previews -->
                 <div id="ghost-results-section" style="display:none; margin-top:24px;">
-                    <h3 style="font-size:14px; color:var(--status-success); font-weight:700; text-transform:uppercase; letter-spacing:0.05em;">Generated Ghost Silhouettes:</h3>
+                    <h3 style="font-size:14px; color:var(--status-success); font-weight:700; text-transform:uppercase; letter-spacing:0.05em;">Khung Bóng Mờ Đã Tạo:</h3>
                     <div class="ghost-preview-grid" id="ghost-preview-grid"></div>
                     <button class="btn btn-secondary" style="margin-top:16px;" onclick="goToQRTab()">
-                        Create Inspection QR for this Model
+                        Tạo Mã QR Kiểm Định Cho Mẫu Này
                     </button>
                 </div>
             </div>
@@ -419,33 +419,33 @@
         <!-- TAB 2: TEST INSPECTION SESSION -->
         <div id="tab-qr-content" style="display:none;">
             <div class="card" id="form-section">
-                <label for="product-id">Select Reference Vase Profile:</label>
+                <label for="product-id">Chọn hồ sơ sản phẩm chuẩn:</label>
                 <div style="display:flex; gap:10px; margin-bottom:16px;">
                     <select id="product-id" style="flex:1; margin-bottom:0;">
-                        <option value="B22">B22 (Artisan Pentachrome Vase)</option>
-                        <option value="B1">B1 (Cobalt Glaze Vase)</option>
+                        <option value="B21">B21 (Trứng Gốm Sứ Thuận Buồm Xuôi Gió)</option>
+                        <option value="B1">B1 (Trứng Gốm Sứ Chuồn Chuồn Đỏ)</option>
                     </select>
-                    <button type="button" onclick="loadExistingProducts()" class="btn-secondary" style="width:auto; padding:0 16px; border-radius:8px;">Refresh</button>
+                    <button type="button" onclick="loadExistingProducts()" class="btn-secondary" style="width:auto; padding:0 16px; border-radius:8px;">Làm mới</button>
                 </div>
 
                 <button class="btn btn-primary" id="create-btn" onclick="createSession()">
-                    Generate Mobile Inspection QR
+                    Tạo Mã QR Chụp Ảnh Bằng Điện Thoại
                 </button>
             </div>
 
             <!-- QR Display -->
             <div class="card" id="qr-section">
-                <h2 class="card-title">Mobile Camera Scan</h2>
+                <h2 class="card-title">Quét Mã QR Bằng Điện Thoại</h2>
                 <p class="card-sub">
-                    Scan with a mobile camera to test the guided 4-angle silhouette alignment viewfinder.
+                    Dùng camera điện thoại quét mã QR bên dưới để mở giao diện chụp 4 góc có khung bóng mờ hỗ trợ căn chỉnh.
                 </p>
-                <img id="qr-img" alt="Inspection QR Code">
+                <img id="qr-img" alt="Mã QR Giám Định">
                 <div class="url-box" id="capture-url"></div>
             </div>
 
             <!-- Live Status -->
             <div class="card" id="status-section" style="display:none;">
-                <h2 class="card-title">Live Mobile Capture Progress</h2>
+                <h2 class="card-title">Tiến Độ Chụp Ảnh Trực Tuyến</h2>
                 <div id="views-list" style="margin: 16px 0;"></div>
                 <div id="complete-msg" class="complete-banner" style="display:none;"></div>
             </div>
@@ -488,7 +488,7 @@
                 reader.onload = function(e) {
                     preview.src = e.target.result;
                     preview.style.display = 'block';
-                    hint.textContent = `Selected: ${file.name.substring(0, 16)}...`;
+                    hint.textContent = `Đã chọn: ${file.name.substring(0, 16)}...`;
                     item.classList.add('has-file');
                 };
                 reader.readAsDataURL(file);
@@ -498,7 +498,7 @@
         async function uploadProductImages() {
             const productId = document.getElementById('upload-product-id').value.trim();
             if (!productId) {
-                alert('Please enter a Product Reference SKU');
+                alert('Vui lòng nhập mã sản phẩm chuẩn (SKU)');
                 return;
             }
 
@@ -516,7 +516,7 @@
             });
 
             if (!hasAnyFile) {
-                alert('Please select at least 1 view image to upload.');
+                alert('Vui lòng chọn ít nhất 1 ảnh góc để tải lên.');
                 return;
             }
 
@@ -526,9 +526,9 @@
             const ghostGrid = document.getElementById('ghost-preview-grid');
 
             btn.disabled = true;
-            btn.textContent = 'AI is segmenting background & extracting silhouettes...';
+            btn.textContent = 'AI đang tách nền & tạo khung bóng mờ...';
             statusBox.style.display = 'block';
-            statusBox.innerHTML = 'Executing RemBG segmentation and silhouette generation...';
+            statusBox.innerHTML = 'Đang chạy tách nền tự động và khởi tạo khung bóng mờ...';
             ghostSec.style.display = 'none';
 
             try {
@@ -539,10 +539,10 @@
                 const data = await res.json();
 
                 if (data.status === 'ok') {
-                    statusBox.innerHTML = `Successfully processed <b>${data.processed_count}</b> view(s) for Model: <b>${data.product_id}</b>`;
+                    statusBox.innerHTML = `Đã xử lý thành công <b>${data.processed_count}</b> góc chụp cho mẫu: <b>${data.product_id}</b>`;
                     ghostGrid.innerHTML = '';
 
-                    const labels = {front:'Front', back:'Back', left:'Left', right:'Right', truoc:'Front', sau:'Back', trai:'Left', phai:'Right'};
+                    const labels = {front:'Mặt trước', back:'Mặt sau', left:'Mặt trái', right:'Mặt phải', truoc:'Mặt trước', sau:'Mặt sau', trai:'Mặt trái', phai:'Mặt phải'};
                     for (const [view, info] of Object.entries(data.results)) {
                         if (info.status === 'ok') {
                             const card = document.createElement('div');
@@ -556,13 +556,13 @@
                     }
                     ghostSec.style.display = 'block';
                 } else {
-                    statusBox.innerHTML = `Error: ${data.error || 'Failed to process images'}`;
+                    statusBox.innerHTML = `Lỗi: ${data.error || 'Không thể xử lý ảnh'}`;
                 }
             } catch (err) {
-                statusBox.innerHTML = `Connection error: ${err.message}`;
+                statusBox.innerHTML = `Lỗi kết nối: ${err.message}`;
             } finally {
                 btn.disabled = false;
-                btn.textContent = 'Process & Generate Ghost Silhouettes';
+                btn.textContent = 'Xử Lý & Tạo Khung Bóng Mờ';
                 loadExistingProducts();
             }
         }
@@ -575,16 +575,18 @@
                 if (data.products && data.products.length > 0) {
                     const currentVal = sel.value;
                     sel.innerHTML = '';
+                    const viViews = {front:'Trước', back:'Sau', left:'Trái', right:'Phải', truoc:'Trước', sau:'Sau', trai:'Trái', phai:'Phải'};
                     data.products.forEach(p => {
                         const opt = document.createElement('option');
                         opt.value = p.id;
-                        opt.textContent = `${p.id} (${p.total_views} views: ${p.views.join(', ')})`;
+                        const vText = p.views.map(v => viViews[v] || v).join(', ');
+                        opt.textContent = `${p.id} (${p.total_views} góc: ${vText})`;
                         sel.appendChild(opt);
                     });
                     if (currentVal && Array.from(sel.options).some(o => o.value === currentVal)) {
                         sel.value = currentVal;
-                    } else if (Array.from(sel.options).some(o => o.value === 'B22')) {
-                        sel.value = 'B22';
+                    } else if (Array.from(sel.options).some(o => o.value === 'B21')) {
+                        sel.value = 'B21';
                     }
                 }
             } catch (e) {
@@ -594,11 +596,11 @@
 
         async function createSession() {
             const productId = document.getElementById('product-id').value.trim();
-            if (!productId) { alert('Please select a product model'); return; }
+            if (!productId) { alert('Vui lòng chọn mã sản phẩm'); return; }
 
             const btn = document.getElementById('create-btn');
             btn.disabled = true;
-            btn.textContent = 'Generating Session...';
+            btn.textContent = 'Đang khởi tạo phiên...';
 
             try {
                 const form = new FormData();
@@ -617,20 +619,20 @@
                 renderViews({});
 
                 startPolling();
-                btn.textContent = 'QR Session Active';
+                btn.textContent = 'Phiên QR Đang Hoạt Động';
             } catch (e) {
-                alert('Session creation error: ' + e.message);
+                alert('Lỗi khởi tạo phiên: ' + e.message);
                 btn.disabled = false;
-                btn.textContent = 'Generate Mobile Inspection QR';
+                btn.textContent = 'Tạo Mã QR Chụp Ảnh Bằng Điện Thoại';
             }
         }
 
         function renderViews(views) {
             const viewDefs = [
-                { id: 'front', label: 'Front View', aliases: ['front', 'truoc'] },
-                { id: 'back',  label: 'Back View',   aliases: ['back', 'sau'] },
-                { id: 'left',  label: 'Left View',  aliases: ['left', 'trai'] },
-                { id: 'right', label: 'Right View',  aliases: ['right', 'phai'] },
+                { id: 'front', label: 'Mặt trước', aliases: ['front', 'truoc'] },
+                { id: 'back',  label: 'Mặt sau',   aliases: ['back', 'sau'] },
+                { id: 'left',  label: 'Mặt trái',  aliases: ['left', 'trai'] },
+                { id: 'right', label: 'Mặt phải',  aliases: ['right', 'phai'] },
             ];
             const list = document.getElementById('views-list');
             list.innerHTML = '';
@@ -652,7 +654,7 @@
                         <span style="font-weight:600; color:var(--text-heading);">${v.label}</span>
                     </div>
                     <span style="font-weight:600; font-size:12px; color:${isUploaded ? 'var(--status-success)' : 'var(--text-muted)'};">
-                        ${isUploaded ? 'UPLOADED' : 'AWAITING CAPTURE'}
+                        ${isUploaded ? 'ĐÃ TẢI LÊN' : 'ĐANG CHỜ CHỤP'}
                     </span>
                 `;
                 list.appendChild(row);
@@ -679,12 +681,12 @@
                         completeEl.style.display = 'block';
 
                         const pipeStatus = data.pipeline_status || 'queued';
-                        const pipeStep = data.pipeline_step || 'Analysis in progress...';
+                        const pipeStep = data.pipeline_step || 'Đang phân tích dữ liệu...';
 
                         if (pipeStatus === 'queued' || pipeStatus === 'preprocessing' || pipeStatus === 'inspecting') {
                             completeEl.innerHTML = `
                                 <div style="color:var(--brand-terracotta); font-size:15px; font-weight:700; margin-bottom:6px;">
-                                    All 4 Angles Captured &bull; Inspection Pipeline Executing
+                                    Đã Nhận Đủ 4 Góc &bull; Đang Chạy Giám Định AI
                                 </div>
                                 <div style="font-size:13px; color:var(--text-muted);">${pipeStep}</div>
                             `;
@@ -692,10 +694,10 @@
                             clearInterval(pollTimer);
                             completeEl.innerHTML = `
                                 <div style="color:var(--status-success); font-size:16px; font-weight:700; margin-bottom:12px;">
-                                    Inspection Complete
+                                    Giám Định Hoàn Tất
                                 </div>
                                 <a href="/result/${currentSessionId}" target="_blank" class="btn btn-primary" style="width:auto; display:inline-flex; padding:10px 24px;">
-                                    View Full Forensic Report
+                                    Xem Báo Cáo Giám Định Chi Tiết
                                 </a>
                             `;
                             setTimeout(() => {
@@ -708,7 +710,7 @@
                                     ${pipeStep}
                                 </div>
                                 <a href="/result/${currentSessionId}" target="_blank" class="btn btn-secondary" style="width:auto; display:inline-flex;">
-                                    Open Inspection Report
+                                    Mở Trang Báo Cáo
                                 </a>
                             `;
                         }

@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <title>Artisan Return Inspection — Gốm Mộc</title>
+    <title>Giám Định Đổi Trả — Gốm Sứ Hữu Nhật</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -27,7 +27,6 @@
             height: 100vh;
             height: 100dvh;
             height: var(--app-height, 100dvh);
-            min-height: -webkit-fill-available;
             overflow: hidden;
             position: fixed;
             inset: 0;
@@ -42,6 +41,7 @@
 
         /* Top Header */
         .header {
+            flex-shrink: 0;
             padding: 14px 18px;
             background: var(--bg-hud);
             backdrop-filter: blur(10px);
@@ -77,11 +77,15 @@
         /* Camera Viewport */
         .camera-area {
             flex: 1;
+            min-height: 0;
+            width: 100%;
             position: relative;
             overflow: hidden;
             background: #000;
         }
         #video {
+            position: absolute;
+            inset: 0;
             width: 100%;
             height: 100%;
             object-fit: cover;
@@ -358,7 +362,7 @@
 
     <!-- Header -->
     <header class="header">
-        <span class="header-title" id="view-title">Front View</span>
+        <span class="header-title" id="view-title">Mặt trước</span>
         <div class="progress-dots" id="progress-dots"></div>
     </header>
 
@@ -374,7 +378,7 @@
 
         <!-- Ghost opacity slider -->
         <div class="opacity-pill">
-            <span>Silhouette:</span>
+            <span>Khung mờ:</span>
             <input type="range" id="opacity-slider" min="15" max="85" value="40" oninput="setGhostOpacity(this.value)">
         </div>
 
@@ -382,12 +386,12 @@
 
         <!-- Guide bar & Minimalist iOS Shutter Button -->
         <div class="guide-bar">
-            <div id="guide-text">Initializing camera feed...</div>
+            <div id="guide-text">Đang khởi tạo máy ảnh...</div>
             <div class="timer-wrap">
                 <div id="timer-bar"></div>
             </div>
             <div class="bottom-actions">
-                <button class="ios-shutter-btn" id="manual-btn" onclick="triggerManualCapture()" aria-label="Shutter Button">
+                <button class="ios-shutter-btn" id="manual-btn" onclick="triggerManualCapture()" aria-label="Chụp ảnh">
                     <span class="ios-shutter-inner"></span>
                 </button>
             </div>
@@ -395,35 +399,45 @@
 
         <!-- View Transition Screen -->
         <div id="transition-screen">
-            <span class="trans-badge">Angle Recorded</span>
-            <div class="trans-done" id="trans-done-text">Front View Captured</div>
-            <div class="trans-next" id="trans-next-text">Rotate vase to: Back View</div>
+            <span class="trans-badge">Đã ghi nhận góc chụp</span>
+            <div class="trans-done" id="trans-done-text">Đã chụp Mặt trước</div>
+            <div class="trans-next" id="trans-next-text">Xoay bình sang: Mặt sau</div>
             <div class="trans-countdown" id="trans-countdown">3</div>
         </div>
 
         <!-- Capture Complete Screen -->
         <div id="done-screen">
-            <span class="done-badge">Completed</span>
-            <h2 class="done-title">All 4 Views Recorded</h2>
-            <p class="done-sub">Your images have been submitted for forensic AI inspection and defect analysis.</p>
+            <span class="done-badge">Hoàn tất</span>
+            <h2 class="done-title">Đã ghi nhận đủ 4 góc chụp</h2>
+            <p class="done-sub">Ảnh 4 góc đã được gửi tới hệ thống AI để giám định và phân tích khuyết tật.</p>
             <div id="done-return-tag" style="display:none; font-size:12px; color:var(--text-muted); padding:6px 14px; border-radius:6px; background:rgba(232, 223, 213, 0.08); border:1px solid var(--border-hud);"></div>
-            <a id="btn-report-link" href="#" class="btn-view-report" target="_blank">View Forensic Report</a>
+            <a id="btn-home-link" href="{{ shop_frontend_url or 'https://gomsuhuunhat.io.vn' }}" class="btn-view-report">Về trang chủ</a>
         </div>
     </div>
 
 <script>
-// Dynamic Viewport Height Lock cho mobile (chống che nút chụp bởi thanh điều hướng)
+// Dynamic Viewport Height Lock cho mobile (chống che nút chụp bởi thanh điều hướng & popup quyền camera iOS)
 function setAppHeight() {
-    document.documentElement.style.setProperty('--app-height', `${window.innerHeight}px`);
+    const vh = (window.visualViewport && window.visualViewport.height) ? window.visualViewport.height : window.innerHeight;
+    document.documentElement.style.setProperty('--app-height', `${Math.round(vh)}px`);
+    if (window.scrollY !== 0 || window.scrollX !== 0) {
+        window.scrollTo(0, 0);
+    }
 }
 window.addEventListener('resize', setAppHeight);
-window.addEventListener('orientationchange', setAppHeight);
+window.addEventListener('orientationchange', () => { setAppHeight(); setTimeout(setAppHeight, 300); });
+window.addEventListener('pageshow', setAppHeight);
+if (window.visualViewport) {
+    window.visualViewport.addEventListener('resize', setAppHeight);
+    window.visualViewport.addEventListener('scroll', setAppHeight);
+}
 setAppHeight();
 
 // ── Server Variables ────────────────────────────────────────────────────────
 const SESSION_ID = "{{ session_id }}";
 const PRODUCT_ID = "{{ product_id }}";
 const RETURN_ID = {{ return_id | tojson if return_id is defined and return_id is not none else 'null' }};
+const SHOP_FRONTEND_URL = {{ (shop_frontend_url or 'https://gomsuhuunhat.io.vn') | tojson }};
 const CLOUDINARY_CLOUD_NAME = "{{ cloudinary_cloud_name or '' }}";
 const VIEW_CLOUDINARY_MAP = {
     "front": "front",
@@ -579,8 +593,8 @@ async function startCamera() {
         if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
             const extraTip = isInApp
                 ? " Bạn đang mở trong Zalo/Facebook: hãy bấm dấu 3 chấm (⋮) ở góc trên bên phải và chọn 'Mở bằng Chrome' hoặc 'Mở bằng trình duyệt'."
-                : " Camera access requires a secure HTTPS connection or Cloudflare Tunnel.";
-            throw new Error("Không thể truy cập camera!" + extraTip);
+                : " Truy cập máy ảnh yêu cầu kết nối HTTPS bảo mật.";
+            throw new Error("Không thể truy cập máy ảnh!" + extraTip);
         }
 
         // Cascading Fallback Constraints: Hoạt động trơn tru trên mọi dòng máy Android & iOS
@@ -618,13 +632,16 @@ async function startCamera() {
         }
 
         if (!stream) {
-            throw (lastErr || new Error("Unable to initialize camera on this device."));
+            throw (lastErr || new Error("Không thể khởi tạo máy ảnh trên thiết bị này."));
         }
 
         video.srcObject = stream;
         video.setAttribute('playsinline', '');
         video.setAttribute('webkit-playsinline', '');
         await video.play();
+        setAppHeight();
+        setTimeout(setAppHeight, 300);
+        setTimeout(setAppHeight, 800);
 
         // Hỗ trợ chạm vào màn hình để kích hoạt lấy nét (Tap-to-Focus) trên cả Android & iOS
         const triggerFocus = async () => {
@@ -644,18 +661,18 @@ async function startCamera() {
         procCanvas.height = PROC_H;
         lastTimestamp = performance.now();
 
-        guideText.textContent = 'Position the ceramic vase inside the target frame';
+        guideText.textContent = 'Đặt bình gốm khớp vào bên trong khung ngắm';
         requestAnimationFrame(loop);
     } catch (e) {
-        let msg = e.message || 'Unknown camera error';
+        let msg = e.message || 'Lỗi máy ảnh không xác định';
         if (e.name === 'NotAllowedError' || e.name === 'PermissionDeniedError') {
-            msg = 'Camera permission denied. Please allow camera access in browser settings.';
+            msg = 'Đã từ chối quyền truy cập máy ảnh. Vui lòng cấp quyền máy ảnh trong cài đặt trình duyệt.';
         } else if (e.name === 'NotFoundError' || e.name === 'DevicesNotFoundError') {
-            msg = 'No camera detected on this device.';
+            msg = 'Không tìm thấy máy ảnh trên thiết bị này.';
         } else if (e.name === 'NotReadableError' || e.name === 'TrackStartError') {
-            msg = 'Camera is currently in use by another application.';
+            msg = 'Máy ảnh đang được sử dụng bởi ứng dụng khác.';
         } else if (e.name === 'OverconstrainedError') {
-            msg = 'Camera resolution unsupported. Attempting fallback stream...';
+            msg = 'Độ phân giải máy ảnh không được hỗ trợ. Đang thử chế độ dự phòng...';
         }
         guideText.textContent = msg;
         alert(msg);
@@ -675,13 +692,13 @@ function processFrame(now) {
     if (isUploading) return;
 
     if (!ghostTemplate) {
-        setGuide('Loading reference silhouette...');
+        setGuide('Đang tải khung bóng mờ mẫu...');
         targetBox.className = 'target-box';
         return;
     }
 
     const viewName = VIEW_LABELS[VIEWS[currentViewIdx]] || 'Mặt này';
-    setGuide(`Align vase within the [${viewName}] silhouette`);
+    setGuide(`Căn chỉnh bình khớp với khung mờ [${viewName}]`);
     targetBox.className = 'target-box';
 }
 
@@ -699,7 +716,7 @@ function updateTimerBar(val) {
 async function triggerManualCapture() {
     if (isUploading) return;
     if (!video || video.readyState < 2) {
-        setGuide('Camera is initializing, please wait a moment...');
+        setGuide('Máy ảnh đang khởi tạo, vui lòng đợi giây lát...');
         return;
     }
 
@@ -710,14 +727,14 @@ async function triggerManualCapture() {
     }
 
     isUploading = true;
-    setGuide('Angle captured. Uploading for alignment check...');
+    setGuide('Đã chụp góc này. Đang tải lên để kiểm tra căn chỉnh...');
 
     try {
         const live = captureCurrentVideoFrame();
         await processCapturedFrame(live.dataUrl);
     } catch (e) {
         console.error('Lỗi chụp ảnh:', e);
-        setGuide('Capture upload error: ' + e.message);
+        setGuide('Lỗi tải ảnh lên: ' + e.message);
     } finally {
         isUploading = false;
         if (manualBtn) {
@@ -771,7 +788,7 @@ async function processCapturedFrame(dataUrl) {
     setTimeout(() => flash.classList.remove('active'), 180);
 
     // 2. Tải lên server và đối chiếu
-    setGuide('Verifying silhouette alignment with reference model...');
+    setGuide('Đang đối chiếu độ khớp với mẫu chuẩn...');
     const ok = await uploadImage(dataUrl, VIEWS[currentViewIdx]);
 
     if (ok) {
@@ -789,13 +806,13 @@ async function processCapturedFrame(dataUrl) {
             if (RETURN_ID) {
                 const returnTag = document.getElementById('done-return-tag');
                 if (returnTag) {
-                    returnTag.textContent = `Ticket ID: #${RETURN_ID}`;
+                    returnTag.textContent = `Mã phiếu trả hàng: #${RETURN_ID}`;
                     returnTag.style.display = 'inline-block';
                 }
             }
-            const reportBtn = document.getElementById('btn-report-link');
-            if (reportBtn) {
-                reportBtn.href = `/result/${SESSION_ID}`;
+            const homeBtn = document.getElementById('btn-home-link');
+            if (homeBtn) {
+                homeBtn.href = SHOP_FRONTEND_URL;
             }
         } else {
             // Hiển thị đếm ngược chuyển góc (3s) để khách xoay bình
@@ -808,11 +825,11 @@ async function processCapturedFrame(dataUrl) {
         if (navigator.vibrate) try { navigator.vibrate([120, 80, 120]); } catch(_) {}
         const isGuidance = lastUploadMessage && (lastUploadMessage.includes('👉') || lastUploadMessage.includes('Căn chỉnh'));
         targetBox.className = isGuidance ? 'target-box aligning' : 'target-box error';
-        setGuide(isGuidance ? lastUploadMessage : (lastUploadMessage || 'Alignment verification failed. Please realign the vase.'));
+        setGuide(isGuidance ? lastUploadMessage : (lastUploadMessage || 'Đối chiếu không khớp. Vui lòng căn chỉnh lại bình gốm.'));
         await sleep(3500);
         targetBox.className = 'target-box';
         const viewName = VIEW_LABELS[VIEWS[currentViewIdx]] || 'Mặt này';
-        setGuide(`Align vase within the [${viewName}] silhouette`);
+        setGuide(`Căn chỉnh bình khớp với khung mờ [${viewName}]`);
     }
 }
 
@@ -823,8 +840,8 @@ function showTransition() {
         const doneView = VIEW_LABELS[VIEWS[currentViewIdx - 1]];
         const nextView = VIEW_LABELS[VIEWS[currentViewIdx]];
 
-        document.getElementById('trans-done-text').textContent = `${doneView} Recorded`;
-        document.getElementById('trans-next-text').textContent = `Rotate vase to: ${nextView}`;
+        document.getElementById('trans-done-text').textContent = `Đã ghi nhận ${doneView}`;
+        document.getElementById('trans-next-text').textContent = `Xoay bình sang: ${nextView}`;
 
         transScreen.classList.add('show');
 
@@ -865,12 +882,12 @@ async function uploadImage(dataUrl, view) {
             lastUploadMessage = '';
             return true;
         } else {
-            lastUploadMessage = data.message || 'Image does not match reference vase.';
+            lastUploadMessage = data.message || 'Ảnh chụp không khớp với sản phẩm mẫu.';
             return false;
         }
     } catch (e) {
         console.error('Upload error:', e);
-        lastUploadMessage = 'Server connection error.';
+        lastUploadMessage = 'Lỗi kết nối đến máy chủ.';
         return false;
     }
 }

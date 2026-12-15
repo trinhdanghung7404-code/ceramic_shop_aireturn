@@ -3352,7 +3352,10 @@ class ReferencePipeline:
                         # Bảo toàn quyền override cho khuyết tật cơ học đã được xác thực vật lý
                         is_severe_crack = (is_crack and max_sob >= (sobel_threshold + 50.0) and min_dL <= -40.0)
                         is_severe_chip = (is_rim_chip and y_norm <= 0.08 and (min_dL <= -10.0 or max_sob >= 180.0))
-                        is_severe_stain = (is_stain and not is_achromatic_stain and mean_chroma >= 18.0 and min_dL <= -25.0 and area >= 80)
+                        is_dark_severe_stain = (is_stain and not is_achromatic_stain and mean_chroma >= 18.0 and min_dL <= -25.0 and area >= 80)
+                        # Beer-Lambert bright chromatic pigment regime (e.g. yellow/orange stain: high chroma delta, shallow negative dL due to ITU-R BT.709 blue weight 0.0722)
+                        is_bright_chromatic_stain = (is_stain and not is_achromatic_stain and mean_chroma >= 34.0 and min_dL <= -2.0 and area >= 200)
+                        is_severe_stain = (is_dark_severe_stain or is_bright_chromatic_stain)
                         override_eligible = (is_severe_crack or is_severe_chip or is_severe_stain)
 
                         # Đối với ứng viên ngoại lai/sợi chỉ: Phán quyết nghiêm ngặt bởi CD-MLP
@@ -3402,6 +3405,16 @@ class ReferencePipeline:
                         )
                         hi_max_d2 = pw_ctx["hi_max_dissim"]
                         pw_probs = pw_ctx["pw_probs"]
+                        # Structural DINOv2 bijection-breaking gate for bright chromatic stain regime
+                        if is_bright_chromatic_stain and not (is_severe_crack or is_severe_chip or is_dark_severe_stain):
+                            hi_mean_d2 = float(pw_ctx.get("hi_mean_dissim", 0.0))
+                            ctx_mean_d2 = float(pw_ctx.get("ctx_mean_dissim", 0.05))
+                            rho_mean_d2 = hi_mean_d2 / max(ctx_mean_d2, 0.04)
+                            bij_in_d2 = float(pw_ctx.get("bij_in", 1.0))
+                            if not (hi_mean_d2 >= 0.35 and rho_mean_d2 >= 1.80 and bij_in_d2 <= 0.35):
+                                if veto_triggered:
+                                    continue
+                                override_eligible = False
                         if (is_soft_body_chip or (is_body_chip and y_norm <= 0.08)) and not is_solid_stain and not is_chromatic_stain:
                             if (
                                 float(probs[0].item()) >= 0.30
@@ -3451,7 +3464,7 @@ class ReferencePipeline:
                         elif is_crack and max_sob >= sobel_threshold and mean_chroma < 10.0:
                             pred_class = 1
                             pred_conf = max(pred_conf, 0.98)
-                        elif is_stain and mean_chroma >= 10.0 and y_norm > 0.08 and not is_neural_bisque_chip:
+                        elif ((is_stain and mean_chroma >= 10.0 and y_norm > 0.08) or is_bright_chromatic_stain) and not is_neural_bisque_chip:
                             pred_class = 3
                             pred_conf = max(pred_conf, 0.98)
                         elif is_achromatic_stain and float(fused_probs[3].item()) >= 0.65:
@@ -3782,7 +3795,7 @@ class ReferencePipeline:
                 ahl = cv2.contourArea(chl)
                 archl = cv2.arcLength(chl, False)
                 xhl, yhl, whl, hhl = cv2.boundingRect(chl)
-                if max(whl, hhl) < 14 or archl < 22.0 or ahl < 10.0:
+                if max(whl, hhl) < 14 or archl < 22.0 or ahl < 45.0:
                     continue
                 if _has_existing_overlap(xhl, yhl, whl, hhl, defect_items, thresh=0.20) >= 0:
                     continue
@@ -3807,6 +3820,14 @@ class ReferencePipeline:
                 mx_sob_hl = float(np.max(d_sob_w15[yhl:yhl+hhl, xhl:xhl+whl][cm_hl > 0]))
                 mn_dL_hl = float(np.min(dL_map[yhl:yhl+hhl, xhl:xhl+whl][cm_hl > 0]))
                 if mx_bh_hl < 18.0 or mx_sob_hl < 75.0 or mn_dL_hl > -16.0:
+                    continue
+                # Shift-invariant DINOv2 semantic contrast gate (rejects curved-rim parallax artwork aliasing)
+                pw_ctx_hl = self._extract_hires_pairwise_context(
+                    ret_bgr_phot, ref_warped, (xhl, yhl, whl, hhl), common_vase, ret_fg, ref_fg_warped, cache=pw_cache, verifier=pw_verifier_active
+                )
+                pw_probs_hl = pw_ctx_hl.get("pw_probs")
+                rho_mean_hl = float(pw_ctx_hl.get("hi_mean_dissim", 1.0)) / max(float(pw_ctx_hl.get("ctx_mean_dissim", 0.05)), 0.04)
+                if pw_probs_hl is not None and float(pw_probs_hl[0]) >= 0.70 and rho_mean_hl < 1.35:
                     continue
                 xn_hl, yn_hl, hn_hl = _norm_coords(xhl, yhl, whl, hhl)
                 lbl_hl = "CRACK (90%)"
@@ -4224,6 +4245,14 @@ class ReferencePipeline:
                 for c_s6, pw6 in zip(s6_eval_cands, pw_list6):
                     pwp6 = pw6.get("pw_probs")
                     if float(pw6.get("hi_max_dissim", 0.0)) >= 0.25 and pwp6 is not None and float(pwp6[0]) < pw0_thresh_s6:
+                        # Reject smooth low-frequency illumination drift (STAIN-only) that preserves 1-to-1 structural bijection
+                        cls_pred6 = 1 + int(np.argmax(pwp6[1:4]))
+                        mean_d6 = float(pw6.get("hi_mean_dissim", 1.0))
+                        ctx_d6 = float(pw6.get("ctx_mean_dissim", 0.05))
+                        rho_mean6 = mean_d6 / max(ctx_d6, 0.04)
+                        bij_in6 = float(pw6.get("bij_in", 0.0))
+                        if cls_pred6 == 3 and mean_d6 < 0.16 and rho_mean6 < 1.25 and bij_in6 >= 0.50:
+                            continue
                         s6_accepted.append((c_s6, pw6))
 
                 s6_accepted.sort(
