@@ -1,8 +1,0 @@
-dataset_cohort,total_images_evaluated,normal_images_count,defect_images_count,normal_autonomous_pass_rate_pct,normal_non_pass_rate_pct,gt_annotations_count,gt_detection_recall_pct,gt_confirmed_recall_pct,correct_class_confirmed_recall_pct,gt_human_review_rate_pct,gt_miss_rate_pct,primary_candidates_total,avg_primary_candidates_per_img,false_positive_candidate_count,alignment_optimal_rate_pct,verdicts_pass_count,verdicts_fail_count,verdicts_review_count
-LATEST_SESSIONS,36,36,0,0.0,100.0,0,N/A (NO_GT),N/A (NO_GT),N/A (NO_GT),N/A (NO_GT),N/A (NO_GT),1226,34.06,1226,0.0,0,0,36
-INTACT_30,30,30,0,0.0,100.0,0,N/A (NO_GT),N/A (NO_GT),N/A (NO_GT),N/A (NO_GT),N/A (NO_GT),1534,51.13,1534,26.67,0,5,25
-D1,15,0,15,N/A (ALL_DEFECT),N/A (ALL_DEFECT),15,100.0,26.666666666666668,13.333333333333334,73.33333333333333,0.0,884,58.93,869,46.67,0,7,8
-D2,12,0,12,N/A (ALL_DEFECT),N/A (ALL_DEFECT),12,100.0,0.0,0.0,100.0,0.0,720,60.0,707,0.0,0,0,12
-D3,12,0,12,N/A (ALL_DEFECT),N/A (ALL_DEFECT),12,91.66666666666666,0.0,0.0,91.66666666666666,8.333333333333332,720,60.0,707,0.0,0,0,12
-D4,12,0,12,N/A (ALL_DEFECT),N/A (ALL_DEFECT),12,91.66666666666666,0.0,0.0,91.66666666666666,8.333333333333332,720,60.0,706,0.0,0,0,12
-D5,12,0,12,N/A (ALL_DEFECT),N/A (ALL_DEFECT),12,100.0,0.0,0.0,100.0,0.0,720,60.0,708,0.0,0,0,12

@@ -1,7 +1,0 @@
-dataset,folder,total_images_on_disk,total_gt_records,normal_images,crack_defects,chip_defects,stain_defects,sku_count,sku_list,view_count,views,gt_file,status
-D1,D1_Standard,456,456,0,152,152,152,19,B1;B10;B11;B12;B13;B14;B15;B17;B19;B2;B20;B21;B3;B4;B5;B6;B7;B8;B9,4,01_front;02_back;03_left;04_right,ground_truth_D1.json,VALID_COMPLETE
-D2,D2_Specular_Glare,456,456,0,152,152,152,19,B1;B10;B11;B12;B13;B14;B15;B17;B19;B2;B20;B21;B3;B4;B5;B6;B7;B8;B9,4,01_front;02_back;03_left;04_right,ground_truth_D2.json,VALID_COMPLETE
-D3,D3_Illumination,456,456,0,152,152,152,19,B1;B10;B11;B12;B13;B14;B15;B17;B19;B2;B20;B21;B3;B4;B5;B6;B7;B8;B9,4,01_front;02_back;03_left;04_right,ground_truth_D3.json,VALID_COMPLETE
-D4,D4_Perspective_Tilt,456,456,0,152,152,152,19,B1;B10;B11;B12;B13;B14;B15;B17;B19;B2;B20;B21;B3;B4;B5;B6;B7;B8;B9,4,01_front;02_back;03_left;04_right,ground_truth_D4.json,VALID_COMPLETE
-D5,D5_Intricate_Artistry,456,456,0,152,152,152,19,B1;B10;B11;B12;B13;B14;B15;B17;B19;B2;B20;B21;B3;B4;B5;B6;B7;B8;B9,4,01_front;02_back;03_left;04_right,ground_truth_D5.json,VALID_COMPLETE
-INTACT_30,intact_30_benchmark,30,30,30,0,0,0,15,B1;B10;B11;B12;B14;B2;B21;B22;B3;B4;B5;B6;B7;B8;B9,4,back;front;left;right,intact_30_metadata.json,VALID_NORMAL_BENCHMARK

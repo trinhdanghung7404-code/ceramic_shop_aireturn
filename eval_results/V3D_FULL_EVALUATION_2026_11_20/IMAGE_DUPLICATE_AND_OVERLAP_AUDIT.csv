@@ -1,2 +1,0 @@
-sha256,occurrence_count,cohorts_involved,cross_cohort_leakage,occurrences_detail
-NONE,0,NONE,False,No duplicate image hashes detected across surveyed cohorts.

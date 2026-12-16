@@ -22,3 +22,11 @@ uploads/*
 training/synthetic_images/
 training/spatial_pairwise_dataset.pt
 
+# Local Windows tunnel binary (>50MB, kept locally only)
+utils/cloudflared.exe
+
+# Office temporary lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+

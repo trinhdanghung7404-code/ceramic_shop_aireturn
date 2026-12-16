@@ -1,6 +1,0 @@
-Image_ID,SKU,Raw_Proposals_Pre_Quota,Primary_Allocated_Post_Quota,Primary_Tier1,Primary_Tier2,Reserve_Pool_Count,Consensus_Level_6_Other,Consensus_Level_4_Ambiguous,Consensus_Level_7B_Normal,Candidate_Human_Review_Count,Candidate_False_Alarm_Rate_Pct,Product_Level_Inspection_Verdict,Autonomous_Pass_Status
-intact_01_B1_front,B1,2620,26,1,25,2594,26,0,0,26,100.0%,NEEDS_HUMAN_REVIEW,NON_PASS (0%)
-intact_02_B1_back,B1,1854,26,1,25,1828,26,0,0,26,100.0%,NEEDS_HUMAN_REVIEW,NON_PASS (0%)
-intact_05_B5_front,B5,1977,26,1,25,1951,26,0,0,26,100.0%,NEEDS_HUMAN_REVIEW,NON_PASS (0%)
-intact_09_B14_front,B14,2291,26,1,25,2265,26,0,0,26,100.0%,NEEDS_HUMAN_REVIEW,NON_PASS (0%)
-intact_17_B22_front,B22,844,26,1,25,815,24,2,0,26,100.0%,NEEDS_HUMAN_REVIEW,NON_PASS (0%)
