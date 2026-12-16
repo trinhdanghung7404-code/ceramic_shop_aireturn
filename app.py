@@ -573,12 +573,46 @@ def _save_session_disk(session_id: str, session: Dict[str, Any]):
     except Exception as e:
         print(f"[WARN] Không thể ghi session.json cho {session_id}: {e}")
 
+def _compute_severity_damage_score(is_damaged: bool, raw_area_pct: float, defects: list) -> float:
+    """Quy đổi mức độ hư hại giá trị gốm sứ (0.0 -> 1.0) theo loại lỗi, số vết và diện tích pixel."""
+    if not is_damaged:
+        return 0.0
+
+    # Trọng số theo loại khuyết tật: (mức cơ sở vết đầu, mức cộng mỗi vết thêm)
+    weights = {
+        "CRACK": (0.35, 0.15),   # Nứt kết cấu làm giảm mạnh giá trị bình
+        "CHIP": (0.30, 0.12),    # Sứt mẻ cốt gốm
+        "STAIN": (0.15, 0.05),   # Ố / vết bẩn men
+        "RIBBON": (0.12, 0.04),  # Dị vật / băng dính / dây
+        "THREAD": (0.12, 0.04),
+    }
+
+    counts: Dict[str, int] = {}
+    for d in defects or []:
+        cat = str(d.get("category", "CRACK")).upper()
+        counts[cat] = counts.get(cat, 0) + 1
+
+    if not counts:
+        # Có cờ hư hại nhưng không rõ danh sách vết
+        base_score = max(0.20, min(raw_area_pct / 100.0, 1.0))
+        return round(min(base_score, 1.0), 4)
+
+    total_score = 0.0
+    for cat, cnt in counts.items():
+        base_w, extra_w = weights.get(cat, (0.15, 0.05))
+        total_score += base_w + max(0, cnt - 1) * extra_w
+
+    # Cộng thêm thành phần diện tích pixel thực tế (tối đa +0.25)
+    area_bonus = min(max(raw_area_pct, 0.0) / 100.0, 0.25)
+    total_score = min(max(total_score + area_bonus, 0.15), 1.0)
+    return round(total_score, 4)
+
+
 def _build_shop_ai_payload(session_id: str, results: Dict[str, Any], session: Dict[str, Any]) -> Dict[str, Any]:
     """Chuẩn hóa payload giám định AI gửi sang return-service và trả cho frontend."""
     view_results = {v: results.get(v) for v in VIEWS if isinstance(results.get(v), dict)}
     is_damaged = bool(results.get("is_damaged", any(v.get("is_damaged", False) for v in view_results.values())))
     max_pct = float(results.get("damage_percentage") or max([v.get("damage_percentage", 0.0) for v in view_results.values()] or [0.0]))
-    score = round(min(max(max_pct / 100.0, 0.0), 1.0), 4)
 
     categories = set()
     all_defects = []
@@ -589,6 +623,8 @@ def _build_shop_ai_payload(session_id: str, results: Dict[str, Any], session: Di
             d_copy = dict(d)
             d_copy["view"] = view_name
             all_defects.append(d_copy)
+
+    score = _compute_severity_damage_score(is_damaged, max_pct, all_defects)
 
     defect_type = ", ".join(sorted(categories)) if categories else ("DEFECTIVE" if is_damaged else "INTACT")
 
@@ -990,6 +1026,37 @@ def _execute_detect_sync(session_id: str) -> Dict[str, Any]:
                                 print(f"[WARN] Cloudinary upload result {view} failed: {ce_r}")
                     except Exception as ex_img:
                         print(f"[WARN] Export annotated panel failed for {view}: {ex_img}")
+
+                # Fallback: nếu góc không có res_img_full (hoặc tách panel thất bại), dùng ảnh đã tách nền customer_{view}_processed.png để đồng bộ bỏ BG cả 4 góc
+                if not ann_img_url:
+                    proc_fallback = view_images.get(view)
+                    if proc_fallback and os.path.isfile(proc_fallback):
+                        try:
+                            proc_img = cv2.imread(proc_fallback, cv2.IMREAD_UNCHANGED)
+                            if proc_img is not None:
+                                if len(proc_img.shape) > 2 and proc_img.shape[2] == 4:
+                                    a = (proc_img[:, :, 3].astype(np.float32) / 255.0)[:, :, np.newaxis]
+                                    bgr = proc_img[:, :, :3].astype(np.float32)
+                                    white_img = np.clip(bgr * a + 255.0 * (1.0 - a), 0, 255).astype(np.uint8)
+                                else:
+                                    white_img = proc_img
+                                ann_name = f"{view}_annotated.jpg"
+                                ann_full = os.path.join(session_dir, ann_name)
+                                cv2.imwrite(ann_full, white_img, [int(cv2.IMWRITE_JPEG_QUALITY), 92])
+                                ann_img_url = f"/uploads/{session_id}/{ann_name}"
+                                if _cloudinary_ready:
+                                    import cloudinary.uploader
+                                    up_ann = cloudinary.uploader.upload(
+                                        ann_full,
+                                        folder=f"damage_detection/{session_id}",
+                                        public_id=f"{view}_annotated",
+                                        overwrite=True,
+                                        resource_type="image",
+                                    )
+                                    if up_ann.get("secure_url"):
+                                        ann_img_url = up_ann["secure_url"]
+                        except Exception as ex_fb:
+                            print(f"[WARN] Fallback processed image upload failed for {view}: {ex_fb}")
 
                 view_res = {
                     "status": "ok",
