@@ -195,13 +195,11 @@ def compute_similarity_from_bgr(ghost_path: str, cap_bgr: np.ndarray) -> Optiona
         color_score = float(cv2.compareHist(ch1, ch2, cv2.HISTCMP_CORREL))
         color_score = max(0.0, min(1.0, color_score))
 
-        # Điểm căn chỉnh quang học & cấu trúc (Contour Silhouette + Glaze Color Tone + Luminance):
-        # Tránh phạt oan ảnh điện thoại tự nhiên vì vi sai góc nhỏ của NCC thô; ưu tiên viền và màu sắc men
-        geom_tone = 0.45 * edge_score + 0.30 * color_score + 0.25 * corr
-        score = round(float(np.clip(0.40 + 0.70 * max(0.0, geom_tone - 0.20), 0.0, 0.96)), 3)
+        # Điểm tương đồng thực tế trong [0, 1] (không cộng sàn ảo 0.40)
+        raw_score = 0.40 * ncc + 0.35 * edge_score + 0.15 * color_score + 0.10 * corr
         if color_score < 0.08:
-            score *= 0.6
-        score = round(float(np.clip(score, 0.0, 1.0)), 3)
+            raw_score *= 0.70
+        score = round(float(np.clip(raw_score, 0.0, 1.0)), 3)
 
         center_offset_x = float((x0 + tw / 2.0) - (W / 2.0)) / float(W)
 
@@ -265,15 +263,33 @@ def validate_upload_match(ghost_path: str, image_bytes: bytes, ref_path: Optiona
                 "message": "Bị chói đèn, nghiêng nhẹ góc máy.",
             }
 
-        # 3. Xác thực góc xoay mặt sản phẩm qua Fast SIFT Alignment
-        if ref_path and os.path.exists(ref_path):
-            raw_ref = cv2.imread(ref_path)
+        # 3. Xác thực góc xoay và đúng mặt sản phẩm qua Fast SIFT Alignment
+        # Dùng ref_path nếu có; nếu không có thì fallback sang ghost_path (nền trong suốt chuyển sang trắng)
+        sift_ref_rich = False
+        sift_inliers = -1
+        sift_src_path = (
+            ref_path if (ref_path and os.path.exists(ref_path))
+            else (ghost_path if (ghost_path and os.path.exists(ghost_path)) else None)
+        )
+        if sift_src_path:
+            raw_ref = cv2.imread(sift_src_path, cv2.IMREAD_UNCHANGED)
             if raw_ref is not None:
+                if len(raw_ref.shape) == 3 and raw_ref.shape[2] == 4:
+                    alpha_r = (raw_ref[:, :, 3:4].astype(np.float32) / 255.0)
+                    rgb_r = raw_ref[:, :, :3].astype(np.float32)
+                    raw_ref_bgr = np.clip(rgb_r * alpha_r + 255.0 * (1.0 - alpha_r), 0, 255).astype(np.uint8)
+                elif len(raw_ref.shape) == 2:
+                    raw_ref_bgr = cv2.cvtColor(raw_ref, cv2.COLOR_GRAY2BGR)
+                else:
+                    raw_ref_bgr = raw_ref[:, :, :3]
+
                 sift_fast = cv2.SIFT_create(nfeatures=500)
                 g_cap = cv2.cvtColor(cv2.resize(cap_bgr, (480, 480)), cv2.COLOR_BGR2GRAY)
-                g_ref = cv2.cvtColor(cv2.resize(raw_ref, (480, 480)), cv2.COLOR_BGR2GRAY)
+                g_ref = cv2.cvtColor(cv2.resize(raw_ref_bgr, (480, 480)), cv2.COLOR_BGR2GRAY)
                 kp1, d1 = sift_fast.detectAndCompute(g_cap, None)
                 kp2, d2 = sift_fast.detectAndCompute(g_ref, None)
+                sift_ref_rich = (kp2 is not None and len(kp2) >= 80)
+                sift_inliers = 0
                 if d1 is not None and d2 is not None and len(d1) >= 4 and len(d2) >= 4:
                     bf = cv2.BFMatcher(cv2.NORM_L2, crossCheck=True)
                     matches = sorted(bf.match(d1, d2), key=lambda x: x.distance)
@@ -281,8 +297,8 @@ def validate_upload_match(ghost_path: str, image_bytes: bytes, ref_path: Optiona
                         src = np.float32([kp1[m.queryIdx].pt for m in matches[:60]]).reshape(-1, 1, 2)
                         dst = np.float32([kp2[m.trainIdx].pt for m in matches[:60]]).reshape(-1, 1, 2)
                         M, inliers = cv2.estimateAffinePartial2D(src, dst, method=cv2.RANSAC, ransacReprojThreshold=8.0)
-                        nin = int(inliers.sum()) if inliers is not None else 0
-                        if M is not None and nin >= 4:
+                        sift_inliers = int(inliers.sum()) if inliers is not None else 0
+                        if M is not None and sift_inliers >= 4:
                             theta_deg = abs(np.arctan2(M[1, 0], M[0, 0]) * 180.0 / np.pi)
                             if theta_deg > 28.0:
                                 return {
@@ -290,7 +306,7 @@ def validate_upload_match(ghost_path: str, image_bytes: bytes, ref_path: Optiona
                                     "message": "Xoay bình thẳng mặt về camera.",
                                 }
 
-        # 4. Kiểm tra tương đồng cấu trúc và cự ly với ghost template
+        # 4. Kiểm tra tương đồng cấu trúc, đúng mặt và cự ly với ghost template
         if ghost_path and os.path.exists(ghost_path):
             sim_res = compute_similarity_from_bgr(ghost_path, cap_bgr)
             if sim_res is not None:
@@ -300,36 +316,42 @@ def validate_upload_match(ghost_path: str, image_bytes: bytes, ref_path: Optiona
                 scale = sim_res.get("scale", 0.60)
                 offset_x = sim_res.get("center_offset_x", 0.0)
 
-                # Chặn ảnh chụp vật thể lạ hoàn toàn (bàn phím, sàn nhà, dây điện, mặt bàn không có bình)
-                if ncc < 0.12 or (ncc < 0.16 and edge < 0.12):
+                # Chặn ảnh chụp vật thể lạ hoặc lệch hoàn toàn khỏi dáng bình
+                if ncc < 0.22 or (ncc < 0.28 and edge < 0.18):
                     return {
                         "valid": False,
-                        "message": "Không thấy bình gốm, đưa bình vào giữa khung.",
+                        "message": "Không thấy bình gốm khớp khung, đưa bình vào giữa khung.",
                     }
 
-                # Cảnh báo hướng dẫn cự ly và căn tâm
-                if score < 0.22:
-                    if scale <= 0.30:
+                # Chặn ảnh chụp sai mặt / sai mẫu bình (mẫu giàu họa tiết nhưng SIFT không khớp)
+                if sift_ref_rich and sift_inliers >= 0 and sift_inliers < 4 and ncc < 0.32:
+                    return {
+                        "valid": False,
+                        "message": "Ảnh chưa khớp đúng mặt sản phẩm mẫu, vui lòng xoay đúng mặt bình.",
+                    }
+
+                # Chỉ báo quá xa / quá gần khi tổng điểm khớp thực sự thấp (< 0.26)
+                if score < 0.26:
+                    if scale <= 0.35:
                         return {
                             "valid": False,
                             "message": "Đưa camera lại gần bình hơn.",
                         }
-                    elif scale >= 0.85:
+                    if scale >= 0.88:
                         return {
                             "valid": False,
                             "message": "Lùi camera ra xa một chút.",
                         }
-                    elif abs(offset_x) > 0.22:
-                        direction = "sang phải" if offset_x > 0 else "sang trái"
-                        return {
-                            "valid": False,
-                            "message": f"Dịch camera {direction} vào giữa khung.",
-                        }
-                    else:
-                        return {
-                            "valid": False,
-                            "message": "Xoay bình thẳng mặt về camera.",
-                        }
+                    return {
+                        "valid": False,
+                        "message": "Ảnh chưa khớp khung mẫu, xoay bình thẳng mặt về camera.",
+                    }
+                if abs(offset_x) > 0.26 and score < 0.35:
+                    direction = "sang phải" if offset_x > 0 else "sang trái"
+                    return {
+                        "valid": False,
+                        "message": f"Dịch camera {direction} vào giữa khung.",
+                    }
 
         return {"valid": True}
     except Exception as e:
