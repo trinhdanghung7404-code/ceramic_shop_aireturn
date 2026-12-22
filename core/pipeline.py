@@ -4867,7 +4867,7 @@ def deduplicate_cross_view_defects(view_results: Dict[str, Dict[str, Any]]) -> T
             y_union = max(1e-6, max(y1_bot, y2_bot) - min(y1_top, y2_top))
             y_iou = y_inter / y_union
 
-            d_pos = min(1.0, dy / 0.05, 1.0 - y_iou)
+            d_pos = min(1.0, dy / 0.07, 1.0 - y_iou)
             a1 = float(d1.get('area', 1.0))
             a2 = float(d2.get('area', 1.0))
             d_size = min(1.0, abs(a1 - a2) / max(1.0, max(a1, a2)))
