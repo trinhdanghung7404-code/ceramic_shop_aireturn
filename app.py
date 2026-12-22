@@ -616,13 +616,30 @@ def _build_shop_ai_payload(session_id: str, results: Dict[str, Any], session: Di
 
     categories = set()
     all_defects = []
-    for view_name, r in view_results.items():
-        for d in r.get("defects", []):
-            cat = str(d.get("category", "CRACK")).upper()
+    if isinstance(results.get("unique_defects"), list):
+        # Ưu tiên danh sách lỗi độc bản sau Khử trùng lặp đa góc 3D (tránh đếm trùng & đội điểm hư hại)
+        for ud in results["unique_defects"]:
+            if not isinstance(ud, dict):
+                continue
+            raw_d = ud.get("raw") if isinstance(ud.get("raw"), dict) else ud
+            d_copy = dict(raw_d)
+            d_copy.pop("raw", None)
+            if ud.get("category"):
+                d_copy["category"] = ud["category"]
+            if ud.get("label"):
+                d_copy["label"] = ud["label"]
+            d_copy["view"] = ud.get("view") or d_copy.get("view")
+            cat = str(d_copy.get("category", "CRACK")).upper()
             categories.add(cat)
-            d_copy = dict(d)
-            d_copy["view"] = view_name
             all_defects.append(d_copy)
+    else:
+        for view_name, r in view_results.items():
+            for d in r.get("defects", []):
+                cat = str(d.get("category", "CRACK")).upper()
+                categories.add(cat)
+                d_copy = dict(d)
+                d_copy["view"] = view_name
+                all_defects.append(d_copy)
 
     score = _compute_severity_damage_score(is_damaged, max_pct, all_defects)
 
