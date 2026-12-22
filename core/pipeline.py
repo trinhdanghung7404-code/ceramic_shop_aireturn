@@ -4857,17 +4857,21 @@ def deduplicate_cross_view_defects(view_results: Dict[str, Dict[str, Any]]) -> T
                 })
                 continue
 
-            # Composite Cost: Position, Size, Shape
-            d_pos = min(1.0, dy / 0.05)
+            # Composite Cost: Position (rotation-invariant vertical overlap), Size, Height-Shape
+            # Trên mặt trụ 3D, xoay quanh trục đứng làm co ngang (w * cos(phi)) nhưng bảo toàn dải cao độ [y_top, y_bot] & h_norm
+            h1 = max(1e-4, float(d1.get('h_norm', 0.05)))
+            h2 = max(1e-4, float(d2.get('h_norm', 0.05)))
+            y1_top, y1_bot = d1['y_norm'] - 0.5 * h1, d1['y_norm'] + 0.5 * h1
+            y2_top, y2_bot = d2['y_norm'] - 0.5 * h2, d2['y_norm'] + 0.5 * h2
+            y_inter = max(0.0, min(y1_bot, y2_bot) - max(y1_top, y2_top))
+            y_union = max(1e-6, max(y1_bot, y2_bot) - min(y1_top, y2_top))
+            y_iou = y_inter / y_union
+
+            d_pos = min(1.0, dy / 0.05, 1.0 - y_iou)
             a1 = float(d1.get('area', 1.0))
             a2 = float(d2.get('area', 1.0))
             d_size = min(1.0, abs(a1 - a2) / max(1.0, max(a1, a2)))
-
-            b1 = d1['raw']['bbox']
-            b2 = d2['raw']['bbox']
-            asp1 = max(b1[2], b1[3]) / float(max(1, min(b1[2], b1[3])))
-            asp2 = max(b2[2], b2[3]) / float(max(1, min(b2[2], b2[3])))
-            d_shape = min(1.0, abs(asp1 - asp2) / max(1.0, max(asp1, asp2)))
+            d_shape = min(1.0, abs(h1 - h2) / max(h1, h2))
 
             cost = 0.40 * d_pos + 0.35 * d_size + 0.25 * d_shape
 
